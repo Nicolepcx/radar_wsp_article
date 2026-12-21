@@ -1,0 +1,5 @@
+WORK/gen_1.jsonl 11236229
+WORK/notes.md 196
+WORK/gen_1_acts/job.json 11213486
+
+[code run 7 of 80, 0.0 s]

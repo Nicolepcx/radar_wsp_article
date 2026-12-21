@@ -1,0 +1,8 @@
+{'\\n': 0.259, '\\n\\n': 0.202, 'Final': 0.822, '</think>': 0.132, 'Wait': 0.129, '.': 0.247, ' the': 0.136, ' She': 0.039, ' No': 0.168}
+rank of \n among vocab by dl: 84 of 248320 | dl std 0.03660159358458648 | mean raw -0.07650995436649624
+act -8 newline shift -2.07 nn shift -1.62 Final -6.6
+act -20 newline shift -5.17 nn shift -4.05 Final -16.4
+act -39 newline shift -10.08 nn shift -7.89 Final -32.0
+cos 0.187798336390511
+
+[code run 52 of 80, 0.9 s]

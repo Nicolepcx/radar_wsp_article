@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 4288.27it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[W1116 09:24:46.391563713 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2157969408 bytes (free: 1165950976, total: 47667740672).
+[W1116 09:24:46.572149700 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2157969408 bytes (free: 1319043072, total: 47667740672).
+Traceback (most recent call last):
+  File "/workspace/wsp/probe.py", line 205, in <module>
+    print(json.dumps(teacher_forced(request, sys.argv[2]), indent=1))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/wsp/probe.py", line 118, in teacher_forced
+    logp = torch.log_softmax(o.logits.float(), dim=-1)
+                             ^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.01 GiB. GPU 0 has a total capacity of 44.39 GiB of which 1.23 GiB is free. Process 5541 has 10.13 GiB memory in use. Process 14147 has 9.98 GiB memory in use. Process 15218 has 9.56 GiB memory in use. Process 16331 has 10.10 GiB memory in use. Including non-PyTorch memory, this process has 3.37 GiB memory in use. Of the allocated memory 2.70 GiB is allocated by PyTorch, and 175.66 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

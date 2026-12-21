@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /root/vllm-env/bin/python /workspace/edit/tools/score.py "$@"

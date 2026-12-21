@@ -1,0 +1,20 @@
+n NL 115 n other 1613
+ n70: d'=-2.76 NL mean -3.38 p5 -6.21 | other mean 0.02 p99 0.68 | at false-pos (2,196) -4.59
+ n499: d'=-2.46 NL mean -0.50 p5 -0.79 | other mean -0.10 p99 0.17 | at false-pos (2,196) -0.66
+ n66: d'=2.46 NL mean 4.22 p5 0.05 | other mean 0.14 p99 4.90 | at false-pos (2,196) 6.88
+ n163: d'=2.18 NL mean 1.75 p5 0.15 | other mean 0.00 p99 1.86 | at false-pos (2,196) 1.27
+ n2392: d'=-2.12 NL mean -0.18 p5 -0.29 | other mean -0.02 p99 0.20 | at false-pos (2,196) -0.03
+ n168: d'=2.09 NL mean 1.90 p5 0.42 | other mean 0.07 p99 2.34 | at false-pos (2,196) 1.95
+ n65: d'=-1.97 NL mean -1.25 p5 -2.31 | other mean -0.21 p99 0.43 | at false-pos (2,196) -0.60
+ n2398: d'=-1.93 NL mean -0.16 p5 -0.23 | other mean -0.05 p99 0.10 | at false-pos (2,196) -0.17
+ n7: d'=1.91 NL mean 2.24 p5 0.89 | other mean 0.26 p99 3.34 | at false-pos (2,196) 3.25
+ n236: d'=-1.88 NL mean -0.47 p5 -1.26 | other mean 0.04 p99 0.35 | at false-pos (2,196) -0.38
+ n279: d'=1.88 NL mean 0.46 p5 0.15 | other mean 0.06 p99 0.49 | at false-pos (2,196) 0.51
+ n1074: d'=-1.87 NL mean -0.37 p5 -0.73 | other mean -0.03 p99 0.19 | at false-pos (2,196) -0.19
+ n910: d'=1.87 NL mean 0.24 p5 -0.00 | other mean 0.02 p99 0.27 | at false-pos (2,196) 0.22
+ n2714: d'=-1.85 NL mean -0.18 p5 -0.29 | other mean -0.08 p99 0.01 | at false-pos (2,196) -0.04
+30 functionals + 2 embedding dirs
+max importance of spares 0.072 median all 0.181
+64 ['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+
+[code run 30 of 80, 0.3 s]

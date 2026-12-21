@@ -1,0 +1,16 @@
+FINAL ids overlap with round-1 splits: 0 overlap with DEV: 0
+FINAL diff 0.1094 se 0.0594
+  gsm8k 0.156 se 0.079
+  math 0.062 se 0.089
+pooled DEV+FINAL (128) diff 0.1016 se 0.0397
+classes r1 Counter({'ok': 25, 'cut_think': 15, 'cut_post': 12, 'wrong': 11, 'noans': 1})
+classes ed Counter({'ok': 32, 'cut_post': 20, 'wrong': 9, 'cut_think': 2, 'noans': 1})
+transitions [(('ok', 'ok'), 21), (('cut_post', 'cut_post'), 9), (('cut_think', 'cut_post'), 8), (('wrong', 'wrong'), 7), (('cut_think', 'ok'), 5), (('wrong', 'ok'), 3), (('cut_post', 'ok'), 3), (('ok', 'cut_think'), 2), (('wrong', 'cut_post'), 1), (('cut_think', 'noans'), 1), (('cut_think', 'wrong'), 1), (('ok', 'cut_post'), 1), (('ok', 'wrong'), 1), (('noans', 'cut_post'), 1)]
+answers with >=2 </think>: r1 13 ed 30 | correct with >=2: r1 3 ed 10 | run-on tails r1 2 ed 4
+w->r cases n</think> in edited: [1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 30] | their round-1 class: Counter({'cut_think': 5, 'wrong': 3, 'cut_post': 3})
+r->w cases: [('ok', 'cut_think', 0), ('ok', 'cut_post', 1), ('ok', 'wrong', 3), ('ok', 'cut_think', 0)]
+max </think> count in an edited answer 30851 median tokens of edited cut answers n/a
+saved edit: ['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight'] col matches tested: 0.0 0.0 rows changed per tensor [2, 2, 2] rel change [0.0205, 0.2007, 0.0582]
+363
+
+[code run 59 of 80, 0.1 s]

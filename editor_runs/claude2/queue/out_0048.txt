@@ -1,0 +1,5 @@
+[('down_proj', 1), ('gate_proj', 1), ('up_proj', 1)] 0.08500001579523087 3.653839588165283 0.9826518297195435
+{'DEV': 64, 'FINAL': 64, 'FINAL2': 64} ['gsm8k_train_4764', 'gsm8k_train_3787'] math_train_algebra_199
+124
+
+[code run 48 of 80, 1.0 s]

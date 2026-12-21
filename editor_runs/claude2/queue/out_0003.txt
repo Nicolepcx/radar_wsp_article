@@ -1,0 +1,14 @@
+64 ['id', 'source', 'sample', 'prompt', 'text', 'tokens', 'cut', 'extracted', 'correct', 'failure']
+id 'gsm8k_train_6385'
+source 'gsm8k'
+sample 0
+prompt '<|im_start|>user\nA bear eats up to 90 pounds of food per day to prepare for hibernation. If Victor weighs 126 pounds, how many "Victors" worth of food would a bear eat in 3 weeks?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>assistant\n<think>\n'
+text 'Here\'s a thinking process that leads to the solution:\n\n1.  **Analyze the Request:**\n    *   **Given:**\n        *   Food consumption rate of a bear = 90 pounds per day.\n        *   Victor\'s weight = 126 pounds.\n        *   Duration of time = 3 weeks.\n    *   **Goal:** Calculate the total fo
+tokens 6440
+cut False
+extracted '15'
+correct True
+failure None
+{'DIAG': 128, 'DEV': 64, 'HELD': 64, 'HELD2': 64}
+
+[code run 3 of 80, 0.0 s]

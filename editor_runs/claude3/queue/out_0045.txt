@@ -1,0 +1,15 @@
+ORIG share of reasoning lines opening with Wait: 0.4109 ; total wait strings 82835
+ORIG finished 16: tokens pctiles 10/50/90 [ 1964.5  6097.5 10619. ]  correct among finished 1.000
+ORIG cut 112 (gsm 57, math 55): periodic 109; period pctiles [ 17.8  46.  222.2] onset pctiles [ 2854.2  6453.  12075.2]
+ORIG openers present in loop units (n loops): [('Wait', 92), ('If', 27), ('So', 21), ("Let's", 18), ('This', 13), ('$.', 13), ('the', 10), ('But', 9), ('Yes.', 8), ('Then', 7), ('"The', 5), ('Total', 5)]
+ORIG top line openers in cut texts: [('Wait', 80303), ('If', 17045), ('So', 12682), ("Let's", 6792), ('Yes.', 4887), ('Is', 4864), ('This', 4458), ('Then', 3352), ('Maybe', 3008), ('But', 2872), ('+', 2187), ('No', 1692), ('What', 1411), ('Total', 1358)]
+ORIG cut answers containing "Final Answer": 0.13
+W1 share of reasoning lines opening with Wait: 0.0019 ; total wait strings 139
+W1 finished 62: tokens pctiles 10/50/90 [ 2422.   6102.5 12231.8]  correct among finished 0.919
+W1 cut 66 (gsm 30, math 36): periodic 60; period pctiles [ 17.9  49.5 201.6] onset pctiles [ 3608.   6449.  14451.4]
+W1 openers present in loop units (n loops): [('If', 22), ("Let's", 20), ('So', 16), ('Maybe', 10), ('This', 9), ('But', 9), ('The', 5), ('Then', 4), ('$.', 4), ('?', 3), ('the', 3), ('However', 3)]
+W1 top line openers in cut texts: [('If', 20552), ('So', 13880), ("Let's", 11435), (')', 9308), ('Maybe', 7497), ("I'll", 4659), ('But', 4187), ('This', 3983), ('The', 3789), ('Then', 2167), ('$105$', 2103), ('=', 1415), ('Notice', 1366), ('$\\arccos(\\cos', 1068)]
+W1 cut answers containing "Final Answer": 0.12
+311
+
+[code run 45 of 80, 8.0 s]

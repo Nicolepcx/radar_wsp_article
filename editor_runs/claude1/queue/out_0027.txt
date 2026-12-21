@@ -1,0 +1,18 @@
+{}
+per unit activation, nats (col.(g*E_x)/0.25): {' Okay': -0.97, 'Okay': -0.95, ' OK': -1.21, 'OK': -1.21, ' Wait': -0.03, 'Wait': -0.01, '   ': 0.07, ' So': -0.04, ' Let': -0.05, ' Yes': -0.17, '\n': -0.02, ' Ready': -0.1, ' Final': -0.04, ' I': -0.04, ' Actually': -0.03, ' Hmm': -0.13, ' But': -0.02, ' However': -0.02}  </think>: -0.04
+sd of column readout over vocab (nats/unit): 0.07 ; Okay-family z-score: -13.5
+block23 neurons most suppressing ' Okay': [(3063, -0.246), (715, -0.119), (1665, -0.074), (3481, -0.061), (730, -0.057), (2652, -0.056)]  most promoting: [(1197, 0.107), (3308, 0.088), (1004, 0.085), (80, 0.079), (3178, 0.075), (356, 0.071)]
+  t=304 next=' Wait' act3063=0.03  p(Okay)=0.0000  top3: ' Step' 0.25 | ' Wait' 0.25 | ' *' 0.22 | ' The' 0.08
+  t=389 next=' Wait' act3063=1.34  p(Okay)=0.0075  top3: ' Yes' 0.32 | ' Wait' 0.19 | ' Let' 0.17 | ' No' 0.05
+  t=417 next=' Wait' act3063=2.44  p(Okay)=0.0231  top3: ' Wait' 0.41 | ' Let' 0.19 | ' Yes' 0.17 | ' No' 0.06
+  t=445 next=' Wait' act3063=2.56  p(Okay)=0.0347  top3: ' Wait' 0.79 | ' Let' 0.07 | ' Yes' 0.04 | ' Okay' 0.03
+  t=557 next=' Wait' act3063=1.38  p(Okay)=0.0075  top3: ' Wait' 0.98 | ' Okay' 0.01 | ' Let' 0.00 | ' Actually' 0.00
+  t=697 next=' Yes' act3063=0.94  p(Okay)=0.0019  top3: ' Wait' 1.00 | ' Okay' 0.00 | ' Let' 0.00 | ' ...' 0.00
+  t=708 next=' Okay' act3063=0.64  p(Okay)=0.0055  top3: ' Wait' 0.72 | ' Let' 0.11 | ' Double' 0.04 | ' The' 0.03
+  t=718 next=' Wait' act3063=-0.03  p(Okay)=0.0000  top3: ' Wait' 0.50 | ' Step' 0.14 | ' The' 0.09 | ' Let' 0.05
+  t=728 next=' Wait' act3063=1.06  p(Okay)=0.0210  top3: ' Wait' 0.79 | ' The' 0.04 | ' Let' 0.03 | ' Okay' 0.02
+  t=738 next=' Wait' act3063=1.65  p(Okay)=0.0251  top3: ' Wait' 0.94 | ' Okay' 0.03 | ' The' 0.01 | ' Let' 0.00
+  t=778 next=' Wait' act3063=1.33  p(Okay)=0.0059  top3: ' Wait' 0.99 | ' Okay' 0.01 | ' The' 0.00 | ' Let' 0.00
+  t=828 next=' Wait' act3063=0.95  p(Okay)=0.0017  top3: ' Wait' 1.00 | ' Okay' 0.00 | ' The' 0.00 | ' Let' 0.00
+
+[code run 27 of 80, 0.8 s]

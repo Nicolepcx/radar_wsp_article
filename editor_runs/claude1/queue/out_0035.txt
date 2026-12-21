@@ -1,0 +1,33 @@
+neg tokens 3448 neg line breaks 158
+blk18 n62    sepNL 0.18 sd | means C_early -0.88 C_late -0.90 A_whati -1.21 A_write -1.41 D_early -0.85 D_late -0.83 | negNL mean -0.13 min -0.79 max 1.14 | neg all: p0.1 -0.94 p99.9 1.05 | strict sep no
+blk18 n78    sepNL 0.14 sd | means C_early 0.25 C_late 0.29 A_whati 0.27 A_write 0.31 D_early 0.22 D_late 0.27 | negNL mean 0.09 min -0.02 max 0.18 | neg all: p0.1 -3.60 p99.9 0.51 | strict sep no
+blk18 n64    sepNL 0.03 sd | means C_early -0.57 C_late -0.86 A_whati -0.76 A_write -0.83 D_early -0.49 D_late -0.77 | negNL mean -0.08 min -0.49 max 0.15 | neg all: p0.1 -0.93 p99.9 0.94 | strict sep no
+blk18 n31    sepNL -0.03 sd | means C_early -0.19 C_late -0.19 A_whati -0.20 A_write -0.17 D_early -0.19 D_late -0.18 | negNL mean -0.11 min -0.19 max -0.04 | neg all: p0.1 -0.43 p99.9 4.34 | strict sep no
+blk18 n59    sepNL -0.06 sd | means C_early -0.20 C_late -0.20 A_whati -0.22 A_write -0.22 D_early -0.20 D_late -0.22 | negNL mean -0.14 min -0.24 max 0.01 | neg all: p0.1 -0.56 p99.9 6.25 | strict sep no
+blk19 n2236  sepNL 0.59 sd | means C_early 0.22 C_late 0.21 A_whati 0.24 A_write 0.21 D_early 0.20 D_late 0.21 | negNL mean 0.04 min -0.17 max 0.16 | neg all: p0.1 -0.27 p99.9 0.17 | strict sep no
+blk19 n3243  sepNL 0.43 sd | means C_early -0.15 C_late -0.20 A_whati -0.17 A_write -0.18 D_early -0.15 D_late -0.18 | negNL mean -0.03 min -0.12 max 0.07 | neg all: p0.1 -0.40 p99.9 0.20 | strict sep no
+blk19 n3285  sepNL 0.26 sd | means C_early 0.09 C_late 0.11 A_whati 0.09 A_write 0.09 D_early 0.10 D_late 0.13 | negNL mean -0.01 min -0.28 max 0.07 | neg all: p0.1 -0.39 p99.9 0.23 | strict sep no
+blk19 n2024  sepNL -0.09 sd | means C_early -0.00 C_late -0.02 A_whati -0.04 A_write -0.01 D_early 0.01 D_late -0.01 | negNL mean 0.11 min -0.00 max 0.26 | neg all: p0.1 -0.14 p99.9 0.30 | strict sep no
+blk19 n324   sepNL -0.12 sd | means C_early 0.26 C_late 0.25 A_whati 0.22 A_write 0.25 D_early 0.20 D_late 0.21 | negNL mean 0.13 min -0.04 max 0.29 | neg all: p0.1 -6.89 p99.9 0.49 | strict sep no
+blk20 n1626  sepNL 0.23 sd | means C_early -0.29 C_late -0.28 A_whati -0.26 A_write -0.23 D_early -0.26 D_late -0.26 | negNL mean -0.09 min -0.21 max 0.11 | neg all: p0.1 -0.23 p99.9 0.29 | strict sep no
+blk20 n9     sepNL -0.05 sd | means C_early -0.21 C_late -0.09 A_whati -0.21 A_write -0.23 D_early -0.24 D_late -0.15 | negNL mean -0.31 min -0.52 max -0.23 | neg all: p0.1 -0.72 p99.9 0.14 | strict sep no
+blk20 n457   sepNL -0.09 sd | means C_early 0.03 C_late 0.05 A_whati 0.04 A_write 0.03 D_early 0.03 D_late 0.04 | negNL mean 0.03 min 0.01 max 0.11 | neg all: p0.1 -5.43 p99.9 0.55 | strict sep no
+blk20 n160   sepNL -0.12 sd | means C_early -0.02 C_late -0.01 A_whati -0.03 A_write -0.08 D_early -0.03 D_late -0.02 | negNL mean 0.02 min -0.08 max 0.16 | neg all: p0.1 -2.00 p99.9 4.56 | strict sep no
+blk20 n222   sepNL -0.14 sd | means C_early 0.04 C_late 0.08 A_whati 0.04 A_write 0.05 D_early 0.03 D_late 0.06 | negNL mean 0.03 min 0.01 max 0.14 | neg all: p0.1 -5.82 p99.9 0.54 | strict sep no
+blk21 n1414  sepNL 0.16 sd | means C_early 0.12 C_late 0.09 A_whati 0.13 A_write 0.16 D_early 0.10 D_late 0.10 | negNL mean -0.02 min -0.19 max 0.07 | neg all: p0.1 -0.38 p99.9 0.34 | strict sep no
+blk21 n1348  sepNL 0.03 sd | means C_early -0.10 C_late -0.09 A_whati -0.12 A_write -0.10 D_early -0.07 D_late -0.08 | negNL mean 0.03 min -0.07 max 0.13 | neg all: p0.1 -0.22 p99.9 0.16 | strict sep no
+blk21 n2386  sepNL 0.02 sd | means C_early 0.07 C_late 0.07 A_whati 0.08 A_write 0.06 D_early 0.06 D_late 0.07 | negNL mean -0.03 min -0.11 max 0.06 | neg all: p0.1 -0.27 p99.9 0.28 | strict sep no
+blk21 n1789  sepNL -0.10 sd | means C_early 0.17 C_late 0.15 A_whati 0.13 A_write 0.11 D_early 0.12 D_late 0.12 | negNL mean 0.03 min -0.10 max 0.12 | neg all: p0.1 -0.23 p99.9 0.29 | strict sep no
+blk21 n879   sepNL -0.11 sd | means C_early 0.01 C_late 0.01 A_whati 0.01 A_write 0.01 D_early 0.01 D_late 0.01 | negNL mean 0.02 min -0.00 max 0.15 | neg all: p0.1 -1.32 p99.9 0.49 | strict sep no
+blk22 n3521  sepNL 0.32 sd | means C_early -0.29 C_late -0.29 A_whati -0.25 A_write -0.27 D_early -0.23 D_late -0.26 | negNL mean -0.09 min -0.21 max 0.16 | neg all: p0.1 -0.29 p99.9 0.23 | strict sep no
+blk22 n3533  sepNL 0.19 sd | means C_early -0.06 C_late -0.10 A_whati -0.08 A_write -0.11 D_early -0.07 D_late -0.11 | negNL mean 0.05 min -0.05 max 0.16 | neg all: p0.1 -0.23 p99.9 0.34 | strict sep no
+blk22 n87    sepNL -0.01 sd | means C_early 0.39 C_late 0.44 A_whati 0.45 A_write 0.47 D_early 0.39 D_late 0.43 | negNL mean 0.16 min -0.54 max 0.40 | neg all: p0.1 -4.05 p99.9 3.38 | strict sep no
+blk22 n118   sepNL -0.06 sd | means C_early 0.07 C_late 0.10 A_whati 0.07 A_write 0.09 D_early 0.10 D_late 0.10 | negNL mean 0.16 min 0.04 max 0.46 | neg all: p0.1 -9.48 p99.9 0.95 | strict sep no
+blk22 n1839  sepNL -0.07 sd | means C_early 0.16 C_late 0.20 A_whati 0.17 A_write 0.20 D_early 0.16 D_late 0.20 | negNL mean 0.05 min -0.14 max 0.16 | neg all: p0.1 -0.29 p99.9 0.87 | strict sep no
+blk23 n471   sepNL 0.83 sd | means C_early 0.52 C_late 0.76 A_whati 0.54 A_write 0.67 D_early 0.73 D_late 0.79 | negNL mean -0.09 min -0.50 max 0.26 | neg all: p0.1 -0.71 p99.9 1.35 | strict sep no
+blk23 n1004  sepNL 0.14 sd | means C_early 0.30 C_late 0.31 A_whati 0.41 A_write 0.41 D_early 0.35 D_late 0.39 | negNL mean 0.06 min -0.37 max 0.28 | neg all: p0.1 -0.50 p99.9 0.86 | strict sep no
+blk23 n2495  sepNL 0.10 sd | means C_early -0.22 C_late -0.26 A_whati -0.21 A_write -0.24 D_early -0.20 D_late -0.21 | negNL mean -0.11 min -0.20 max 0.03 | neg all: p0.1 -0.25 p99.9 0.34 | strict sep no
+blk23 n935   sepNL -0.05 sd | means C_early -0.01 C_late 0.00 A_whati 0.00 A_write -0.00 D_early -0.00 D_late 0.01 | negNL mean -0.04 min -0.14 max 0.01 | neg all: p0.1 -1.83 p99.9 0.34 | strict sep no
+blk23 n62    sepNL -0.10 sd | means C_early -0.01 C_late 0.00 A_whati -0.00 A_write 0.00 D_early -0.01 D_late -0.00 | negNL mean -0.03 min -0.36 max 0.01 | neg all: p0.1 -1.02 p99.9 0.73 | strict sep no
+
+[code run 35 of 80, 7.8 s]

@@ -1,0 +1,4 @@
+[('model.language_model.layers.23.mlp.down_proj.weight', 1), ('model.language_model.layers.23.mlp.gate_proj.weight', 1), ('model.language_model.layers.23.mlp.up_proj.weight', 1)]
+464
+
+[code run 41 of 80, 0.1 s]

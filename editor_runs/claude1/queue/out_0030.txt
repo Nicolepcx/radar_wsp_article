@@ -1,0 +1,19 @@
+blk 19 [('n624', 'w -0.10', 'loopNL 0.10', 'loopIndent 0.11', 'other 0.03±0.18'), ('n2556', 'w -0.08', 'loopNL -0.07', 'loopIndent 0.01', 'other 0.01±0.08'), ('n2356', 'w 0.08', 'loopNL 0.01', 'loopIndent -0.04', 'other 0.04±0.08'), ('n607', 'w -0.07', 'loopNL 0.08', 'loopIndent 0.09', 'other 0.02±0.11'), ('n1321', 'w 0.07', 'loopNL 0.03', 'loopIndent 0.05', 'other -0.02±0.08')]
+blk 20 [('n1111', 'w 0.10', 'loopNL 1.05', 'loopIndent 1.64', 'other 0.04±0.18'), ('n1733', 'w 0.08', 'loopNL 0.02', 'loopIndent 0.14', 'other -0.04±0.14'), ('n465', 'w -0.07', 'loopNL -0.18', 'loopIndent -0.04', 'other -0.05±0.14'), ('n813', 'w -0.06', 'loopNL -0.01', 'loopIndent 0.00', 'other -0.01±0.09'), ('n911', 'w -0.06', 'loopNL -0.01', 'loopIndent 0.02', 'other -0.04±0.07')]
+blk 21 [('n3555', 'w 0.11', 'loopNL -0.13', 'loopIndent -0.13', 'other -0.07±0.09'), ('n3412', 'w 0.08', 'loopNL 0.08', 'loopIndent 0.08', 'other 0.06±0.09'), ('n2433', 'w -0.07', 'loopNL 0.01', 'loopIndent -0.01', 'other -0.03±0.08'), ('n2070', 'w -0.06', 'loopNL 0.13', 'loopIndent 0.01', 'other -0.01±0.08'), ('n2304', 'w -0.06', 'loopNL -0.10', 'loopIndent -0.10', 'other -0.03±0.07')]
+blk 22 [('n1905', 'w -0.09', 'loopNL 0.13', 'loopIndent 0.38', 'other 0.00±0.08'), ('n1065', 'w 0.07', 'loopNL -0.02', 'loopIndent 0.01', 'other -0.06±0.09'), ('n922', 'w 0.07', 'loopNL 0.00', 'loopIndent 0.00', 'other 0.03±0.09'), ('n567', 'w -0.07', 'loopNL 0.01', 'loopIndent -0.01', 'other 0.05±0.09'), ('n756', 'w 0.06', 'loopNL -0.83', 'loopIndent 0.17', 'other -0.04±0.40')]
+blk 23 [('n3063', 'w -0.25', 'loopNL 0.85', 'loopIndent 1.40', 'other -0.02±0.10'), ('n715', 'w -0.12', 'loopNL -0.04', 'loopIndent -0.16', 'other 0.00±0.11'), ('n1197', 'w 0.11', 'loopNL -0.01', 'loopIndent 0.01', 'other 0.04±0.33'), ('n3308', 'w 0.09', 'loopNL 0.08', 'loopIndent -0.09', 'other -0.11±0.31'), ('n1004', 'w 0.08', 'loopNL 0.41', 'loopIndent 0.65', 'other 0.02±0.18')]
+blk 20 MLP write on Okay dir: loop indents 0.27 | non-repeat line starts 0.13
+blk 21 MLP write on Okay dir: loop indents 0.23 | non-repeat line starts 0.15
+blk 22 MLP write on Okay dir: loop indents 0.55 | non-repeat line starts 0.46
+blk 23 MLP write on Okay dir: loop indents 1.49 | non-repeat line starts 0.98
+real loops: period contains a Wait-led line: 98/113; contains Okay/OK: 2/113
+  non-Wait loop ('gsm8k_train_469', 4, ['*   Is it possible the question implies he buys *two* bottle', '*   No.', '*   Is it possible the question implies he buys *four* bottl'])
+  non-Wait loop ('gsm8k_train_2226', 1, ['*   $24 - 12 = 12$? No.'])
+  non-Wait loop ('gsm8k_train_6494', 1, ['"fresh produce" - usually Vision Transformers.'])
+  non-Wait loop ('gsm8k_train_7247', 4, ['*   **Wait, let me check if there\'s a possibility that "trip', '*   Yes.', '*   **Wait, let me check if there\'s a possibility that "trip'])
+  non-Wait loop ('gsm8k_train_5957', 4, ['*   But wait, if the birds are distinct, then the number of ', '*   If the birds are not distinct, then the number of differ', "*   Let's assume the birds are distinct."])
+  non-Wait loop ('gsm8k_train_4046', 4, ['*   Is it possible that the earnings for the second month is', '*   Yes.', '*   Is it possible that the earnings for the first month is '])
+Okay-led lines per answer (median) cut 1 ok 5; share of ok answers whose last 300 chars of thinking contain Okay: 5/13
+
+[code run 30 of 80, 1.3 s]

@@ -1,0 +1,21 @@
+strict onset pctiles [ 1180.   2854.2  4217.   6453.   8408.  12075.2 32724. ]
+        n   onset  final_pre  wait
+src                               
+gsm8k  57  5123.0   0.456140  23.0
+math   52  7417.5   0.307692  68.5
+                                          id    p     s  npr
+101               math_train_prealgebra_1030    6  1180   51
+86   math_train_counting_and_probability_767  112  1589   84
+68                    math_train_algebra_620   32  1612   58
+26                          gsm8k_train_6929   22  1751   67
+32                           gsm8k_train_530   32  1813   85
+31                          gsm8k_train_2049   45  1999  103
+36                           gsm8k_train_563  128  2367   84
+0                           gsm8k_train_6378   63  2469  127
+3                            gsm8k_train_744   41  2499  111
+24                          gsm8k_train_1502   52  2557   89
+9                           gsm8k_train_5681   27  2655   73
+53                          gsm8k_train_1641   61  2904   54
+196
+
+[code run 17 of 80, 0.6 s]

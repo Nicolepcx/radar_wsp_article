@@ -1,0 +1,27 @@
+------------------------------------------------------------------------------------------
+gsm8k_train_3613 period 298 onset 7147 ref 400 | orig: cut
+[BEFORE] - 250 = 3350$.\n        *   This doesn't match $950$.\n\n    *   Let's try to interpret "The balance tripled" as "The balance tripled [relative to the end]"?\n        *   If $End = 3 \times Start$.\n        *   If $Start = 316.67$.\n        *   Then $End = 950
+[UNIT] $.\n        *   If $Start = 1200$, then $End = 3600$.\n        *   But the withdrawal was $250$.\n        *   $3600 - 250 = 3350$.\n        *   This doesn't match $950$.\n\n    *   Let's try to interpret "The balance tripled" as "The
+------------------------------------------------------------------------------------------
+gsm8k_train_959 period 8 onset 4710 ref 25 | orig: cut
+[BEFORE] l answer in the box.\n    I'll write the reasoning clearly.\n    I'll write the final answer.\n    I'll write the final answer in the box.\n    I'll write the reasoning.\n    I'll write the steps.\n    I'll write the final answer.\n    I'll write the reasoning
+[UNIT] .\n    I'll write the steps
+------------------------------------------------------------------------------------------
+gsm8k_train_744 period 18 onset 4047 ref 15 | orig: cut
+[BEFORE]           *   So they meet at $T=0$.\n                    *   But the husband leaves 15 minutes *after* she leaves.\n                    *   So the husband is *ahead* of her.\n                    *   So he is not catching up.\n                    *   But if he
+[UNIT]  is ahead, he is not catching up.\n                    *   So, if the husband
+------------------------------------------------------------------------------------------
+math_train_prealgebra_63 period 122 onset 3747 ref 7 | orig: cut
+[BEFORE]       *   The label "1" is placed at $(1,4.5)$? That's outside the polygon.\n                                                *   Label "3" is placed at $(1,2.5)$? That's outside.\n                                                *   The code has `label("1",(1,4
+[UNIT] .5), E);`\n                                                *   The code has `label("3",(2.5,1), N);`\n                                                *   The code has `label("1",(4,.5), E);`\n                                                *   The code has `la
+------------------------------------------------------------------------------------------
+math_train_intermediate_algebra_916 period 18 onset 9079 ref 3 | orig: cut
+[BEFORE]  find a solution using $f(n) = n^2 + 1$ again.\nMaybe $f(n) = n^2 + 1$ is not the answer.\nLet's check $f(n) = n^2 + 1$ again.\nLet's try $f(n) = n^2 + 1$ is wrong.\nLet's try $f(n) = n^2 + 1$ again.\nMaybe $f(n) = n^2 + 1$ is not a solution
+[UNIT] .\nLet's try $f(n) = n^2 + 1$ again
+------------------------------------------------------------------------------------------
+math_train_algebra_581 period 17 onset 23540 ref -6 | orig: cut
+[BEFORE] }{x^2+4x-5} = \frac{2-x}{x-1}$?\n    I'll stop second-guessing.\n    The answer is no solution.\n    I'll write "No solution".\n    I'll box "No solution".\n    I will write the reasoning.\n    I will box "No solution".\n    I will check if I should box "x=1".
+[UNIT] \n    I'll box "No solution".\n    I'll write the reasoning.
+gsm loops: reference answer string appears before onset in 0.67 (n=21)
+
+[code run 46 of 80, 0.1 s]

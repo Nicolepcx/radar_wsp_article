@@ -1,0 +1,23 @@
+orig->INJ gsm8k A 0.125 B 0.344 diff +0.219 +- 0.057  wrong->right 15 right->wrong 1
+orig->INJ math A 0.141 B 0.281 diff +0.141 +- 0.049  wrong->right 10 right->wrong 1
+orig->INJ all A 0.133 B 0.312 diff +0.180 +- 0.038  wrong->right 25 right->wrong 2
+INJ->W1 gsm8k A 0.344 B 0.516 diff +0.172 +- 0.061  wrong->right 14 right->wrong 3
+INJ->W1 math A 0.281 B 0.406 diff +0.125 +- 0.052  wrong->right 10 right->wrong 2
+INJ->W1 all A 0.312 B 0.461 diff +0.148 +- 0.040  wrong->right 24 right->wrong 5
+INJ: pre-loop Wait-line share 0.0393 ; cut share 0.680 ; acc among finished 0.902
+saved model.language_model.layers.16.mlp.down_proj.weight [(998, 0.0)] rel change 0.0163
+saved model.language_model.layers.22.mlp.down_proj.weight [(573, 2.0)] rel change 0.0149
+FINAL model.language_model.layers.16.mlp.down_proj.weight changed cols 1 col 998 ratio 0.00 max abs diff other cols 0.0
+FINAL model.language_model.layers.22.mlp.down_proj.weight changed cols 1 col 573 ratio 2.00 max abs diff other cols 0.0
+0 Counter({'Level 2': 9, 'Level 3': 8, 'Level 4': 7, 'Level 1': 4, 'Level 5': 4})
+["gsm8k_train_4187", "gsm8k_train_1886", "gsm8k_train_2643", "gsm8k_train_5833", "gsm8k_train_4348", "gsm8k_train_2252", "gsm8k_train_391", "gsm8k_train_2835", "gsm8k_train_1686", "gsm8k_train_7114", "gsm8k_train_1160", "gsm8k_train_7320", "gsm8k_train_4595", "gsm8k_train_3164", "gsm8k_train_2886", "gsm8k_train_3347", "gsm8k_train_4515", "gsm8k_train_3763", "gsm8k_train_1682", "gsm8k_train_1300", "gsm8k_train_3967", "gsm8k_train_6037", "gsm8k_train_5509", "gsm8k_train_2563", "gsm8k_train_3537", "gsm8k_train_34", "gsm8k_train_1535", "gsm8k_train_1655", "gsm8k_train_5000", "gsm8k_train_5671", "gsm8k_train_217", "gsm8k_train_3687", "math_train_number_theory_137", "math_train_number_theory_5", "math_train_intermediate_algebra_218", "math_train_algebra_842", "math_train_prealgebra_142", "math_train_intermediate_algebra_292", "math_train_number_theory_243", "math_train_algebra_1205", "math_train_precalculus_15", "math_train_geometry_743", "math_train_algebra_1399", "math_train_intermediate_algebra_1081", "math_train_intermediate_algebra_898", "math_train_precalculus_201", "math_train_intermediate_algebra_443", "math_train_counting_and_probability_237", "math_train_geometry_784", "math_train_prealgebra_120", "math_train_prealgebra_626", "math_train_algebra_86", "math_train_intermediate_algebra_1084", "math_train_prealgebra_713", "math_train_algebra_1711", "math_train_precalculus_167", "math_train_prealgebra_446", "math_train_number_theory_709", "math_train_prealgebra_265", "math_train_algebra_1148", "math_train_number_theory_171", "math_train_number_theory_527", "math_train_counting_and_probability_155", "math_train_intermediate_algebra_504"]
+Traceback (most recent call last):
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 96, in main
+    _run(open(path).read(), ns)
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 73, in _run
+    v = eval(compile(ast.Expression(last.value), "<block>", "eval"), ns)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 11, in <module>
+ValueError: unsupported format character '(' (0x28) at index 97
+
+[code run 60 of 80, 6.6 s]

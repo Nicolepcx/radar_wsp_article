@@ -1,0 +1,4 @@
+# Final state: drop unconfirmed edit (round-1 weights submitted); record rebuild recipe
+for n_ in edited(): drop_edit(n_)
+open(os.path.join(WORK,'notes.md'),'a').write("- gen attempts 18-31 (incl. single-model and 1-problem probes, and 2 attempts after coordinator said GPU was free, 10:11 and 10:12) all failed at vLLM engine start: 'RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}'. None charged.\n- FINAL STATE: edit DROPPED (no paired generation => no accuracy evidence). Round-1 weights submitted. Candidate v2 recipe (unconfirmed), layers.23.mlp slot 1965: gate_proj[1965]=6*(gate_proj[471]+0.5*gate_proj[3063]); up_proj[1965]=gate_proj[66]-1.6*up_proj[66]; down_proj[:,1965]=0.085*unit((1+norm.weight)*(E[18770 'Final']-mean_rows(E))). Splits for confirmation: WORK/splits2.json (DEV, FINAL, FINAL2; all unused).\n")
+edited()

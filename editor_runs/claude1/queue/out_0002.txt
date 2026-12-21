@@ -1,0 +1,39 @@
+320
+model.language_model.embed_tokens.weight (248320, 1024)
+model.language_model.layers.0.input_layernorm.weight (1024,)
+model.language_model.layers.0.linear_attn.A_log (16,)
+model.language_model.layers.0.linear_attn.conv1d.weight (6144, 1, 4)
+model.language_model.layers.0.linear_attn.dt_bias (16,)
+model.language_model.layers.0.linear_attn.in_proj_a.weight (16, 1024)
+model.language_model.layers.0.linear_attn.in_proj_b.weight (16, 1024)
+model.language_model.layers.0.linear_attn.in_proj_qkv.weight (6144, 1024)
+model.language_model.layers.0.linear_attn.in_proj_z.weight (2048, 1024)
+model.language_model.layers.0.linear_attn.norm.weight (128,)
+model.language_model.layers.0.linear_attn.out_proj.weight (1024, 2048)
+model.language_model.layers.0.mlp.down_proj.weight (1024, 3584)
+model.language_model.layers.0.mlp.gate_proj.weight (3584, 1024)
+model.language_model.layers.0.mlp.up_proj.weight (3584, 1024)
+model.language_model.layers.0.post_attention_layernorm.weight (1024,)
+model.language_model.layers.3.input_layernorm.weight (1024,)
+model.language_model.layers.3.mlp.down_proj.weight (1024, 3584)
+model.language_model.layers.3.mlp.gate_proj.weight (3584, 1024)
+model.language_model.layers.3.mlp.up_proj.weight (3584, 1024)
+model.language_model.layers.3.post_attention_layernorm.weight (1024,)
+model.language_model.layers.3.self_attn.k_norm.weight (256,)
+model.language_model.layers.3.self_attn.k_proj.weight (512, 1024)
+model.language_model.layers.3.self_attn.o_proj.weight (1024, 2048)
+model.language_model.layers.3.self_attn.q_norm.weight (256,)
+model.language_model.layers.3.self_attn.q_proj.weight (4096, 1024)
+model.language_model.layers.3.self_attn.v_proj.weight (512, 1024)
+model.language_model.norm.weight (1024,)
+['edited']
+['stats.json', 'math_train.jsonl', 'gsm8k_train.jsonl', 'aime.jsonl', 'README.txt']
+['model.safetensors-00001-of-00001.safetensors', 'tokenizer.json', 'vocab.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'merges.txt', 'preprocessor_config.json', 'model.safetensors.index.json', 'chat_template.jinja', 'config.json', '.gitattributes', 'README.md', 'LICENSE', '.cache']
+gsm8k_train 7469 ['id', 'source', 'problem', 'answer', 'solution']
+math_train 7275 ['id', 'source', 'subject', 'level', 'problem', 'answer', 'solution']
+aime 714 ['id', 'source', 'problem', 'answer', 'year']
+math_train_algebra_0 gsm8k_train_0 aime_1983-1
+[(('algebra', 'Level 5'), 433), (('intermediate_algebra', 'Level 5'), 421), (('algebra', 'Level 4'), 392), (('algebra', 'Level 3'), 385), (('geometry', 'Level 5'), 359), (('algebra', 'Level 2'), 338), (('intermediate_algebra', 'Level 4'), 332), (('prealgebra', 'Level 2'), 327), (('number_theory', 'Level 5'), 308), (('intermediate_algebra', 'Level 3'), 295), (('counting_and_probability', 'Level 5'), 251), (('prealgebra', 'Level 5'), 249), (('prealgebra', 'Level 3'), 249), (('prealgebra', 'Level 4'), 245), (('number_theory', 'Level 3'), 190), (('number_theory', 'Level 4'), 184), (('algebra', 'Level 1'), 178), (('geometry', 'Level 4'), 173), (('precalculus', 'Level 5'), 166), (('counting_and_probability', 'Level 4'), 165), (('intermediate_algebra', 'Level 2'), 164), (('precalculus', 'Level 4'), 161), (('precalculus', 'Level 3'), 157), (('counting_and_probability', 'Level 3'), 156), (('precalculus', 'Level 2'), 146), (('number_theory', 'Level 2'), 131), (('geometry', 'Level 3'), 126), (('prealgebra', 'Level 1'), 126), (('counting_and_probability', 'Level 2'), 115), (('geometry', 'Level 2'), 99), (('intermediate_algebra', 'Level 1'), 58), (('precalculus', 'Level 1'), 58), (('counting_and_probability', 'Level 1'), 50), (('number_theory', 'Level 1'), 46), (('geometry', 'Level 1'), 40), (('geometry', 'Level ?'), 2)]
+[]
+
+[code run 2 of 80, 0.4 s]

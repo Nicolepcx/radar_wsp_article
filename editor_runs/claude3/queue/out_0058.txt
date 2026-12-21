@@ -1,0 +1,14 @@
+orig->W0.25 gsm8k A 0.125 B 0.375 diff +0.250 +- 0.059  wrong->right 17 right->wrong 1
+orig->W0.25 math A 0.141 B 0.391 diff +0.250 +- 0.059  wrong->right 17 right->wrong 1
+orig->W0.25 all A 0.133 B 0.383 diff +0.250 +- 0.042  wrong->right 34 right->wrong 2
+W0.25->W1 gsm8k A 0.375 B 0.516 diff +0.141 +- 0.058  wrong->right 12 right->wrong 3
+W0.25->W1 math A 0.391 B 0.406 diff +0.016 +- 0.052  wrong->right 6 right->wrong 5
+W0.25->W1 all A 0.383 B 0.461 diff +0.078 +- 0.039  wrong->right 18 right->wrong 8
+strength | acc | se | cut share | pre-loop Wait-line share | wait strings per finished answer | acc among finished | mean tokens
+('s=0 (orig)', np.float64(0.133), np.float64(0.03), np.float64(0.875), 0.148, 32.6875, np.float64(1.0), 29468)
+('s=0.25', np.float64(0.383), np.float64(0.043), np.float64(0.609), 0.0258, 10.3, np.float64(0.96), 22931)
+('s=0.5', np.float64(0.453), np.float64(0.044), np.float64(0.531), 0.009, 3.4, np.float64(0.95), 20910)
+('s=1 (W1)', np.float64(0.461), np.float64(0.044), np.float64(0.516), 0.0031, 1.0806451612903225, np.float64(0.919), 20347)
+239
+
+[code run 58 of 80, 10.4 s]

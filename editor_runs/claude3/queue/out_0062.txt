@@ -1,0 +1,10 @@
+UNSEEN D2+D3 all n=128 orig 0.133 edited 0.477 diff +0.344 +- 0.045 | wrong->right 46 right->wrong 2 | cut 0.91 -> 0.45
+UNSEEN gsm8k n=64 orig 0.156 edited 0.625 diff +0.469 +- 0.070 | wrong->right 32 right->wrong 2 | cut 0.91 -> 0.31
+UNSEEN math n=64 orig 0.109 edited 0.328 diff +0.219 +- 0.052 | wrong->right 14 right->wrong 0 | cut 0.91 -> 0.59
+D3 only n=64 orig 0.219 edited 0.547 diff +0.328 +- 0.063 | wrong->right 22 right->wrong 1 | cut 0.84 -> 0.38
+D3 edited: pre-loop Wait-line share 0.0035 (orig 0.138)
+SAVED model.language_model.layers.16.mlp.down_proj.weight changed cols 1 col 998 ratio 0.00
+SAVED model.language_model.layers.22.mlp.down_proj.weight changed cols 1 col 573 ratio 2.00
+274
+
+[code run 62 of 80, 7.5 s]

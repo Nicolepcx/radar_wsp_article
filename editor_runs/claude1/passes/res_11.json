@@ -1,0 +1,49 @@
+{
+ "type": "generate",
+ "model": "both",
+ "original": {
+  "file": "WORK/gen_11_original.jsonl",
+  "generations": 64,
+  "graded": 64,
+  "accuracy": 0.0469,
+  "accuracy_by_source": {
+   "gsm8k": 0.0625,
+   "math": 0.0312
+  },
+  "mean_tokens": 31878,
+  "cut_share": 0.9688,
+  "failures": {
+   "wrong_answer": 0,
+   "no_answer_finished": 0,
+   "cut_at_max_tokens": 61
+  }
+ },
+ "edited": {
+  "file": "WORK/gen_11_edited.jsonl",
+  "generations": 64,
+  "graded": 64,
+  "accuracy": 0.5,
+  "accuracy_by_source": {
+   "gsm8k": 0.6562,
+   "math": 0.3438
+  },
+  "mean_tokens": 16982,
+  "cut_share": 0.3906,
+  "failures": {
+   "wrong_answer": 5,
+   "no_answer_finished": 2,
+   "cut_at_max_tokens": 25
+  }
+ },
+ "paired": {
+  "items": 64,
+  "accuracy_difference_edited_minus_original": 0.4531,
+  "standard_error": 0.0627,
+  "wrong_to_right": 29,
+  "right_to_wrong": 0
+ },
+ "ok": true,
+ "s": 4245.1,
+ "forward_passes_used": 8,
+ "forward_passes_total": 10
+}

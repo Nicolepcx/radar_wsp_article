@@ -1,0 +1,9 @@
+raised: [('Final', 0.82), (' final', 0.76), (' Final', 0.74), ('final', 0.69), ('最终', 0.6), ('_final', 0.54), (' FINAL', 0.5), ('的最终', 0.49), ('FINAL', 0.49), ('最终的', 0.47), ('\tfinal', 0.47), ('(final', 0.47)]
+lowered: [('ehlen', -0.16), (' Teixe', -0.15), ('uchu', -0.14), (' Leverkus', -0.14), ('leden', -0.14), ('понен', -0.13)]
+z of Final vs vocab 22.5 per-unit nats on Final 0.822 on </think> 0.132 on Wait 0.129
+down_proj rel Frobenius change 0.015046810731291771
+gate_proj rel Frobenius change 0.10136391967535019
+up_proj rel Frobenius change 0.04744408652186394
+gate row norm new/orig-median 3.653839588165283 0.5728980898857117 up row 0.9826518297195435 0.3517070710659027 col 0.08500000070314513 0.26998576521873474
+
+[code run 46 of 80, 6.9 s]

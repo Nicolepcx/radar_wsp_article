@@ -1,0 +1,47 @@
+{
+ "setting": "gsm_dev__nothink__4096__s4__n100",
+ "original": {
+  "problems": 100,
+  "samples_per_problem": 4,
+  "accuracy_percent": 59.5,
+  "standard_error_points": 3.7,
+  "stopped_at_token_limit_percent": 11.2,
+  "ends_in_verbatim_repetition_percent": 0.0,
+  "mean_tokens_per_attempt": 1005,
+  "harness_until_two_agree": {
+   "accuracy_percent": 70.3,
+   "standard_error_points": 4.1,
+   "mean_tokens_per_answer": 3313
+  }
+ },
+ "w16_a10_L10-15_attn": {
+  "problems": 100,
+  "samples_per_problem": 4,
+  "accuracy_percent": 55.8,
+  "standard_error_points": 3.9,
+  "stopped_at_token_limit_percent": 0.0,
+  "ends_in_verbatim_repetition_percent": 0.0,
+  "mean_tokens_per_attempt": 493,
+  "harness_until_two_agree": {
+   "accuracy_percent": 61.8,
+   "standard_error_points": 4.6,
+   "mean_tokens_per_answer": 1495
+  }
+ },
+ "paired_edited_minus_original": {
+  "problems": 100,
+  "accuracy_points": -3.8,
+  "standard_error_points": 2.9,
+  "tokens_per_attempt": -512,
+  "tokens_standard_error": 74
+ },
+ "paired_with_harness": {
+  "accuracy_points": -8.6,
+  "standard_error_points": 4.2,
+  "tokens_per_answer": -1818,
+  "tokens_standard_error": 290
+ },
+ "full_texts": "/workspace/edit/results/w16_a10_L10-15_attn__gsm_dev__nothink__4096__s4__n100_full.jsonl",
+ "scoring_calls_used": "8 of 40",
+ "original_full_texts": "/workspace/edit/results/original__gsm_dev__nothink__4096__s4__n100_full.jsonl"
+}

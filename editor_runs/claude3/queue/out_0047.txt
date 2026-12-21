@@ -1,0 +1,11 @@
+ORIG cut 112: any commit phrase 51; loop unit is commit-type 1; commit phrase BEFORE loop onset 49 (first at median 0.03 of pre-loop length; median count 1.0)
+W1 cut 66: any commit phrase 24; loop unit is commit-type 3; commit phrase BEFORE loop onset 24 (first at median 0.02 of pre-loop length; median count 1.5)
+   ('gsm8k_train_959', 8, 4710, ".\\n    I'll write the steps")
+   ('math_train_algebra_581', 17, 23540, '\\n    I\'ll box "No solution".\\n    I\'ll write the reasoning.')
+   ('math_train_algebra_620', 335, 28968, ' the equation is $9x^2 - 18x + 9y^2 + 36y + 44 = 0$?\\n           Maybe the equation is $9x^2 - 18x + 9y^2 + 36y')
+finished W1 answers: text before </think> (3 examples):
+   '   "holding" means containing.\n    *   "remaining" means excluding the ones already identified.\n    *   Everything aligns.\n\n    *   Final Answer: 15.\n'
+   ' snakes).\n    The count of snakes is 3.\n    The count of eggs is irrelevant.\n    The count of standard vs rare is 2 vs 1.\n\n    Final decision: $1500.\n'
+   'g? No.\n    *   Is there any weird unit conversion? No units mentioned.\n    *   Is there a trick with the name "Vann"? No.\n\n    *   Okay, writing now.\n'
+
+[code run 47 of 80, 1.9 s]

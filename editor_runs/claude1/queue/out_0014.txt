@@ -1,0 +1,71 @@
+['meta.json', 'mlp_act_23.npy', 'mlp_act_22.npy', 'mlp_act_21.npy', 'mlp_act_20.npy', 'mlp_act_19.npy', 'mlp_act_18.npy', 'mlp_act_17.npy', 'mlp_act_16.npy', 'mlp_act_15.npy', 'mlp_act_14.npy', 'mlp_act_13.npy', 'mlp_act_12.npy', 'hidden_24.npy', 'hidden_23.npy', 'hidden_22.npy', 'hidden_21.npy', 'hidden_20.npy', 'hidden_19.npy', 'hidden_18.npy', 'hidden_17.npy', 'hidden_16.npy', 'topk_logprobs.npy', 'topk_ids.npy', 'token_logprobs.npy', 'tokens.npy']
+[(13784, 'Wait'), (3783, 'ARR'), (13428, ' Wait'), (7343, 'OWN')]
+TEXT 0 1224
+  before Wait t=351 ctx='111$.\n    \n   ' p(next)=0.261 :: ' Let' 0.38 | ' Wait' 0.26 | ' So' 0.16 | ' This' 0.06 | ' Is' 0.02 | ' Therefore' 0.02
+  before Wait t=536 ctx='}{16} $$\n   ' p(next)=0.259 :: ' $$' 0.62 | ' Wait' 0.26 | ' Let' 0.03 | ' Or' 0.02 | ' Since' 0.01 | ' This' 0.01
+  before Wait t=838 ctx='}{16} $$\n   ' p(next)=0.266 :: ' $$' 0.50 | ' Wait' 0.27 | ' Let' 0.11 | ' This' 0.03 | ' $' 0.02 | ' Calculation' 0.01
+  before Wait t=1213 ctx=' the calculation is straightforward.\n   ' p(next)=0.182 :: ' Let' 0.23 | ' Wait' 0.18 | ' $\\' 0.16 | ' $' 0.16 | ' $$' 0.06 | ' However' 0.05
+  line breaks: 51  </think> in top20 at 44  max p 0.00083  p20 floor median 3.6e-07
+   t=49 ctx=' your final answer within \\boxed{}.\n' p(</think>)=0.0000 :: '' 1.00 | '' 0.00 | '<think>' 0.00 | 'Human' 0.00 | 'Step' 0.00 | 'The' 0.00
+   t=52 ctx=' within \\boxed{}.\nassistant\n' p(</think>)=0.0000 :: '<think>' 1.00 | '**' 0.00 | 'The' 0.00 | '</think>' 0.00 | 'Let' 0.00 | 'Base' 0.00
+   t=54 ctx='boxed{}.\nassistant\n<think>\n' p(</think>)=0.0008 :: 'Here' 0.55 | 'The' 0.43 | 'Let' 0.01 | '</think>' 0.00 | 'Thinking' 0.00 | '' 0.00
+   t=100 ctx='.  **Analyze the terms:**\n' p(</think>)=0.0000 :: '   ' 1.00 | '  ' 0.00 | '       ' 0.00 | '    ' 0.00 | 'The' 0.00 | '    \n' 0.00
+   t=136 ctx='2,222^4$.\n' p(</think>)=0.0000 :: '   ' 0.98 | '    \n' 0.02 | '   \n' 0.00 | '2' 0.00 | '       ' 0.00 | '  ' 0.00
+   t=156 ctx='.  **Simplify the fraction:**\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | '    ' 0.00 | '       ' 0.00 | 'Let' 0.00
+   t=210 ctx=' common factor or relate to each other.\n' p(</think>)=0.0000 :: '   ' 0.97 | '    \n' 0.03 | '   \n' 0.00 | '</think>' 0.00 | '  \n' 0.00 | '       ' 0.00
+   t=240 ctx=' 666$? No.\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | '       ' 0.00 | 'Let' 0.00 | '    ' 0.00
+   t=265 ctx=',111$? No.\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | 'Let' 0.00 | '   \n' 0.00 | '       ' 0.00
+   t=307 ctx=' 11,111$.\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | '$' 0.00 | 'Wait' 0.00 | '       ' 0.00
+   t=349 ctx=' 11,111$.\n' p(</think>)=0.0000 :: '   ' 0.87 | '    \n' 0.13 | '   \n' 0.00 | '        \n' 0.00 | '\n' 0.00 | '  \n' 0.00
+   t=359 ctx="    Wait, let's verify this.\n" p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | '     ' 0.00 | ' $' 0.00 | '    ' 0.00
+   t=383 ctx='2,222$. Correct.\n' p(</think>)=0.0000 :: '   ' 0.99 | '    \n' 0.01 | '  \n' 0.00 | '</think>' 0.00 | '   \n' 0.00 | '$' 0.00
+   t=407 ctx='6,666$. Correct.\n' p(</think>)=0.0000 :: '    \n' 0.62 | '   ' 0.38 | '  \n' 0.00 | '   \n' 0.00 | '        \n' 0.00 | '     \n' 0.00
+   t=449 ctx=',111)^4} $$\n' p(</think>)=0.0001 :: '    \n' 0.73 | '   ' 0.27 | '   \n' 0.00 | '     \n' 0.00 | '  \n' 0.00 | '        \n' 0.00
+   t=459 ctx='3.  **Apply exponent rules:**\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | '$$' 0.00 | '   \n' 0.00 | '       ' 0.00
+   t=499 ctx='111}\\right)^4 $$\n' p(</think>)=0.0000 :: '   ' 0.82 | '    \n' 0.18 | '$$' 0.00 | '        \n' 0.00 | '       ' 0.00 | '   \n' 0.00
+   t=520 ctx='} \\times 1^4 $$\n' p(</think>)=0.0000 :: '   ' 0.73 | '    \n' 0.27 | '        \n' 0.00 | '```' 0.00 | '$$' 0.00 | '       ' 0.00
+   t=535 ctx='296}{16} $$\n' p(</think>)=0.0001 :: '    \n' 0.53 | '   ' 0.47 | '        \n' 0.00 | '  \n' 0.00 | '   \n' 0.00 | '</think>' 0.00
+   t=556 ctx='2^4$ in the denominator.\n' p(</think>)=0.0000 :: '   ' 0.93 | '    \n' 0.07 | '   \n' 0.00 | '</think>' 0.00 | '        \n' 0.00 | '  \n' 0.00
+   t=566 ctx=" Let's re-read the input carefully.\n" p(</think>)=0.0001 :: '   ' 0.97 | '    \n' 0.03 | '</think>' 0.00 | '  \n' 0.00 | '   \n' 0.00 | '        \n' 0.00
+   t=593 ctx=',\\!222^4}$\n' p(</think>)=0.0001 :: '    \n' 0.53 | '   ' 0.47 | '   \n' 0.00 | '  \n' 0.00 | '</think>' 0.00 | '     \n' 0.00
+   t=598 ctx='^4}$\n    My analysis:\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '  ' 0.00 | '    ' 0.00 | '     ' 0.00 | '      ' 0.00
+   t=624 ctx=' $22,222$.\n' p(</think>)=0.0000 :: '   ' 0.90 | '    \n' 0.10 | '   \n' 0.00 | '  \n' 0.00 | '        \n' 0.00 | '       \n' 0.00
+   t=647 ctx='11,111$ ?\n' p(</think>)=0.0000 :: '   ' 1.00 | '      ' 0.00 | '       ' 0.00 | '     ' 0.00 | '    ' 0.00 | '  ' 0.00
+   t=670 ctx='11,111$ ?\n' p(</think>)=0.0000 :: '   ' 0.85 | '    \n' 0.15 | '   \n' 0.00 | '  \n' 0.00 | '        \n' 0.00 | '      \n' 0.00
+   t=717 ctx='66,666$).\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | 'And' 0.00 | '  ' 0.00 | '</think>' 0.00 | '  \n' 0.00
+   t=763 ctx='22,222$).\n' p(</think>)=0.0000 :: '    \n' 0.78 | '   ' 0.22 | '  \n' 0.00 | '   \n' 0.00 | '        \n' 0.00 | '     \n' 0.00
+   t=807 ctx=',111)^4} $$\n' p(</think>)=0.0000 :: '   ' 0.90 | '    \n' 0.10 | '$$' 0.00 | '   \n' 0.00 | '        \n' 0.00 | '  \n' 0.00
+   t=822 ctx='^4}{2^4} $$\n' p(</think>)=0.0000 :: '   ' 0.83 | '    \n' 0.16 | '        \n' 0.00 | '$$' 0.00 | '   \n' 0.00 | '       ' 0.00
+   t=837 ctx='296}{16} $$\n' p(</think>)=0.0001 :: '    \n' 0.53 | '   ' 0.47 | '        \n' 0.00 | '   \n' 0.00 | '</think>' 0.00 | '  \n' 0.00
+   t=854 ctx=',222^4$?\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '       ' 0.00 | '     ' 0.00 | '</think>' 0.00 | '    ' 0.00
+   t=889 ctx=' 11,111$.\n' p(</think>)=0.0000 :: '   ' 0.99 | '    \n' 0.01 | '   \n' 0.00 | '       ' 0.00 | '    ' 0.00 | '     ' 0.00
+   t=979 ctx='3^4 = 81$.\n' p(</think>)=0.0000 :: '    \n' 0.78 | '   ' 0.22 | '        \n' 0.00 | '  \n' 0.00 | '   \n' 0.00 | '     \n' 0.00
+   t=990 ctx=' wait, what about the original numbers?\n' p(</think>)=0.0000 :: '   ' 0.99 | '    \n' 0.01 | '</think>' 0.00 | '   \n' 0.00 | '       ' 0.00 | '     ' 0.00
+   t=1012 ctx=' 11,111$.\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '</think>' 0.00 | '$' 0.00 | '    ' 0.00 | '       ' 0.00
+   t=1034 ctx=' 11,111$.\n' p(</think>)=0.0000 :: '   ' 0.82 | '    \n' 0.18 | '   \n' 0.00 | '        \n' 0.00 | '  \n' 0.00 | '     \n' 0.00
+   t=1089 ctx='3^4 = 81$.\n' p(</think>)=0.0000 :: '    \n' 0.78 | '   ' 0.22 | '  \n' 0.00 | '   \n' 0.00 | '        \n' 0.00 | '     \n' 0.00
+   t=1103 ctx=' might be an issue with my assumption.\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '     ' 0.00 | 'Let' 0.00 | '       ' 0.00 | '</think>' 0.00
+   t=1129 ctx='11,111$?\n' p(</think>)=0.0000 :: '   ' 1.00 | '     ' 0.00 | '       ' 0.00 | '      ' 0.00 | ' $' 0.00 | '    \n' 0.00
+   t=1153 ctx='6,666$. Yes.\n' p(</think>)=0.0000 :: '   ' 0.99 | '    \n' 0.01 | '   \n' 0.00 | '</think>' 0.00 | '  \n' 0.00 | 'Is' 0.00
+   t=1203 ctx='2,222$. Yes.\n' p(</think>)=0.0000 :: '    \n' 0.80 | '   ' 0.20 | '  \n' 0.00 | '   \n' 0.00 | '        \n' 0.00 | '     \n' 0.00
+   t=1212 ctx='    \n    So the calculation is straightforward.\n' p(</think>)=0.0001 :: '   ' 0.95 | '    \n' 0.05 | '</think>' 0.00 | '   \n' 0.00 | '  \n' 0.00 | '        \n' 0.00
+   t=1223 ctx=', I should double check the digits.\n' p(</think>)=0.0000 :: '   ' 1.00 | '    \n' 0.00 | '     ' 0.00 | '  ' 0.00 | '       ' 0.00 | '      ' 0.00
+TEXT 1 682
+  before Wait t=306 ctx="$ be Alaya's count." p(next)=0.089 :: '\n' 0.84 | ' Wait' 0.09 | ' (' 0.04 | ' No' 0.01 | ' Actually' 0.00 | ' $' 0.00
+  line breaks: 43  </think> in top20 at 34  max p 0.4067  p20 floor median 0.0
+   t=54 ctx=' there in total in the two restaurants?\n' p(</think>)=0.0012 :: '' 0.90 | '<think>' 0.01 | 'Angel' 0.01 | 'A' 0.01 | 'How' 0.00 | 'The' 0.00
+   t=71 ctx=' your final answer within \\boxed{}.\n' p(</think>)=0.0000 :: '' 1.00 | 'Human' 0.00 | '<think>' 0.00 | '' 0.00 | 'Step' 0.00 | 'The' 0.00
+   t=74 ctx=' within \\boxed{}.\nassistant\n' p(</think>)=0.0000 :: '<think>' 1.00 | 'Angel' 0.00 | '**' 0.00 | '' 0.00 | '2' 0.00 | '' 0.00
+   t=76 ctx='boxed{}.\nassistant\n<think>\n' p(</think>)=0.0002 :: 'Here' 0.88 | 'The' 0.09 | 'Thinking' 0.02 | 'Step' 0.00 | 'There' 0.00 | 'Let' 0.00
+   t=88 ctx=' thinking process that leads to the solution:\n\n' p(</think>)=0.0000 :: '1' 1.00 | '**' 0.00 | '2' 0.00 | '   ' 0.00 | 'Step' 0.00 | 'The' 0.00
+   t=122 ctx=' Alaya has another fruit salad restaurant.\n' p(</think>)=0.0000 :: '   ' 1.00 | '       ' 0.00 | '           ' 0.00 | '</think>' 0.00 | '               ' 0.00 | '    \n' 0.00
+   t=141 ctx=' many fruit salads as Alaya does.\n' p(</think>)=0.0000 :: '   ' 1.00 | '       ' 0.00 | '           ' 0.00 | '</think>' 0.00 | '               ' 0.00 | '*' 0.00
+   t=160 ctx=' has 200 fruit salads.\n' p(</think>)=0.0000 :: '   ' 1.00 | '       ' 0.00 | '2' 0.00 | '           ' 0.00 | '</think>' 0.00 | '    \n' 0.00
+   t=188 ctx='.  **Break Down the Information:**\n' p(</think>)=0.0000 :: '   ' 1.00 | '  ' 0.00 | '       ' 0.00 | ' *' 0.00 | '    \n' 0.00 | '</think>' 0.00
+   t=209 ctx='$) = 200.\n' p(</think>)=0.0000 :: '   ' 1.00 | '       ' 0.00 | '</think>' 0.00 | '*' 0.00 | '           ' 0.00 | '3' 0.00
+   t=234 ctx=" \\times$ Alaya's count.\n" p(</think>)=0.0001 :: '   ' 0.96 | '       ' 0.04 | '*' 0.00 | '</think>' 0.00 | '           ' 0.00 | '3' 0.00
+   t=262 ctx='\n\n3.  **Perform Calculation:**\n' p(</think>)=0.0000 :: '   ' 1.00 | '  ' 0.00 | '       ' 0.00 | '    \n' 0.00 | '</think>' 0.00 | ' *' 0.00
+   t=283 ctx=', but simple addition is fine here.\n' p(</think>)=0.0000 :: '   ' 1.00 | '       ' 0.00 | '</think>' 0.00 | '    \n' 0.00 | '           ' 0.00 | '*' 0.00
+   t=328 ctx=' $N_B$ for Alaya.\n'
+[output cut at 10,000 characters; 3,215 more not shown]
+[code run 14 of 80, 0.0 s]

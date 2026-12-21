@@ -1,0 +1,22 @@
+C (single-line bulleted) at line breaks by rep: 0:0.09 1:0.30 2:0.43 3:0.49 4:0.52 5:0.55 6:0.56 7:0.57 8:0.59 9:0.60 12:0.67 18:0.72 24:0.77 30:0.79 36:0.81
+D (4-line cycle) at line breaks, cycles 0-3 then 8,17: -0.14 0.19 0.26 0.19 0.46 0.50 0.63 0.83 0.68 0.90 0.75 0.86 0.55 0.98 0.74 0.92 | 0.49 0.92 0.73 1.09 | 0.40 0.85 0.72 1.09
+A at line breaks from t=246: 246:0.15 272:-0.17 303:-0.11 331:-0.13 341:0.10 360:-0.02 388:0.17 416:0.26 444:0.38 472:0.44 500:0.47 528:0.52 556:0.52 584:0.56 612:0.59 640:0.61 668:0.65 696:0.64 707:0.02 717:-0.04 727:0.36 737:0.56 747:0.58 757:0.60 767:0.63 777:0.64 787:0.66 797:0.68 807:0.73 817:0.75 827:0.74 837:0.72
+B closing 0.02 ; A Ready(303) -0.11
+|col| 0.300 ; nats/unit: </think> 0.06 indent -0.04 Okay 0.20 Wait -0.01 ; vocab sd 0.08
+column promotes: [('ick', 0.6), ('rik', 0.6), ('Ak', 0.6), ('mk', 0.6), ('ak', 0.6), ('ARK', 0.6), ('rek', 0.6), ('AK', 0.6)]  suppresses: [('夏侯', -0.3), ('篆', -0.3), ('荆门', -0.3), (' Merrill', -0.3), ('郡主', -0.3), ('纱布', -0.3), ('贵人', -0.3), (' SSA', -0.3)]
+top non-loop activations (act, pass, text, t, context -> next):
+   1.81 p5/0 t=371 ' if "four times as many books' -> ' as'
+   1.69 p5/0 t=368 ' Wait, what if "four times' -> ' as'
+   1.47 p5/0 t=370 ' what if "four times as many' -> ' books'
+   1.42 p4/0 t=574 ' Input: $\\frac{66' -> ',\\'
+   1.41 p9/0 t=165 ' the air half the number of times' -> ' Jen'
+   1.35 p5/0 t=314 ' if "four times as many books' -> ' as'
+   1.34 p9/1 t=189 '   "Zig wrote four times' -> ' as'
+   1.30 p9/1 t=191 'Zig wrote four times as many' -> ' books'
+   1.27 p4/0 t=545 ' the problem has $22,' -> '2'
+   1.27 p4/0 t=906 '6^4}{22,' -> '2'
+   1.27 p9/0 t=164 ' in the air half the number of' -> ' times'
+   1.26 p4/0 t=871 '4$, then $(22,' -> '2'
+non-loop all tokens: n=3448 mean 0.033 sd 0.329; share >0.5: 0.1030; >0.8: 0.0267
+
+[code run 36 of 80, 0.9 s]

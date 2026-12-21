@@ -1,0 +1,15 @@
+gsm8k_train_4764 div@ 1457 of 4246 | ctx ' + 15 \\times 0.40$? No, that would be double counting. "More" usually ' | ORIG: 'implies addition. But wait, does "take 4' | EDIT: "means relative to the base.\n    *   Let'"
+gsm8k_train_6839 div@ 766 of 37501 | ctx 'hould calculate the exact dollar amount spent.\n        Amount spent = ' | ORIG: '$\\frac{1}{4} \\times R$.\n        Amount s' | EDIT: 'Initial Amount $\\times \\frac{1}{4}$.\n   '
+gsm8k_train_4131 div@ 597 of 20988 | ctx 'income (which is usually just Gross Salary minus deductions, but here ' | ORIG: 'I need to find G first). Actually, looki' | EDIT: 'we are dealing with a simplified scenari'
+gsm8k_train_7332 div@ 824 of 27174 | ctx 'I_3$), then a fourth item ($I_4$), or maybe just one item beyond that?' | ORIG: '\n    *   Actually, reading again: "He pa' | EDIT: " Let's check the phrasing again.\n    *  "
+gsm8k_train_4226 div@ 682 of 15632 | ctx 'y.\n        *   Let\'s look at the phrasing: "If there are 8 slices..." ' | ORIG: 'This establishes the baseline unit.\n    ' | EDIT: '(This is an initial state description). '
+gsm8k_train_4711 div@ 304 of 17044 | ctx "ter $k$ is skipped if $k \\pmod 3 = 0$, or simply she doesn't read it)." | ORIG: ' Wait, let me re-read carefully. "She sk' | EDIT: '\n    *   **Reading Time:** 20 minutes pe'
+gsm8k_train_5699 div@ 673 of 4257 | ctx '   Total = Initial Amount - Given Away Amount.\n    *   Alternatively, ' | ORIG: '"Kept" = Total - Given Away.\n\n3.  **Step' | EDIT: 'Keep = Initial Amount - Given Away Amoun'
+th_train_algebra_357 div@ 356 of 13374 | ctx '& Strategy:**\n    *   The expression $x + \\frac{1}{x}$ looks like it c' | ORIG: 'an be expanded using polynomial division' | EDIT: 'ould be solved using polynomial methods '
+h_train_algebra_1551 div@ 1224 of 16920 | ctx 'ors or relates to the coefficients.\n    *   $5x^2 + 8xy + 5y^2$. This ' | ORIG: "doesn't factor nicely into real numbers " | EDIT: 'looks like a quadratic form.\n    *   Wai'
+_and_probability_120 div@ 806 of 10400 | ctx 'actorials in the numerator and denominator:\n        *   $1293! / 1! = ' | ORIG: '1293 \\times 1292! / 1!$? No, wait.\n     ' | EDIT: "\\text{something}$\n        *   Wait, let'"
+_and_probability_479 div@ 173 of 18373 | ctx 'wants to compute the binomial coefficient $\\binom{6}{3}$.\n    *   The ' | ORIG: 'request asks for a step-by-step reasonin' | EDIT: 'prompt asks for a step-by-step reasoning'
+Counter({'other': 63, 'final_at_divergence': 1})
+mid-line " final" count in first 20k chars: orig 93 edited 127
+
+[code run 50 of 80, 0.1 s]

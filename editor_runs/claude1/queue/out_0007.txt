@@ -1,0 +1,8 @@
+edited []
+gen_1.jsonl 11889610
+notes.md 296
+splits.json 6677
+gen_1.jsonl 128 ['id', 'source', 'sample', 'prompt', 'text', 'tokens', 'cut', 'extracted', 'correct', 'failure']
+{'id': 'gsm8k_train_6374', 'source': 'gsm8k', 'sample': 0, 'prompt': '<|im_start|>user\nJen and Tyler are gymnasts practicing flips. Jen is practicing the triple-flip while Tyler is practicing the double-flip. Jen did six...', 'text': "Here's my thought process for solving this word problem:\n\n1.  **Analyze the Request:**\n    *   **Characters:** Jen and Tyler (gymnasts).\n    *   **Act...", 'tokens': 32768, 'cut': True, 'extracted': None, 'correct': False, 'failure': 'cut_at_max_tokens'}
+
+[code run 7 of 80, 0.2 s]

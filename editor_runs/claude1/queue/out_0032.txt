@@ -1,0 +1,14 @@
+c=0.591 rms_pre=0.268 |new col|=0.672 (orig 0.299)
+new column, nats per unit act: </think> 2.66 indent -3.44 Okay 1.23 OK 1.02 Wait 0.24 nl -1.18 ; vocab sd 0.21
+top promoted: [('</think>', 2.7), ('."</', 1.6), ('>,</', 1.5), ('-ok', 1.4), (').-', 1.4), ('**–', 1.4), ('-</', 1.4), (' alright', 1.4), ('ocate', 1.4), ('」**', 1.3), ('…*', 1.3), ('ocado', 1.3)]
+most suppressed: [('   ', -3.4), ('  ', -2.6), ('    ', -2.5), ('     ', -2.5), ('       ', -2.2), ('      ', -2.0), (' ', -2.0), ('           ', -1.8)]
+Traceback (most recent call last):
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 96, in main
+    _run(open(path).read(), ns)
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 73, in _run
+    v = eval(compile(ast.Expression(last.value), "<block>", "eval"), ns)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 11, in <module>
+ValueError: unsupported format character 'v' (0x76) at index 369
+
+[code run 32 of 80, 0.9 s]

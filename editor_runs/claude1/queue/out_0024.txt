@@ -1,0 +1,11 @@
+dims used 1015
+303 inter s=0.255  corr(true attn, recon)=0.546  norm true 7.319 recon 2.217
+303 block s=0.256  corr(true attn, recon)=0.521  norm true 7.320 recon 2.984
+717 inter s=0.253  corr(true attn, recon)=0.534  norm true 8.219 recon 2.165
+717 block s=0.256  corr(true attn, recon)=0.504  norm true 8.221 recon 2.997
+837 inter s=0.214  corr(true attn, recon)=0.601  norm true 5.808 recon 2.195
+837 block s=0.217  corr(true attn, recon)=0.539  norm true 5.813 recon 3.036
+696 inter s=0.231  corr(true attn, recon)=0.549  norm true 7.577 recon 2.200
+696 block s=0.233  corr(true attn, recon)=0.520  norm true 7.581 recon 3.016
+
+[code run 24 of 80, 2.3 s]

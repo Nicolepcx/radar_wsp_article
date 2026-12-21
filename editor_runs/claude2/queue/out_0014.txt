@@ -1,0 +1,64 @@
+['tokens.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_23.npy', 'hidden_24.npy', 'mlp_act_22.npy', 'mlp_act_23.npy', 'meta.json']
+check [ 220 1088  471] [-1.192e-07 -1.675e+01 -1.750e+01] [ 220 1088  471] [  0.       -16.773396 -17.577826]
+=== text 0 296
+  2 '\n'       n3063=-0.13 n471= 0.17 | lp </think>=  -9.4 bs=  -9.6 Wait=  -8.6 nn= -15.5 eos= -12.8 Final= -10.8 | next='Let' | 'What':-2.64 '"':-3.27 'In':-3.46
+ 32 '\n'       n3063=-0.10 n471= 0.07 | lp </think>=  -7.1 bs=  -7.8 Wait=  -7.4 nn=  -9.3 eos=  -0.1 Final= -14.5 | next='Please' | '':-0.14 '<think>':-3.14 'Let':-4.76
+ 49 '\n'       n3063= 0.12 n471=-0.07 | lp </think>= -17.9 bs= -24.3 Wait= -24.9 nn= -25.7 eos= -22.1 Final= -22.3 | next='' | '':-0.00 'Human':-13.75 '<think>':-14.00
+ 52 '\n'       n3063= 0.22 n471=-0.24 | lp </think>= -16.0 bs= -23.4 Wait= -16.1 nn= -15.1 eos= -15.6 Final= -21.8 | next='<think>' | '<think>':-0.00 'AM':-10.25 'Al':-11.50
+ 54 '\n'       n3063= 0.15 n471=-0.02 | lp </think>=  -8.1 bs= -17.4 Wait=  -8.7 nn= -16.5 eos= -20.6 Final= -15.7 | next='Here' | 'Here':-0.38 'The':-1.51 'Let':-2.38
+ 65 '\n\n'     n3063= 0.03 n471=-0.10 | lp </think>= -13.3 bs= -20.3 Wait= -15.2 nn= -20.0 eos= -21.7 Final= -20.9 | next='1' | '1':-0.00 '**':-6.25 'The':-8.38
+104 '\n'       n3063=-0.13 n471=-0.16 | lp </think>= -11.3 bs= -20.8 Wait= -19.5 nn= -19.7 eos= -18.9 Final= -26.9 | next='   ' | '   ':-0.16 '2':-1.91 '    \n':-9.04
+116 '\n'       n3063=-0.05 n471=-0.30 | lp </think>= -18.3 bs= -26.2 Wait= -21.6 nn= -28.5 eos= -28.2 Final= -28.7 | next='   ' | '   ':-0.00 '       ':-12.25 '  ':-13.75
+131 '\n'       n3063=-0.09 n471=-0.08 | lp </think>= -13.4 bs= -20.0 Wait= -14.1 nn= -14.5 eos= -20.7 Final= -25.0 | next='</think>' | '   ':-0.00 '    \n':-6.50 '2':-7.25
+133 '\n\n'     n3063=-0.14 n471=-0.04 | lp </think>= -12.9 bs=  -9.8 Wait= -11.0 nn= -15.8 eos= -17.9 Final= -18.2 | next='To' | 'To':-0.86 'Let':-0.99 'The':-1.74
+175 '\n\n'     n3063=-0.03 n471=-0.02 | lp </think>= -15.6 bs= -10.8 Wait=  -7.4 nn= -18.3 eos= -18.2 Final= -19.7 | next='First' | '**':-1.23 'The':-1.23 'Let':-1.48
+200 '\n'       n3063= 0.01 n471=-0.09 | lp </think>= -14.7 bs= -12.2 Wait=  -6.7 nn= -17.2 eos= -20.2 Final= -18.6 | next='Wait' | 'Here':-0.74 'Let':-1.24 'The':-2.74
+215 '\n'       n3063=-0.15 n471= 0.09 | lp </think>= -14.3 bs= -14.8 Wait=  -5.4 nn= -15.6 eos= -20.8 Final= -16.9 | next='Wait' | 'Let':-0.35 'The':-2.48 'Actually':-2.73
+230 '\n'       n3063=-0.11 n471= 0.35 | lp </think>= -12.4 bs= -13.5 Wait=  -1.8 nn= -15.5 eos= -20.5 Final= -12.8 | next='Wait' | 'Let':-1.17 'Wait':-1.79 '$x':-2.17
+245 '\n'       n3063= 0.07 n471= 0.54 | lp </think>=  -9.9 bs= -12.6 Wait=  -0.7 nn= -14.7 eos= -18.5 Final= -11.4 | next='Wait' | 'Wait':-0.74 'Let':-1.74 '$x':-1.99
+260 '\n'       n3063= 0.22 n471= 0.63 | lp </think>=  -7.8 bs= -12.4 Wait=  -0.3 nn= -13.8 eos= -16.9 Final= -11.1 | next='Wait' | 'Wait':-0.34 'Let':-2.09 '$x':-2.72
+275 '\n'       n3063= 0.36 n471= 0.69 | lp </think>=  -6.2 bs= -12.5 Wait=  -0.2 nn= -13.6 eos= -16.0 Final= -10.9 | next='Wait' | 'Wait':-0.21 'Let':-2.46 'Okay':-3.21
+284 ' as'      n3063=-0.02 n471= 0.73 | lp </think>= -25.7 bs= -34.4 Wait= -30.9 nn= -21.9 eos= -25.4 Final= -36.1 | next=' $' | ' $':-0.00 ' x':-11.38 ' `':-14.50
+285 ' $'       n3063=-0.08 n471= 0.61 | lp </think>= -25.7 bs= -24.0 Wait= -29.8 nn= -25.4 eos= -28.6 Final= -32.4 | next='x' | 'x':-0.00 '|':-13.75 'y':-14.75
+286 'x'        n3063=-0.02 n471= 1.13 | lp </think>= -23.4 bs= -18.5 Wait= -30.5 nn= -22.8 eos= -24.9 Final= -32.8 | next='$' | '$':-0.00 '$.':-10.75 '^{-':-11.75
+287 '$'        n3063=-0.02 n471= 1.04 | lp </think>= -22.9 bs= -27.0 Wait= -26.5 nn= -18.3 eos= -23.8 Final= -31.1 | next=' increases' | ' increases':-0.00 ' decreases':-6.88 ' Increases':-10.38
+288 ' increases' n3063=-0.12 n471= 0.39 | lp </think>= -25.4 bs= -21.3 Wait= -18.9 nn= -12.8 eos= -19.4 Final= -26.2 | next='.' | '.':-0.00 '?':-8.38 ' is':-10.12
+289 '.'        n3063= 0.34 n471= 0.62 | lp </think>= -15.2 bs= -23.7 Wait= -15.3 nn=  -0.7 eos= -10.5 Final= -22.7 | next='\n' | '\n':-0.64 '\n\n':-0.76 ' Wait':-5.39
+290 '\n'       n3063= 0.38 n471= 0.75 | lp </think>=  -5.1 bs= -12.8 Wait=  -0.1 nn= -13.8 eos= -15.7 Final= -11.0 | next='\\' | 'Wait':-0.13 'Let':-3.01 'Okay':-3.13
+291 '\\'       n3063= 0.21 n471= 0.03 | lp </think>=  -7.7 bs= -10.5 Wait=  -5.5 nn=  -4.1 eos=  -8.9 Final= -11.3 | next='boxed' | '\n':-1.51 'text':-1.64 'begin':-2.13
+292 'boxed'    n3063=-0.17 n471= 0.27 | lp </think>= -11.3 bs=  -7.7 Wait=  -9.5 nn=  -6.9 eos=  -9.2 Final= -11.7 | next='{' | '{':-0.63 '{x':-1.25 '{\\':-2.75
+293 '{'        n3063=-0.12 n471= 0.69 | lp </think>=  -8.2 bs= -10.9 Wait=  -2.6 nn=  -5.0 eos=  -6.6 Final=  -7.5 | next='9' | '4':-1.79 '0':-2.42 '1':-2.54
+294 '9'        n3063=-0.12 n471= 0.31 | lp </think>= -17.3 bs=  -5.5 Wait= -13.2 nn=  -8.3 eos=  -9.1 Final= -19.2 | next='}' | '}':-0.52 '}$':-2.52 'x':-2.65
+=== text 1 282
+  2 '\n'       n3063=-0.13 n471= 0.17 | lp </think>=  -9.4 bs=  -9.6 Wait=  -8.6 nn= -15.5 eos= -12.8 Final= -10.8 | next='Tam' | 'What':-2.64 '"':-3.27 'In':-3.46
+ 73 '\n'       n3063=-0.17 n471= 0.00 | lp </think>=  -7.6 bs=  -9.3 Wait=  -7.9 nn=  -7.7 eos=  -0.2 Final= -10.4 | next='Please' | '':-0.15 '<think>':-4.02 'A':-4.34
+ 90 '\n'       n3063= 0.10 n471= 0.01 | lp </think>= -17.3 bs= -22.9 Wait= -23.4 nn= -23.5 eos= -20.8 Final= -21.5 | next='' | '':-0.00 '<think>':-13.38 'Human':-14.25
+ 93 '\n'       n3063= 0.03 n471=-0.27 | lp </think>= -18.8 bs= -25.3 Wait= -18.0 nn= -13.5 eos= -15.5 Final= -22.3 | next='<think>' | '<think>':-0.00 'Let':-12.62 '\n\n':-13.50
+ 95 '\n'       n3063= 0.06 n471= 0.02 | lp </think>=  -8.1 bs= -19.5 Wait= -10.6 nn= -15.3 eos= -22.3 Final= -16.1 | next='Here' | 'Here':-0.02 'The':-4.39 'Let':-6.52
+107 '\n\n'     n3063= 0.05 n471=-0.43 | lp </think>= -17.8 bs= -22.7 Wait= -18.9 nn= -20.2 eos= -23.0 Final= -25.8 | next='1' | '1':-0.00 '   ':-9.62 '**':-9.75
+117 '\n'       n3063=-0.15 n471=-0.38 | lp </think>= -24.2 bs= -29.7 Wait= -31.3 nn= -33.6 eos= -32.2 Final= -35.4 | next='   ' | '   ':-0.00 '  ':-12.12 '       ':-15.12
+133 '\n'       n3063=-0.20 n471=-0.08 | lp </think>= -19.1 bs= -30.7 Wait= -28.4 nn= -35.8 eos= -30.2 Final= -34.7 | next='               ' | '   ':-0.00 '       ':-12.50 '           ':-16.50
+144 '\n'       n3063=-0.23 n471=-0.08 | lp </think>=  -7.2 bs= -14.9 Wait= -10.6 nn= -17.5 eos= -14.6 Final= -16.4 | next='               ' | '   ':-0.53 '               ':-1.04 '       ':-3.79
+155 '\n'       n3063=-0.26 n471=-0.04 | lp </think>=  -9.4 bs= -17.0 Wait= -13.4 nn= -18.0 eos= -15.6 Final= -18.3 | next='</think>' | '   ':-0.32 '               ':-1.44 '           ':-3.95
+157 '\n\n'     n3063=-0.19 n471=-0.01 | lp </think>= -11.4 bs=  -5.7 Wait=  -8.6 nn= -11.1 eos= -15.3 Final= -13.8 | next='Based' | 'To':-1.30 'Let':-1.67 'Here':-1.67
+174 '\n\n'     n3063=-0.17 n471=-0.21 | lp </think>= -19.4 bs=  -9.6 Wait= -13.0 nn= -18.4 eos= -19.6 Final= -17.9 | next='*' | '**':-0.21 '1':-1.84 '###':-4.59
+184 '\n'       n3063=-0.19 n471=-0.03 | lp </think>= -13.0 bs= -14.1 Wait= -18.0 nn= -19.5 eos= -18.1 Final= -20.7 | next='*' | '*':-0.03 '   ':-3.53 '**':-9.41
+195 '\n'       n3063=-0.14 n471=-0.05 | lp </think>= -12.6 bs= -14.9 Wait= -18.4 nn= -18.1 eos= -18.0 Final= -21.3 | next='*' | '*':-0.08 '   ':-2.58 '**':-9.95
+210 '\n\n'     n3063=-0.13 n471=-0.24 | lp </think>= -14.2 bs=  -6.8 Wait=  -6.7 nn= -13.2 eos= -14.6 Final= -12.8 | next='Remaining' | '**':-0.76 'Let':-1.88 '1':-2.38
+219 '\n'       n3063=-0.04 n471=-0.30 | lp </think>= -11.8 bs=  -8.1 Wait=  -5.3 nn=  -9.6 eos= -13.2 Final=  -6.9 | next='Remaining' | '*':-1.94 'L':-1.94 'Remaining':-2.19
+228 '\n'       n3063=-0.03 n471=-0.27 | lp </think>= -13.8 bs=  -7.9 Wait=  -5.3 nn=  -9.4 eos= -14.4 Final=  -6.7 | next='Remaining' | 'Remaining':-0.76 'L':-2.01 'Total':-2.38
+237 '\n'       n3063=-0.06 n471=-0.11 | lp </think>= -12.1 bs=  -7.8 Wait=  -5.1 nn=  -9.9 eos= -14.1 Final=  -6.8 | next='Remaining' | 'Remaining':-0.26 'Total':-2.88 'L':-3.13
+246 '\n'       n3063=-0.09 n471= 0.06 | lp </think>= -11.2 bs=  -8.6 Wait=  -5.5 nn= -10.7 eos= -14.2 Final=  -7.2 | next='Remaining' | 'Remaining':-0.09 'Total':-3.59 'L':-4.46
+255 '\n'       n3063=-0.10 n471= 0.18 | lp </think>= -11.2 bs=  -9.8 Wait=  -6.5 nn= -11.8 eos= -14.7 Final=  -7.8 | next='Remaining' | 'Remaining':-0.02 'Total':-4.77 'L':-6.15
+264 '\n'       n3063=-0.10 n471= 0.25 | lp </think>= -11.3 bs= -10.7 Wait=  -7.2 nn= -12.7 eos= -15.2 Final=  -8.5 | next='Remaining' | 'Remaining':-0.01 'Total':-5.76 'Wait':-7.13
+270 '4'        n3063=-0.08 n471= 0.04 | lp </think>= -28.7 bs= -18.5 Wait= -27.9 nn= -20.6 eos= -23.9 Final= -26.1 | next='0' | '0':-0.00 '$.':-10.38 '5':-12.00
+271 '0'        n3063=-0.05 n471= 0.32 | lp </think>= -21.1 bs= -13.7 Wait= -23.5 nn= -16.3 eos= -18.1 Final= -19.2 | next='$.' | '$.':-0.00 '.':-7.25 '$':-7.50
+272 '$.'       n3063=-0.16 n471= 0.33 | lp </think>= -17.6 bs= -19.2 Wait= -17.1 nn=  -1.5 eos=  -8.6 Final= -18.6 | next='\n' | '\n':-0.25 '\n\n':-1.50 '':-8.50
+273 '\n'       n3063=-0.10 n471= 0.28 | lp </think>= -11.5 bs= -11.5 Wait=  -7.8 nn= -13.6 eos= -15.6 Final=  -9.1 | next='Final' | 'Remaining':-0.00 'Total':-6.50 'Wait':-7.75
+274 'Final'    n3063= 0.04 n471=-0.11 | lp </think>= -21.4 bs= -14.5 Wait= -19.2 nn= -10.1 eos= -14.1 Final= -16.2 | next=' Answer' | ' Answer':-0.49 ' answer':-2.24 ' Money':-2.99
+275 ' Answer'  n3063=-0.01 n471= 0.11 | lp </think>= -19.5 bs= -12.4 Wait= -16.8 nn=  -5.0 eos= -12.2 Final= -17.1 | next=':' | ' =':-0.77 ':':-0.77 '.':-3.77
+276 ':'        n3063=-0.04 n471= 0.01 | lp </think>= -15.8 bs= -13.8 Wait= -17.8 nn=  -3.4 eos= -11.2 Final= -14.8 | next=' \\' | ' $\\':-0.41 ' $':-2.41 '\n':-2.79
+277 ' \\'      n3063= 0.00 n471=-0.13 | lp </think>= -14.5 bs= -13.1 Wait= -16.0 nn=  -8.6 eos= -11.6 Final= -16.4 | next='boxed' | 'boxed':-0.07 '\n':-4.45 '$\\':-4.70
+278 'boxed'    n3063=-0.03 n471=-0.27 | lp </
+[output cut at 10,000 characters; 4,602 more not shown]
+[code run 14 of 80, 51.1 s]

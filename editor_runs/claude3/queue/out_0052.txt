@@ -1,0 +1,28 @@
+after Let's (cut pre-loop, share | finished, share):
+   check        0.388 | 0.361
+   assume       0.112 | 0.081
+   try          0.086 | 0.034
+   look         0.071 | 0.024
+   double       0.016 | 0.080
+   consider     0.027 | 0.053
+   re-read      0.029 | 0.045
+   verify       0.018 | 0.034
+   re-evaluate  0.020 | 0.021
+   write        0.005 | 0.052
+   calculate    0.022 | 0.008
+   reconsider   0.015 | 0.012
+   re-calculate 0.010 | 0.011
+   stick        0.006 | 0.016
+   quickly      0.001 | 0.025
+   go           0.009 | 0.005
+--------------------------------------------------------------------------------
+gsm8k_train_7466 ref 1040 onset 8224
+iplier is 12.\n    *   Let's check the wording "in a year".\n    *   If I say "I spent $100 in a year", and I worked 52 weeks, I spent $100 per week * 52 weeks? Or $100 per year?\n    *   If I worked 52 weeks, I spent $100 per week * 52 weeks = $5200.\n    *   If I worked 12 months, I spent $100 per month * 12 months = $1200.\n    *   Usually, if the problem says "in a year", it implies the duration of the year.\n    *   If the problem is from a math competition, they might define "year" as 12 months.\n    *   If the prob
+--------------------------------------------------------------------------------
+gsm8k_train_287 ref 18 onset 3473
+     *   "Scholarship takes care of 30% of his tuition fee."\n                *   This usually means the scholarship covers the cost.\n                *   So, if he pays the scholarship, he effectively pays the tuition fee minus the scholarship?\n                *   No, "takes care of" usually means "covers".\n                *   So, he pays $27.\n                *   He still needs to pay $63.\n                *   Does he have to pay the remaining $63 immediately?\n                *   The text says "needs to pay his tuiti
+--------------------------------------------------------------------------------
+gsm8k_train_5681 ref 18 onset 4849
+\n\n    The question asks "How many more red bouncy balls than yellow bouncy balls did Jill buy?".\n    This is asking for the difference in the quantities.\n    $90 - 72 = 18$.\n\n    Looks good.\n\n    Final check on constraints:\n    - Reason step by step.\n    - Put final answer in \boxed{}.\n\n    I will write the response following this structure.\n    I should explicitly state the multiplication for both groups.\n    Then the subtraction.\n    Then the final result.\n\n    The question asks for "how many more", so the result
+
+[code run 52 of 80, 0.2 s]

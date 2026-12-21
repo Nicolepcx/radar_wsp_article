@@ -1,0 +1,19 @@
+          n  any_commit  mean_commit  med_fail  any_fail  close_on_commit
+closed                                                                   
+False   100        0.15        80.02       0.0      0.15             0.00
+True     92        0.84         3.93       2.0      0.79             0.37
+all commit lines 8364, immediately followed by </think>: 34 (0.004)
+cut answers with >=1 commit line: 15 of 100; with >=3: 5 ; median first failed commit at token 4855
+by source (cut): share with >=1 commit line: {'gsm8k': 0.21, 'math': 0.1}
+shortest first failed commit (id, token pos, total tokens, closed):
+                                         id  ff_tok  ntok  closed  n_commit
+19                         gsm8k_train_6147   236.0  2160    True         6
+96  math_train_counting_and_probability_572   518.0  1487    True         2
+27                          gsm8k_train_749   551.0  1077    True         1
+62                  math_train_algebra_1336   573.0  4441    True         9
+9                          gsm8k_train_5505   586.0  1030    True         2
+46                         gsm8k_train_4746   697.0  4056    True        11
+38                   math_train_algebra_135   771.0  3879    True        19
+29                         gsm8k_train_5848   852.0  3942    True        12
+
+[code run 53 of 80, 1.2 s]

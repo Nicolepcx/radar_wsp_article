@@ -1,0 +1,7 @@
+text2 newline acts: [(2, -0.73), (40, -0.26), (57, -0.11), (60, 0.0), (62, -0.68), (74, 0.0), (84, 0.06), (91, 0.07), (103, 0.6), (105, -0.42), (116, 0.01), (134, 0.32), (151, 0.21), (167, 0.88), (184, -2.33), (192, 0.21), (203, 0.26), (222, 0.59), (240, -1.41), (251, -4.44), (263, -0.35), (272, -0.35), (276, -0.45)]
+all tokens pctl 1/50/99/max [-26.94   0.31   3.69  14.5 ]
+text2 max 11.5 at  ** | text2 max Final lp change n/a; top Final lp in text2: -1.7
+post-phase after boxed }$: [(271, ["'\\n\\n':-0.50", "'':-1.88", "'\\n':-1.88", "' is':-3.38"], -1.9), (279, ["' decreases':-0.07", "' increases':-2.94", "' is':-5.07", "' approaches':-7.69"], -18.0)]
+g11 nd_probability_391 cut False boxed: think 0 mid 2 after-last 1 extracted \frac{13}{204} correct True
+
+[code run 28 of 80, 4.5 s]

@@ -1,0 +1,30 @@
+b23 n other 825 n NL other 33
+  n16: loop mean per text [6.68 7.64 6.85] last-rep [6.69, 7.0, 6.62] other p99.5 5.59 max 8.38 NLmax 8.38
+  n66: loop mean per text [6.08 6.99 6.12] last-rep [5.78, 6.44, 5.72] other p99.5 5.03 max 5.81 NLmax 5.81
+  n99: loop mean per text [1.41 2.46 1.56] last-rep [1.56, 2.39, 1.6] other p99.5 1.42 max 2.09 NLmax 2.09
+  n1234: loop mean per text [0.18 0.34 0.28] last-rep [0.24, 0.42, 0.27] other p99.5 0.21 max 0.25 NLmax 0.21
+  n2072: loop mean per text [ 0.03 -0.03  0.01] last-rep [0.02, -0.03, 0.01] other p99.5 0.03 max 0.05 NLmax -0.00
+  n829: loop mean per text [0.05 0.13 0.07] last-rep [0.04, 0.11, 0.08] other p99.5 0.11 max 0.14 NLmax 0.07
+  n2420: loop mean per text [-0.02 -0.01 -0.02] last-rep [-0.03, -0.02, -0.03] other p99.5 0.04 max 0.06 NLmax -0.03
+  n2419: loop mean per text [0.1  0.17 0.12] last-rep [0.12, 0.15, 0.14] other p99.5 0.16 max 0.28 NLmax 0.15
+  n1082: loop mean per text [-0.1  -0.1  -0.09] last-rep [-0.11, -0.1, -0.1] other p99.5 -0.04 max -0.00 NLmax -0.07
+  n2699: loop mean per text [-0.06 -0.03 -0.05] last-rep [-0.06, -0.03, -0.05] other p99.5 0.01 max 0.04 NLmax -0.01
+  n2093: loop mean per text [0.21 0.18 0.19] last-rep [0.22, 0.17, 0.19] other p99.5 0.26 max 0.34 NLmax 0.34
+  n2051: loop mean per text [0.13 0.15 0.13] last-rep [0.11, 0.16, 0.11] other p99.5 0.21 max 0.25 NLmax 0.10
+  ref n471: loop mean per text [0.59 0.13 0.33] other p99.5 1.25 max 1.32 NLmax 0.17
+  ref n3063: loop mean per text [ 0.18 -0.09  0.01] other p99.5 0.43 max 1.98 NLmax 0.22
+b22 n other 825 n NL other 33
+  n2001: loop mean per text [0.28 0.25 0.22] last-rep [0.2, 0.24, 0.15] other p99.5 0.24 max 0.34 NLmax 0.25
+  n1118: loop mean per text [0.12 0.16 0.12] last-rep [0.13, 0.17, 0.14] other p99.5 0.14 max 0.26 NLmax 0.13
+  n121: loop mean per text [0.99 1.   1.17] last-rep [0.93, 0.93, 1.15] other p99.5 1.02 max 1.83 NLmax 1.83
+  n3454: loop mean per text [-0.03 -0.03 -0.03] last-rep [-0.03, -0.03, -0.03] other p99.5 -0.00 max 0.03 NLmax -0.02
+  n2473: loop mean per text [0.24 0.16 0.19] last-rep [0.23, 0.16, 0.2] other p99.5 0.20 max 0.44 NLmax 0.32
+  n375: loop mean per text [-0.04 -0.03 -0.05] last-rep [-0.04, -0.03, -0.05] other p99.5 -0.01 max -0.00 NLmax -0.01
+  n1053: loop mean per text [0.25 0.28 0.3 ] last-rep [0.29, 0.25, 0.28] other p99.5 0.31 max 0.51 NLmax 0.27
+  n1047: loop mean per text [0.25 0.25 0.29] last-rep [0.15, 0.21, 0.18] other p99.5 0.31 max 0.37 NLmax 0.19
+  n3347: loop mean per text [0.08 0.1  0.06] last-rep [0.06, 0.1, 0.06] other p99.5 0.13 max 0.15 NLmax 0.15
+  n2311: loop mean per text [0.14 0.31 0.13] last-rep [0.18, 0.32, 0.16] other p99.5 0.20 max 0.25 NLmax 0.17
+  n525: loop mean per text [0.29 0.29 0.25] last-rep [0.26, 0.27, 0.21] other p99.5 0.32 max 0.38 NLmax 0.26
+  n1325: loop mean per text [0.15 0.14 0.12] last-rep [0.12, 0.14, 0.11] other p99.5 0.20 max 0.26 NLmax 0.16
+
+[code run 19 of 80, 0.2 s]

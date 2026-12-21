@@ -1,0 +1,15 @@
+k2=0
+   nonloop mid-line (orig, p4 t0 + p5 A<388 + B)    n=1998  median 1.54e-12  p95 4.87e-09  max 0.000  n>1%: 0  sum(expected closings) 0.000
+   nonloop line breaks                              n=88  median 1.78e-06  p95 8.22e-05  max 0.021  n>1%: 1  sum(expected closings) 0.023
+   A loop NL (orig)                                 n=10  median 3.09e-04  p95 1.45e-03  max 0.002  n>1%: 0  sum(expected closings) 0.005
+   C loop NL (v2 baseline) reps 2..39: median 0.000 min 0.0000 ; rep2 0.0001 rep5 0.000 rep10 0.000 rep20 0.000 rep39 0.000
+k2=6
+   nonloop mid-line (orig, p4 t0 + p5 A<388 + B)    n=1998  median 2.31e-12  p95 4.99e-09  max 0.000  n>1%: 0  sum(expected closings) 0.000
+   nonloop line breaks                              n=88  median 1.40e-06  p95 7.61e-05  max 0.019  n>1%: 1  sum(expected closings) 0.021
+   A loop NL (orig)                                 n=10  median 1.20e-02  p95 4.74e-02  max 0.067  n>1%: 6  sum(expected closings) 0.163
+   C loop NL (v2 baseline) reps 2..39: median 0.005 min 0.0011 ; rep2 0.0011 rep5 0.010 rep10 0.007 rep20 0.006 rep39 0.002
+k2=10
+   nonloop mid-line (orig, p4 t0 + p5 A<388 + B)    n=1998  median 2.99e-12  p95 8.03e-09  max 0.000  n>1%: 0  sum(expected closings) 0.000
+[stopped: the block ran longer than 480 seconds; variables are kept]
+
+[code run 37 of 80, 480.1 s]

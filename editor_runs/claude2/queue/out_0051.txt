@@ -1,0 +1,46 @@
+orig {('cut_post', 'lines'): 21, ('cut_think', 'lines'): 11, ('cut_think', 'noNL'): 3, ('cut_post', 'noNL'): 1}
+edit {('cut_think', 'noNL'): 26, ('cut_post', 'lines'): 13, ('cut_think', 'lines'): 7, ('cut_post', 'noNL'): 4}
+--- gsm8k_train_4764 orig: ok | last line starts @ 10268 of 52815 len 42546 | #"Final" anywhere 0 | in last line 0 final: 0
+   BEFORE last line: ' $15$ cups *now* and wants to drink $15$ cups *more*? No, that\'s "drinking $15$ cups now" and "drinking $15$ cups now".\n    *   Okay, let\'s step back.\n    *   "She drinks now" means she is drinking $15$ cups.\n    *   "She drinks now" means she drinks $X$ cups.\n'
+   LINE START: '    *   Wait, if she drinks $X$ cups now, and she drinks $X$ cups now, why mention "takes now"? Because she drinks $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now.'
+--- gsm8k_train_2962 orig: wrong | last line starts @ 12428 of 67479 len 55050 | #"Final" anywhere 0 | in last line 0 final: 0
+   BEFORE last line: 'e did three rides?\n                    *   Okay, let\'s assume the "ride count" is the number of groups.\n                    *   Wait, maybe the "three groups" implies he drove to three groups *and* gave rides to them. But the text says "dried for eight hours".\n'
+   LINE START: '                    Okay, maybe the "three groups" implies he drove to three locations. But we don\'t know the distance between them. We don\'t know the number of rides. We don\'t know how much gas was used. We don\'t know if he got paid for gas. We don\'t know if '
+--- gsm8k_train_6839 orig: ok | last line starts @ 6695 of 41267 len 34571 | #"Final" anywhere 0 | in last line 0 final: 0
+   BEFORE last line: 'frac{1}{2}$. That is $100$.\n        Wait, if she spends $\\frac{1}{2}$ of her money on a DVD, she keeps $\\frac{1}{2}$? No, she spends $\\frac{1}{2}$ of the money. That means she spends $100$.\n        So she has $150$ left after lunch? No, she spent $100$ on DVD.\n'
+   LINE START: '        Wait, if she spends $\\frac{1}{2}$ of her money on a DVD, does she keep $\\frac{1}{2}$? No, she keeps $\\frac{1}{2}$? No, she spends $\\frac{1}{2}$. So she keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{'
+--- gsm8k_train_6853 orig: cut_post | last line starts @ 18465 of 33117 len 14651 | #"Final" anywhere 2 | in last line 1 final: 1
+   BEFORE last line: '\n        *   Discount = $5\\%$.\n        *   Remaining Balance = $480 - (480 \\times 0.05) = 456$.\n        *   If the remaining balance is $456$, then the monthly payment is $152$.\n        *   Wait, if the remaining balance is $456$, why did I think it was $330$?\n'
+   LINE START: '        *„Final Check 2*: Why did I think the remaining balance is $330$?*"*"$480 - 150 = 330$.""*"$480 - 24 = 456$.""*"$480 - 150 = 330$.""*"$480 - 24 = 456$.""*"$480 - 150 = 330$.""*"$480 - 24 = 456$.""*"$480 - 150 = 330$.""*"$480 - 24 = 456$.""*"$480 - 150 '
+--- gsm8k_train_4131 orig: ok | last line starts @ 3683 of 87357 len 83673 | #"Final" anywhere 0 | in last line 0 final: 0
+   BEFORE last line: "are all costs. Therefore, Gross Salary must equal Taxes Paid plus Taxes Paid + Taxes Paid. Wait, no. That doesn't make sense.\n        *   Let's try the standard interpretation: Gross Salary = Taxes Paid + Taxes Paid + Taxes Paid. No, that's not how math works.\n"
+   LINE START: "        *   Let's try: Gross Salary = Taxes Paid + Taxes Paid + Taxes Paid. Wait, Income Tax is a percentage of Gross. Taxes are percentages of Gross. Property Tax is a flat fee. Sales Tax is a flat fee. Taxes are paid *from* Gross Salary. Taxes are deducted f"
+--- gsm8k_train_5182 orig: cut_post | last line starts @ 4215 of 67865 len 63649 | #"Final" anywhere 0 | in last line 0 final: 0
+   BEFORE last line: ' bought them, how many did she buy?\n            *   Perhaps the question is asking for the cost of each wand assuming she bought them *once*? No, that\'s unlikely.\n            *   Let\'s try to infer the number of wands. She buys "3 magic wands". She sells them.\n'
+   LINE START: '            *   Wait, maybe she buys them *individually*? No, "buys ... sells ...". Maybe she buys them *to her friends*? No, that\'s weird. Maybe she buys them *alone*? No, she buys them *to her friends*. Wait, maybe she buys them *once*? Or maybe she buys the'
+--- gsm8k_train_7332 orig: ok | last line starts @ 9507 of 54079 len 44571 | #"Final" anywhere 0 | in last line 0 final: 0
+--- gsm8k_train_1308 orig: cut_post | last line starts @ 16035 of 48438 len 32402 | #"Final" anywhere 47 | in last line 47 final: 47
+--- gsm8k_train_4711 orig: ok | last line starts @ 5519 of 82908 len 77388 | #"Final" anywhere 0 | in last line 0 final: 0
+--- gsm8k_train_2949 orig: wrong | last line starts @ 7426 of 55144 len 47717 | #"Final" anywhere 0 | in last line 0 final: 0
+--- gsm8k_train_4459 orig: cut_think | last line starts @ 2614 of 75911 len 73296 | #"Final" anywhere 0 | in last line 0 final: 0
+--- gsm8k_train_856 orig: ok | last line starts @ 15818 of 75833 len 60014 | #"Final" anywhere 10 | in last line 0 final: 0
+--- gsm8k_train_6878 orig: cut_think | last line starts @ 4345 of 63163 len 58817 | #"Final" anywhere 0 | in last line 0 final: 0
+--- ing_and_probability_50 orig: cut_post | last line starts @ 8805 of 40320 len 31514 | #"Final" anywhere 0 | in last line 0 final: 0
+--- math_train_algebra_749 orig: cut_post | last line starts @ 6112 of 62558 len 56445 | #"Final" anywhere 8 | in last line 8 final: 8
+--- termediate_algebra_855 orig: cut_think | last line starts @ 5668 of 43402 len 37733 | #"Final" anywhere 0 | in last line 0 final: 0
+--- _train_precalculus_610 orig: cut_post | last line starts @ 6531 of 33894 len 27362 | #"Final" anywhere 0 | in last line 0 final: 0
+--- ath_train_algebra_1337 orig: cut_think | last line starts @ 8765 of 55472 len 46706 | #"Final" anywhere 0 | in last line 0 final: 0
+--- ng_and_probability_411 orig: noans | last line starts @ 8910 of 80434 len 71523 | #"Final" anywhere 0 | in last line 0 final: 0
+--- _train_precalculus_589 orig: cut_think | last line starts @ 7863 of 60815 len 52951 | #"Final" anywhere 0 | in last line 0 final: 0
+--- termediate_algebra_675 orig: cut_think | last line starts @ 10363 of 53595 len 43231 | #"Final" anywhere 0 | in last line 0 final: 0
+--- ath_train_algebra_1551 orig: ok | last line starts @ 5766 of 48908 len 43141 | #"Final" anywhere 0 | in last line 0 final: 0
+--- ng_and_probability_120 orig: ok | last line starts @ 6558 of 74748 len 68189 | #"Final" anywhere 0 | in last line 0 final: 0
+--- ng_and_probability_479 orig: ok | last line starts @ 4422 of 55183 len 50760 | #"Final" anywhere 0 | in last line 0 final: 0
+--- _train_precalculus_362 orig: cut_post | last line starts @ 11743 of 34796 len 23052 | #"Final" anywhere 3 | in last line 1 final: 1
+--- math_train_algebra_157 orig: cut_post | last line starts @ 6988 of 48434 len 41445 | #"Final" anywhere 0 | in last line 0 final: 0
+--- math_train_algebra_788 orig: cut_think | last line starts @ 6176 of 46918 len 40741 | #"Final" anywhere 0 | in last line 0 final: 0
+--- _train_precalculus_156 orig: cut_post | last line starts @ 4741 of 62160 len 57418 | #"Final" anywhere 0 | in last line 0 final: 0
+--- _train_precalculus_460 orig: cut_post | last line starts @ 14071 of 46971 len 32899 | #"Final" anywhere 6 | in last line 1 final: 1
+--- math_train_algebra_199 orig: cut_post | last line starts @ 13598 of 64536 len 50937 | #"Final" anywhere 1 | in last line 0 final: 0
+
+[code run 51 of 80, 0.0 s]

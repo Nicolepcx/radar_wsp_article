@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "error": "the job failed: es/torch/nn/modules/linear.py\", line 134, in forward\n    return F.linear(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.82 GiB. GPU 0 has a total capacity of 23.55 GiB of which 2.00 GiB is free. Process 55281 has 13.09 GiB memory in use. Including non-PyTorch memory, this process has 8.45 GiB memory in use. Of the allocated memory 7.74 GiB is allocated by PyTorch, and 466.21 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+ "note": "a failed request does not count against the budget"
+}

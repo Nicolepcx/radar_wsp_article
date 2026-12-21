@@ -1,0 +1,46 @@
+before-Wait [351, 536, 838, 1213] other indents 35 indent tok '   '
+L16 n998  w_wait -0.23 | act before-Wait [-2.2  -2.88 -2.67 -1.84] | other indents mean -1.54 sd 1.17 | all tokens mean -0.33 sd 0.85 max 5.53 | text1 before-Wait(t=306) -5.00
+L17 n1915  w_wait 0.23 | act before-Wait [ 0.02 -0.03 -0.13  0.01] | other indents mean -0.00 sd 0.11 | all tokens mean -0.01 sd 0.10 max 1.66 | text1 before-Wait(t=306) -0.76
+L18 n881  w_wait 0.23 | act before-Wait [ 0.14 -0.09  0.07  0.08] | other indents mean 0.06 sd 0.28 | all tokens mean 0.01 sd 0.22 max 3.97 | text1 before-Wait(t=306) -0.03
+L20 n405  w_wait 0.15 | act before-Wait [-0.26 -0.59 -0.41 -0.14] | other indents mean -0.10 sd 0.22 | all tokens mean 0.02 sd 0.09 max 0.84 | text1 before-Wait(t=306) -0.47
+L22 n573  w_wait 0.23 | act before-Wait [-4.   -4.66 -4.38 -3.14] | other indents mean -1.37 sd 1.37 | all tokens mean -0.10 sd 0.55 max 4.97 | text1 before-Wait(t=306) -3.91
+L23 n346  w_wait -0.12 | act before-Wait [ 0.15  0.   -0.    0.  ] | other indents mean 0.02 sd 0.04 | all tokens mean -0.02 sd 0.14 max 0.72 | text1 before-Wait(t=306) 0.06
+L23 n1385  w_wait 0.11 | act before-Wait [0.09 0.13 0.12 0.1 ] | other indents mean 0.07 sd 0.03 | all tokens mean 0.03 sd 0.12 max 2.11 | text1 before-Wait(t=306) 0.10
+--- direct contribution to Wait direction: mean(before-Wait) - mean(other indents), top per block
+12 sum 0.01 [(944, 0.0), (473, 0.0), (1115, 0.0), (749, 0.0)]
+13 sum -0.01 [(1390, 0.01), (61, 0.01), (336, 0.0), (1216, 0.0)]
+14 sum 0.02 [(1443, 0.01), (1892, 0.01), (1740, 0.0), (594, 0.0)]
+15 sum 0.01 [(119, 0.01), (962, 0.0), (2763, 0.0), (2122, 0.0)]
+16 sum 0.21 [(998, 0.2), (366, 0.01), (8, 0.01), (822, 0.01)]
+17 sum 0.05 [(451, 0.01), (1804, 0.0), (182, 0.0), (2404, 0.0)]
+18 sum 0.06 [(1261, 0.03), (138, 0.02), (1824, 0.01), (466, 0.01)]
+19 sum -0.03 [(36, 0.02), (927, 0.01), (663, 0.01), (1116, 0.01)]
+20 sum 0.07 [(1111, 0.04), (106, 0.01), (32, 0.01), (146, 0.01)]
+21 sum 0.14 [(44, 0.01), (394, 0.01), (291, 0.01), (27, 0.01)]
+22 sum -0.53 [(8, 0.03), (699, 0.02), (634, 0.01), (794, 0.01)]
+23 sum 0.10 [(11, 0.03), (22, 0.02), (84, 0.02), (36, 0.02)]
+closing pos 679 'Matches the thought process above).\n</think>' p 0.40675688
+--- direct contribution to </think> direction: closing - mean(other line breaks in both texts), top +/- per block
+12 sum -0.07 [(369, 0.01), (1113, 0.01), (946, 0.01), (1235, 0.01)] [(1304, -0.01), (2392, -0.02), (420, -0.02)]
+13 sum 0.01 [(1030, 0.01), (581, 0.01), (107, 0.01), (86, 0.01)] [(795, -0.01), (2481, -0.01), (1797, -0.01)]
+14 sum 0.04 [(1909, 0.03), (1239, 0.03), (2017, 0.03), (102, 0.01)] [(179, -0.01), (712, -0.01), (1808, -0.02)]
+15 sum 0.11 [(449, 0.03), (331, 0.02), (75, 0.02), (3310, 0.02)] [(2489, -0.01), (54, -0.02), (76, -0.02)]
+16 sum 0.11 [(172, 0.02), (151, 0.01), (4, 0.01), (69, 0.01)] [(354, -0.02), (2850, -0.02), (263, -0.02)]
+17 sum 0.13 [(1626, 0.02), (452, 0.02), (2643, 0.02), (2666, 0.02)] [(2765, -0.02), (545, -0.02), (1260, -0.04)]
+18 sum 0.17 [(527, 0.04), (942, 0.04), (2764, 0.03), (226, 0.03)] [(1561, -0.01), (16, -0.02), (10, -0.03)]
+19 sum -0.05 [(500, 0.05), (494, 0.02), (22, 0.02), (86, 0.01)] [(136, -0.02), (524, -0.04), (31, -0.04)]
+20 sum 0.14 [(198, 0.03), (42, 0.02), (10, 0.01), (88, 0.01)] [(1402, -0.01), (543, -0.01), (41, -0.01)]
+21 sum -0.04 [(139, 0.05), (321, 0.03), (330, 0.02), (1304, 0.02)] [(2538, -0.02), (332, -0.02), (52, -0.03)]
+22 sum 0.08 [(1406, 0.03), (1267, 0.03), (875, 0.03), (777, 0.02)] [(20, -0.02), (1279, -0.03), (4, -0.03)]
+23 sum 0.18 [(33, 0.08), (0, 0.06), (13, 0.05), (66, 0.05)] [(872, -0.04), (51, -0.08), (218, -0.09)]
+16 </think> proj: closing 9.66 | text1 other NL 4.51 | loop NL 4.90
+17 </think> proj: closing 9.71 | text1 other NL 4.28 | loop NL 4.45
+18 </think> proj: closing 10.92 | text1 other NL 4.98 | loop NL 4.72
+19 </think> proj: closing 12.24 | text1 other NL 5.42 | loop NL 6.06
+20 </think> proj: closing 12.02 | text1 other NL 4.85 | loop NL 5.39
+21 </think> proj: closing 12.30 | text1 other NL 4.87 | loop NL 5.46
+22 </think> proj: closing 12.92 | text1 other NL 6.06 | loop NL 6.87
+23 </think> proj: closing 14.52 | text1 other NL 7.97 | loop NL 8.00
+24 </think> proj: closing 21.81 | text1 other NL 15.63 | loop NL 15.20
+
+[code run 15 of 80, 1.0 s]

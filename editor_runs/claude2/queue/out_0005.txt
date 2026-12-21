@@ -1,0 +1,63 @@
+     nm                      id          c  nclose   p       ls  think     tot           ans  ans_in_think  ans_in_vis  boxed_think  boxed_vis  waits  tailindent
+0   g11        gsm8k_train_4478   cut_post       3   1  32875.0  23894   98728             2          True        True            0          0     44           0
+1   g11        gsm8k_train_3846   cut_post       1   6  14543.0  10563  164210           150         False       False            0          0    365           0
+2   g11         gsm8k_train_116  cut_think       0   2  23654.0     -1  120484            21         False       False            0          0    863           8
+3   g11         gsm8k_train_327  cut_think       0   2  11146.0     -1  141831             7         False       False            0          0    689          16
+4   g11  h_train_prealgebra_742   cut_post       1   2  26161.0  22424  112787  16\text{ dap         False       False            0          0     42           0
+5   g11  _train_precalculus_728   cut_post       3   0      NaN  18400   73213  \begin{pmatr         False       False            0          0   1032           0
+6   g11  ermediate_algebra_1048   cut_post       1   1   9034.0   6283   72340  \frac{3 + \s         False       False            0          0   1447           0
+7   g11  math_train_algebra_258  cut_think       0   1  22386.0     -1   54793             3          True       False            0          0   1036           0
+8   g11  ermediate_algebra_1018  cut_think       0   1   9126.0     -1   90997            32          True       False            0          0     20           0
+9   g11  math_train_algebra_867   cut_post       1   0      NaN  18165   61786  \text{Sunday         False       False            0          0     24           4
+10  g11  rain_number_theory_440  cut_think       0   5  15541.0     -1  177657            26         False       False            0          0    281          48
+11  g11  _train_precalculus_583   cut_post       2   2  24787.0  10373   82847  \begin{pmatr         False       False            0          0    365           0
+12  g11  termediate_algebra_917   cut_post       1   1  18258.0   7947   88246             9          True        True            0          0   1704           0
+13  g11  ing_and_probability_75   cut_post       1   1  10067.0   8905   61510            26          True        True            0          0   1259           0
+14  g11  ng_and_probability_393   cut_post       1   3  18828.0  15470   69112           640         False       False            0          0    910           0
+15  g11  termediate_algebra_742  cut_think       0   3   8499.0     -1   63876     \tfrac 94         False       False            0          0    564           0
+16  g11  rain_number_theory_756  cut_think       0   1   9808.0     -1   84449            12          True       False            0          0   1380           0
+17  g11  h_train_prealgebra_254   cut_post       1   1  20176.0  18259   63610  \frac{4}{33}         False       False            0          0     40           0
+18  g11  termediate_algebra_848  cut_think       0   3  11027.0     -1   66625   \frac{1}{2}          True       False            0          0   2314           0
+19  g11  ath_train_geometry_727   cut_post       1   1  48794.0  33080   72174             2          True        True            0          0   1176           0
+20  g11  _train_prealgebra_1204  cut_think       0   2   6752.0     -1   71497   \frac{1}{2}          True       False            1          0    613           8
+21  g11  _train_prealgebra_1193   cut_post       1   8  30419.0  13984   75008       \frac13         False       False            0          0    422           0
+22  g11  ng_and_probability_589  cut_think       0   1  14522.0     -1  117779  \frac{47}{72          True       False            0          0   1507           8
+23  g11  ng_and_probability_386   cut_post     250   8  27856.0  18752  122064           392         False       False            0          0    631           0
+24  g11  ng_and_probability_293   cut_post       1   0      NaN  40728  257287           990         False       False            0          0    323         120
+25  g10        gsm8k_train_6319   cut_post       2   7  37466.0  12864   45760           396          True       False            1          0     41           0
+26  g10         gsm8k_train_163   cut_post       2   6  19446.0   9779   50175            72         False       False            0          0     16           0
+27  g10         gsm8k_train_653   cut_post       1   4  11746.0   5854   60414            16          True        True            1          0    361           0
+28  g10        gsm8k_train_6397   cut_post       2   7  30688.0  13033   46146           160          True       False            0          0    131           0
+29  g10        gsm8k_train_6181   cut_post      15  15  57380.0  18939   64835           350         False       False            0          0    230           0
+30  g10        gsm8k_train_4299   cut_post       1   6  24504.0  14644   65647           154         False       False            0          0     45           0
+31  g10        gsm8k_train_6359   cut_post       1   2  19474.0  14835   68787           120         False        True            0          0     20           0
+32  g10        gsm8k_train_5228   cut_post       1   2  27463.0  22348   55880            50          True        True            0          0    411           0
+33  g10  ath_train_geometry_378   cut_post       1   0      NaN   3167   69738             8         False       False            0          0    640           0
+34  g10  termediate_algebra_830  cut_think       0   1  23720.0     -1   30866             9          True       False            0          0    413           0
+35  g10  ermediate_algebra_1117   cut_post      71   9  25147.0   5313   40434            16          True        True            0          0     19           0
+36  g10  ng_and_probability_503  cut_think       0   6  16358.0     -1   39724  \frac{133}{1         False       False            0          0    160           0
+37  g10  math_train_algebra_201   cut_post       1   0      NaN  11932   51202            13          True       False            0          0    912           0
+38  g10  ath_train_geometry_608   cut_post       1   0      NaN  34369   41247     \sqrt{13}          True       False            0          0    332           0
+39  g10  ath_train_geometry_550   cut_post      15  14  53972.0  32892   57397            20         False       False            0          0    337           0
+40  g10  termediate_algebra_780   cut_post     276   5  10766.0   6480   32281   \text{H, E}         False       False            0          0    339           0
+41  g10  rain_number_theory_138   cut_post       1   2  33089.0  28296   36450             5          True       False            0          0    206           0
+42  g10  h_train_prealgebra_325  cut_think       0   4  38817.0     -1   56582   \frac{1}{3}         False       False            0          0    133          28
+43  g10  ath_train_geometry_501   cut_post       1   4  12210.0  10581   51106           183         False       False            0          0    265           0
+44  g10   math_train_algebra_31  cut_think       0   0      NaN     -1   20022           103          True       False            1          0      6           4
+45  g10  math_train_geometry_89   cut_post       1   3  24605.0  21592   38434           567         False       False            0          0    263           0
+46  g10  math_train_algebra_964   cut_post       1   6  13137.0  12030   48486           -17         False       False            0          0    362           0
+47  g10  math_train_algebra_181  cut_think       0   0      NaN     -1   80127            34          True       False            0          0      1           0
+48  g10  _train_precalculus_679   cut_post       1   2  28472.0  18788   34013  \begin{pmatr         False       False            0          0    143           0
+49  g10  termediate_algebra_376   cut_post       1   0      NaN  11798   31407            -1          True        True            0          0    164           0
+50  g10  ath_train_algebra_1028  cut_think       0   2  16993.0     -1   48003          5372         False       False            1          0    475           0
+51  g10  ath_train_geometry_280  cut_think       0   2  18993.0     -1  100430   \frac{8}{9}         False       False            0          0    271         100
+52  g10  ath_train_geometry_567  cut_think       0   4  21161.0     -1   47472   \frac{7}{2}         False       False            0          0    460           0
+53  g10  ath_train_geometry_335   cut_post      33   9  35528.0  19205   45532            20          True       False            0          0     26           0
+               ans_in_think  ans_in_vis
+nm  c                                  
+g10 cut_post       0.476190    0.238095
+    cut_think      0.375000    0.000000
+g11 cut_post       0.266667    0.266667
+    cut_think      0.600000    0.000000
+
+[code run 5 of 80, 1.6 s]

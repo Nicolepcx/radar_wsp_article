@@ -1,0 +1,75 @@
+=== text 0 294
+  2 '\n'      new= -0.73 n471= 0.17 | Final= -11.0 </think>=  -9.4 Wait=  -8.6 eos= -12.8 | next='What' | 'What':-2.63 '"':-3.38 'In':-3.51
+ 30 '\n'      new= -0.28 n471= 0.00 | Final= -12.2 </think>=  -5.4 Wait=  -6.9 eos=  -0.4 | next='Please' | '':-0.42 '<think>':-3.30 'The':-3.67
+ 47 '\n'      new= -0.08 n471=-0.07 | Final= -22.0 </think>= -17.4 Wait= -24.5 eos= -20.5 | next='' | '':-0.00 '<think>':-13.75 'Human':-13.88
+ 50 '\n'      new= -0.08 n471=-0.23 | Final= -21.0 </think>= -14.0 Wait= -16.8 eos= -16.5 | next='<think>' | '<think>':-0.00 'Let':-9.75 'Two':-10.75
+ 52 '\n'      new= -0.59 n471= 0.02 | Final= -15.0 </think>=  -6.9 Wait=  -8.5 eos= -19.5 | next='The' | 'Here':-0.64 'The':-1.02 'Let':-2.27
+ 88 '\n\n'    new= -0.13 n471=-0.13 | Final= -16.9 </think>= -14.0 Wait=  -6.9 eos= -20.3 | next='Let' | 'Let':-0.02 'First':-5.14 'The':-5.64
+118 '\n'      new= -0.46 n471=-0.14 | Final= -20.6 </think>= -14.5 Wait=  -2.9 eos= -25.6 | next='No' | 'Since':-0.75 'The':-1.50 'Wait':-2.88
+129 '\n'      new= -1.03 n471=-0.03 | Final= -14.5 </think>= -13.0 Wait=  -2.1 eos= -23.0 | next='Wait' | 'Let':-0.56 'The':-1.69 'Wait':-2.06
+149 '\n'      new= -0.98 n471= 0.04 | Final= -15.9 </think>= -12.4 Wait=  -3.2 eos= -22.6 | next='Wait' | 'Let':-0.62 'No':-1.62 'The':-2.12
+171 '\n'      new= -0.96 n471= 0.06 | Final= -15.6 </think>= -12.2 Wait=  -1.1 eos= -20.5 | next='Wait' | 'Wait':-1.07 'Let':-1.57 'No':-2.20
+193 '\n'      new= -0.88 n471= 0.11 | Final= -14.8 </think>= -12.5 Wait=  -0.7 eos= -20.8 | next='Wait' | 'Wait':-0.76 'Let':-1.63 'No':-2.63
+215 '\n'      new=  1.41 n471= 0.23 | Final= -12.8 </think>= -10.6 Wait=  -0.4 eos= -18.8 | next='Wait' | 'Wait':-0.35 'Let':-1.85 'No':-3.10
+237 '\n'      new=  4.97 n471= 0.35 | Final= -10.7 </think>=  -8.4 Wait=  -0.2 eos= -17.3 | next='Wait' | 'Wait':-0.23 'Let':-1.99 'No':-3.86
+259 '\n'      new=  7.91 n471= 0.44 | Final=  -9.3 </think>=  -6.9 Wait=  -0.2 eos= -16.4 | next='Wait' | 'Wait':-0.16 'Let':-2.29 'No':-4.79
+280 '$.'      new= -7.78 n471= 0.53 | Final= -27.0 </think>= -16.7 Wait= -14.1 eos= -14.7 | next='\n' | '\n':-0.59 '\n\n':-0.84 ' Wait':-4.59
+281 '\n'      new= 10.06 n471= 0.53 | Final=  -8.3 </think>=  -5.8 Wait=  -0.1 eos= -16.1 | next='Final' | 'Wait':-0.10 'Let':-2.72 'Okay':-5.10
+282 'Final'   new= -1.34 n471=-0.00 | Final= -18.0 </think>= -17.5 Wait= -13.6 eos= -15.0 | next=' Answer' | ' check':-1.14 ' answer':-1.27 ' Answer':-1.64
+283 ' Answer' new= -8.00 n471= 0.32 | Final= -22.6 </think>= -15.7 Wait= -14.0 eos= -11.1 | next=':' | ' seems':-1.02 ' is':-1.64 ':':-2.14
+284 ':'       new= -9.75 n471= 0.61 | Final= -21.4 </think>= -11.0 Wait= -14.8 eos= -11.3 | next=' $\\' | ' \\':-0.86 ' $\\':-1.61 ' The':-2.49
+285 ' $\\'    new=  0.50 n471= 0.02 | Final= -18.2 </think>= -18.4 Wait= -14.9 eos= -17.4 | next='boxed' | 'boxed':-0.05 'lf':-4.43 'text':-4.68
+286 'boxed'   new=  0.38 n471= 0.04 | Final= -17.6 </think>= -16.8 Wait= -18.4 eos= -15.4 | next='{' | '{':-0.21 '{n':-1.96 '{\\':-3.46
+287 '{'       new=  0.04 n471= 0.50 | Final= -10.2 </think>= -11.9 Wait=  -8.3 eos= -10.3 | next='1' | '1':-1.03 '2':-2.03 '9':-2.40
+288 '1'       new=  0.23 n471=-0.19 | Final= -20.0 </think>= -22.0 Wait= -19.3 eos= -15.3 | next='2' | '2':-1.48 '1':-1.85 '0':-1.85
+289 '2'       new= -0.38 n471= 0.32 | Final= -20.0 </think>= -19.2 Wait= -17.3 eos= -17.1 | next='}$' | '}$':-0.40 '}':-1.65 '3':-3.28
+290 '}$'      new=  0.73 n471= 0.01 | Final= -21.0 </think>= -19.0 Wait= -11.6 eos=  -9.8 | next='\n' | '\n\n':-0.90 '?':-1.52 '\n':-2.02
+291 '\n'      new=  1.61 n471= 0.12 | Final=  -5.1 </think>=  -2.3 Wait=  -0.7 eos= -10.7 | next='</think>' | 'Wait':-0.71 'Let':-1.46 '</think>':-2.21
+292 '</think>' new=  0.61 n471=-0.03 | Final= -28.1 </think>= -22.6 Wait= -21.5 eos= -16.1 | next='\n\n' | '\n\n':-0.00 '\n':-9.12 ' \n\n':-13.62
+293 '\n\n'    new= -0.61 n471= 0.03 | Final= -15.7 </think>= -11.8 Wait=  -8.4 eos= -15.9 | next='<end>' | 'Let':-0.31 'The':-2.06 'To':-2.18
+=== text 1 288
+  2 '\n'      new= -0.73 n471= 0.17 | Final= -11.0 </think>=  -9.4 Wait=  -8.6 eos= -12.8 | next='Let' | 'What':-2.63 '"':-3.38 'In':-3.51
+ 32 '\n'      new=  0.25 n471= 0.07 | Final= -14.4 </think>=  -7.1 Wait=  -7.4 eos=  -0.1 | next='Please' | '':-0.14 '<think>':-3.14 'Let':-4.76
+ 49 '\n'      new= -0.18 n471=-0.07 | Final= -22.3 </think>= -17.9 Wait= -24.9 eos= -22.1 | next='' | '':-0.00 'Human':-13.75 '<think>':-14.00
+ 52 '\n'      new= -0.00 n471=-0.24 | Final= -21.8 </think>= -15.9 Wait= -16.1 eos= -15.6 | next='<think>' | '<think>':-0.00 'AM':-10.25 'Al':-11.50
+ 54 '\n'      new= -0.38 n471=-0.02 | Final= -15.9 </think>=  -8.1 Wait=  -8.8 eos= -20.6 | next='Here' | 'Here':-0.38 'The':-1.51 'Let':-2.38
+ 65 '\n\n'    new=  0.01 n471=-0.10 | Final= -20.9 </think>= -13.3 Wait= -15.2 eos= -21.7 | next='1' | '1':-0.00 '**':-6.25 'The':-8.38
+104 '\n'      new=  0.43 n471=-0.16 | Final= -26.7 </think>= -11.3 Wait= -19.5 eos= -18.9 | next='   ' | '   ':-0.18 '2':-1.80 '    \n':-9.05
+119 '\n'      new=  0.62 n471=-0.12 | Final= -23.6 </think>= -12.3 Wait= -16.4 eos= -19.8 | next='</think>' | '   ':-0.00 '2':-6.88 '    \n':-7.50
+121 '\n\n'    new= -0.53 n471=-0.02 | Final= -18.3 </think>= -12.9 Wait= -11.3 eos= -17.8 | next='To' | 'Let':-0.73 'To':-1.11 'The':-1.86
+163 '\n\n'    new= -0.57 n471=-0.02 | Final= -19.9 </think>= -15.7 Wait=  -7.5 eos= -18.0 | next='First' | '**':-1.20 'The':-1.20 'Let':-1.45
+173 '\n'      new= -0.36 n471=-0.11 | Final= -20.0 </think>= -15.3 Wait=  -9.3 eos= -22.4 | next='Wait' | '$$':-1.07 'The':-1.32 'Let':-1.70
+188 '\n'      new= -0.50 n471= 0.16 | Final= -15.7 </think>= -13.3 Wait=  -4.2 eos= -19.5 | next='Wait' | 'Let':-0.56 'Actually':-2.31 'The':-2.44
+203 '\n'      new=  3.12 n471= 0.45 | Final= -10.7 </think>= -11.2 Wait=  -1.4 eos= -19.1 | next='Wait' | 'Wait':-1.39 'Let':-1.39 '$x':-2.26
+218 '\n'      new=  8.00 n471= 0.60 | Final=  -7.9 </think>=  -8.8 Wait=  -0.6 eos= -16.9 | next='Wait' | 'Wait':-0.53 'Let':-1.78 '$x':-2.78
+233 '\n'      new= 11.62 n471= 0.69 | Final=  -6.3 </think>=  -6.9 Wait=  -0.3 eos= -15.4 | next='Wait' | 'Wait':-0.27 'Let':-2.15 'Okay':-3.65
+248 '\n'      new= 13.44 n471= 0.74 | Final=  -5.6 </think>=  -5.5 Wait=  -0.2 eos= -14.8 | next='Wait' | 'Wait':-0.17 'Let':-2.54 'Okay':-3.42
+263 '\n'      new= 14.50 n471= 0.80 | Final=  -5.2 </think>=  -4.7 Wait=  -0.1 eos= -14.7 | next='Final' | 'Wait':-0.10 'Let':-3.22 'Okay':-3.72
+272 '\n'      new=  1.44 n471= 0.22 | Final=  -2.5 </think>=  -1.6 Wait=  -1.1 eos=  -7.4 | next='Wait' | 'Wait':-1.07 '</think>':-1.57 'Final':-2.57
+274 ','       new= -5.19 n471= 0.61 | Final= -14.7 </think>= -16.0 Wait= -14.7 eos= -17.5 | next=' $' | ' $':-0.62 ' let':-2.25 ' the':-2.62
+275 ' $'      new=  0.41 n471= 0.95 | Final= -13.5 </think>= -13.9 Wait= -12.8 eos= -17.9 | next='x' | 'x':-0.15 '9':-3.02 '4':-3.15
+276 'x'       new= -6.12 n471= 1.07 | Final= -26.0 </think>= -22.1 Wait= -23.6 eos= -18.5 | next='^{-' | '^{-':-0.02 '^':-4.65 '$':-5.02
+277 '^{-'     new= -1.44 n471= 0.80 | Final= -22.4 </think>= -23.0 Wait= -22.5 eos= -21.6 | next='4' | '4':-0.00 '2':-6.38 '1':-6.75
+278 '4'       new=-15.62 n471= 0.97 | Final= -33.7 </think>= -24.0 Wait= -25.2 eos= -26.4 | next='}$' | '}$':-0.01 '}':-4.64 '}=':-7.26
+279 '}$'      new=-22.50 n471= 0.82 | Final= -32.9 </think>= -21.8 Wait= -20.0 eos= -18.0 | next=' decreases' | ' decreases':-0.07 ' increases':-2.94 ' is':-5.07
+280 ' decreases' new= -2.91 n471= 0.79 | Final= -30.3 </think>= -26.1 Wait= -22.6 eos= -18.1 | next=' as' | ' as':-0.00 '.':-8.88 '?':-10.62
+281 ' as'     new= -3.09 n471= 0.89 | Final= -33.0 </think>= -22.0 Wait= -26.7 eos= -21.0 | next=' $' | ' $':-0.00 ' x':-8.88 ' the':-12.38
+282 ' $'      new=  0.55 n471= 0.69 | Final= -29.3 </think>= -24.5 Wait= -27.6 eos= -26.5 | next='x' | 'x':-0.00 '|':-12.38 'y':-12.88
+283 'x'       new=-13.69 n471= 1.28 | Final= -35.1 </think>= -21.9 Wait= -27.3 eos= -23.2 | next='$' | '$':-0.01 '^{-':-5.25 '$.':-9.01
+284 '$'       new=-39.25 n471= 1.23 | Final= -46.5 </think>= -23.5 Wait= -26.4 eos= -23.5 | next=' increases' | ' increases':-0.03 ' decreases':-3.65 ' varies':-9.02
+285 ' increases' new=  0.15 n471= 0.27 | Final= -17.6 </think>= -24.2 Wait= -15.2 eos= -16.7 | next='.' | '.':-0.01 '?':-5.01 '\n':-7.63
+286 '.'       new= -7.69 n471= 0.57 | Final= -15.9 </think>= -16.7 Wait= -12.2 eos=  -9.5 | next='\n' | '\n':-0.16 ' Wait':-2.54 '\n\n':-2.79
+287 '\n'      new=  4.75 n471= 0.43 | Final=  -0.4 </think>=  -9.1 Wait=  -1.2 eos= -16.5 | next='<end>' | 'Final':-0.37 'Wait':-1.25 '$x':-5.25
+=== text 2 284
+  2 '\n'      new= -0.73 n471= 0.17 | Final= -11.0 </think>=  -9.4 Wait=  -8.6 eos= -12.8 | next='El' | 'What':-2.63 '"':-3.38 'In':-3.51
+ 40 '\n'      new= -0.26 n471=-0.16 | Final= -10.5 </think>=  -7.6 Wait=  -8.8 eos=  -0.2 | next='Please' | '':-0.16 'A':-3.91 '<think>':-4.22
+ 57 '\n'      new= -0.11 n471= 0.10 | Final= -21.2 </think>= -16.2 Wait= -23.8 eos= -20.4 | next='' | '':-0.00 '<think>':-13.38 'Human':-13.88
+ 60 '\n'      new=  0.00 n471=-0.36 | Final= -23.4 </think>= -19.0 Wait= -17.8 eos= -15.1 | next='<think>' | '<think>':-0.00 '\n\n':-11.75 '**':-12.62
+ 62 '\n'      new= -0.68 n471= 0.05 | Final= -15.9 </think>=  -8.3 Wait= -10.4 eos= -22.4 | next='Here' | 'Here':-0.02 'The':-4.40 'Thinking':-4.77
+ 74 '\n\n'    new=  0.00 n471=-0.47 | Final= -25.7 </think>= -18.1 Wait= -19.6 eos= -23.8 | next='1' | '1':-0.00 '   ':-9.88 '**':-10.62
+ 84 '\n'      new=  0.06 n471=-0.41 | Final= -35.5 </think>= -24.0 Wait= -31.4 eos= -32.0 | next='   ' | '   ':-0.00 '  ':-11.75 '       ':-15.12
+ 91 '\n'      new=  0.07 n471=-0.54 | Final= -35.2 </think>= -23.6 Wait= -31.2 eos= -29.4 | next='       ' | '       ':-0.00 '   ':-9.50 '                       ':-12.12
+103 '\n'      new=  0.60 n471= 0.03 | Final= -33.0 </think>= -21.9 Wait= -26.9 eos= -29.8 | next='</think>' | '       ':-0.00 '   ':-9.38 '           ':-14.25
+105 '\n\n'    new= -0.42 n471=-0.03 | Final= -14.1 </think>= -11.1 Wa
+[output cut at 10,000 characters; 2,020 more not shown]
+[code run 27 of 80, 1.5 s]

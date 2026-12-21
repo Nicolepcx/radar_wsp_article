@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "error": "[Errno 5] Input/output error",
+ "note": "a failed request does not count against the budget"
+}

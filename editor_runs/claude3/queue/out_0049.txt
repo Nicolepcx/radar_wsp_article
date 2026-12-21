@@ -1,0 +1,36 @@
+lines: finished 21185 (n=62 answers, 342 lines/answer), cut-preloop 23494 (n=60, 392 lines/answer)
+  over in cut: At           cut 0.007 fin 0.001 ratio 6.63
+  over in cut: He           cut 0.006 fin 0.002 ratio 2.88
+  over in cut: For          cut 0.005 fin 0.002 ratio 2.49
+  over in cut: Let's        cut 0.099 fin 0.047 ratio 2.09
+  over in cut: Why          cut 0.004 fin 0.002 ratio 1.74
+  over in cut: Maybe        cut 0.025 fin 0.015 ratio 1.73
+  over in cut: This         cut 0.050 fin 0.031 ratio 1.61
+  over in cut: Then         cut 0.018 fin 0.012 ratio 1.51
+  over in cut: But          cut 0.034 fin 0.022 ratio 1.50
+  over in cut: Or           cut 0.006 fin 0.004 ratio 1.45
+  over in cut: Let          cut 0.010 fin 0.008 ratio 1.31
+  over in cut: Since        cut 0.008 fin 0.006 ratio 1.25
+  over in cut: We           cut 0.006 fin 0.005 ratio 1.23
+  over in cut: However      cut 0.012 fin 0.010 ratio 1.17
+  over in cut: $x           cut 0.007 fin 0.006 ratio 1.16
+  over in cut: So           cut 0.076 fin 0.068 ratio 1.12
+  over in fin: Final        cut 0.002 fin 0.012 ratio 0.18
+  over in fin: One          cut 0.002 fin 0.007 ratio 0.27
+  over in fin: Step         cut 0.006 fin 0.017 ratio 0.34
+  over in fin: Yes          cut 0.004 fin 0.009 ratio 0.40
+  over in fin: Given        cut 0.002 fin 0.005 ratio 0.43
+  over in fin: Sum          cut 0.003 fin 0.007 ratio 0.45
+  over in fin: Is           cut 0.018 fin 0.038 ratio 0.47
+  over in fin: No           cut 0.005 fin 0.010 ratio 0.47
+  per line: question lines   cut 0.094 fin 0.080
+  per line: again            cut 0.018 fin 0.007
+  per line: re-read/check    cut 0.009 fin 0.006
+  per line: Maybe            cut 0.026 fin 0.015
+  per line: But              cut 0.037 fin 0.027
+  per line: However          cut 0.014 fin 0.012
+  per line: Actually         cut 0.002 fin 0.001
+  per line: confus           cut 0.002 fin 0.003
+  per line: Hmm              cut 0.000 fin 0.000
+
+[code run 49 of 80, 1.1 s]

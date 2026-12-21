@@ -1,0 +1,11 @@
+all  : orig 0.047 edit 0.500 diff 0.453 se 0.063 w->r 29 r->w 0
+gsm8k : orig 0.062 edit 0.656 diff 0.594 se 0.088 w->r 19 r->w 0
+math : orig 0.031 edit 0.344 diff 0.312 se 0.083 w->r 10 r->w 0
+edited: finished 39 (correct 32, wrong 5, no answer 2), tokens median 5475; cut 25 of which thinking closed 15, still in thinking 10
+finished-not-correct: reference string present in thinking: 1 of 7 ; thinking chars median 16021
+original: finished 2, all correct True
+saved edits: ['model.language_model.layers.23.mlp.down_proj.weight'] changed columns [471, 3063]
+  col 471: |orig| 0.300 |new| 1.230 ; new = a*orig + c*u with a=1.000 c=1.183 (residual 1.2e-07)
+  col 3063: |orig| 0.299 |new| 0.672 ; new = a*orig + c*u with a=-1.000 c=0.591 (residual 1.4e-08)
+
+[code run 45 of 80, 0.3 s]

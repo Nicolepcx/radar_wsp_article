@@ -1,0 +1,296 @@
+{
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "WORK/fwd_5/",
+ "texts": 2,
+ "tokens_total": 1520,
+ "files": {
+  "tokens": [
+   2,
+   838
+  ],
+  "token_logprobs": [
+   2,
+   838
+  ],
+  "topk_ids": [
+   2,
+   838,
+   20
+  ],
+  "topk_logprobs": [
+   2,
+   838,
+   20
+  ],
+  "hidden_0": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_1": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_2": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_3": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_4": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_5": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_6": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_7": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_8": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_9": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_10": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_11": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_12": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_13": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_14": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_15": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_16": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_17": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_18": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_19": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_20": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_21": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_22": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_23": [
+   2,
+   838,
+   1024
+  ],
+  "hidden_24": [
+   2,
+   838,
+   1024
+  ],
+  "mlp_act_0": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_1": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_2": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_3": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_4": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_5": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_6": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_7": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_8": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_9": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_10": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_11": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_12": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_13": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_14": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_15": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_16": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_17": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_18": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_19": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_20": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_21": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_22": [
+   2,
+   838,
+   3584
+  ],
+  "mlp_act_23": [
+   2,
+   838,
+   3584
+  ],
+  "attn_19": [
+   2,
+   8,
+   838,
+   838
+  ],
+  "attn_23": [
+   2,
+   8,
+   838,
+   838
+  ]
+ },
+ "conventions": {
+  "padding": "right; tokens = -1, token_logprobs/topk_logprobs = NaN, activations = 0",
+  "hidden_l": "residual stream; 0 = embedding output, l = output of block l-1",
+  "mlp_act_l": "input of block l's mlp.down_proj (0..23)",
+  "attn_l": "attention probabilities of full-attention block l, [text, head, query, key]",
+  "token_logprobs": "[i, t] = log p(token t | tokens < t); t = 0 is NaN",
+  "topk": "[i, t] = most likely next tokens after reading tokens <= t"
+ },
+ "ok": true,
+ "s": 13.4,
+ "forward_passes_used": 2,
+ "forward_passes_total": 10
+}

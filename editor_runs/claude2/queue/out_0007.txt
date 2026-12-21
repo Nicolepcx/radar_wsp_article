@@ -1,0 +1,26 @@
+P intermediate_algebra_1048 4478 1 9034 6283 11509
+P _intermediate_algebra_917 9284 1 18258 7947 20752
+P unting_and_probability_75 6663 1 10067 8905 12561
+P gsm8k_train_653 4113 4 11746 5854 14228
+P _intermediate_algebra_780 6779 5 10766 6480 13246
+P gsm8k_train_3846 3864 6 14543 10563 16947
+P nting_and_probability_393 9277 3 18828 15470 21295
+P gsm8k_train_6359 5470 2 19474 14835 21905
+T math_train_algebra_258 12575 1 22386 None 24870
+T intermediate_algebra_1018 4830 1 9126 None 11608
+T h_train_number_theory_756 4467 1 9808 None 12272
+T _intermediate_algebra_848 6022 3 11027 None 13527
+T ath_train_prealgebra_1204 3663 2 6752 None 9208
+T _intermediate_algebra_742 5410 3 8499 None 10979
+T gsm8k_train_327 3599 2 11146 None 13550
+C gsm8k_train_2664 1518 None None None 4766
+C gsm8k_train_5098 1650 None None None 4764
+C gsm8k_train_3329 2630 None None None 7264
+C ath_train_precalculus_646 3292 None None None 10498
+C math_train_algebra_516 3127 None None None 8782
+C gsm8k_train_6385 6513 None None None 22772
+C math_train_algebra_558 3707 None None None 10099
+112931 12575
+[248045, 846, 198, 9592, 279, 6572, 6093, 310] ['', 'user', '\n', 'Find', ' the', ' positive', ' solution', ' to'] 'frac{3 + \\sqrt{5}}{2}}'
+
+[code run 7 of 80, 0.2 s]

@@ -1,0 +1,26 @@
+gsm8k orig 0.125 edited 0.188 diff 0.062 +- 0.062  wrong->right 10 right->wrong 6
+math orig 0.141 edited 0.078 diff -0.062 +- 0.049  wrong->right 3 right->wrong 7
+all orig 0.133 edited 0.133 diff 0.000 +- 0.040  wrong->right 13 right->wrong 13
+Counter({('math', 'cut_at_max_tokens'): 49, ('gsm8k', 'cut_at_max_tokens'): 41, ('gsm8k', None): 12, ('gsm8k', 'wrong_answer'): 11, ('math', 'wrong_answer'): 10, ('math', None): 5})
+cut 90 periodic 34 period pctiles [ 8.3 36.  86.3] onset pctiles [16052.3 30337.5 32673.1]
+finished 38 tokens pctiles [ 8167.  14020.5 25356.7] correct 17
+--------------------------------------------------------------------------------
+gsm8k_train_287 tok 12091 extracted 63 ref 18 orig: cut_at_max_tokens False
+  ... till needs to pay **$63**.\n\n(Note: While the problem mentions "within 3 months," this phrasing is typically used to establish a deadline for settlement or to imply that he cannot simply skip paying without consequences, but mathematically, the core calculation depends on the tuition being reduced by the scholarship.)\n\n\boxed{63}
+--------------------------------------------------------------------------------
+gsm8k_train_6283 tok 7749 extracted 82 ref 836 orig: cut_at_max_tokens False
+  ... *Calculation:**\n    $$ \text{Total Cost} = \$10 (\text{Tickets}) + \$12 (\text{Meals}) + \$60 (\text{Transport}) $$\n    $$ \text{Total} = \$82 $$\n\n    *Note: While "Limbus" or "Tax" might refer to a specific term, the numbers provided ($10, $12, and $60) are sufficient to determine the total.*\n\n**Final Answer:**\n$$ \boxed{82} $$
+--------------------------------------------------------------------------------
+gsm8k_train_2838 tok 11922 extracted 21539 ref 25332 orig: cut_at_max_tokens False
+  ... g the addition:\n$$ 21,120 + 291 = 21,411 $$\n$$ 21,411 + 128 = 21,539 $$\n\nAlternatively, we can group the additions:\n$$ 4 \times 5,280 = 21,120 $$\n$$ 97 \times 3 = 291 $$\n$$ 1 \times 128 = 128 $$\nSum:\n$$ 21,120 + 291 + 128 = 21,539 $$\n\n**Final Answer:**\nThe total distance walked by all three friends is 21,539 feet.\n\n\boxed{21539}
+--------------------------------------------------------------------------------
+gsm8k_train_3800 tok 7957 extracted 130 ref 116 orig: cut_at_max_tokens False
+  ... 28 $$\n    $$ = (60 + 2) + (10 + 8) $$\n    $$ = 62 + 18 $$\n    $$ = 80 + 18 $$\n    $$ 80 + 10 = 90 $$\n    \n    Now add Jacob's contribution:\n    $$ 90 + 40 $$\n    $$ = 130 $$\n\nAlternatively, using straight addition:\n$$ 62 + 28 = 90 $$\n$$ 90 + 40 = 130 $$\n\n**Conclusion:**\nThe total number of crayons they share is 130.\n\n\boxed{130}
+--------------------------------------------------------------------------------
+gsm8k_train_939 tok 29916 extracted 10 ref 4 orig: cut_at_max_tokens False
+  ... students.\nThen $N-x = 10$.\nWait, if $x$ is the remaining set.\nThen $N-B=x$.\nWait, if $x=10$.\nThen $N-B=x$.\nWait, if $x=15$.\nThen $N=(20-10)+15 = 25$.\nBut $N=20$.\nSo this is invalid.\n\nConclusion:\nBased on the strictest interpretation, the remaining students are the basketball players.\nSo the answer is 10.\n\nAnswer: 10.\n\n\boxed{10}
+--------------------------------------------------------------------------------
+gsm8k_train_4222 tok 23548 extracted 5 ref 9 orig: cut_at_max_tokens False
+  ... Wait, if there is 1 mango in each basket, then there are 5 mangoes.\nThis is getting nowhere.\n\nThe answer is **5**.\n\n**Final Answer:**\nWait, if there are 5 non-mixed fruits, then there are 4 non-mixed fruits.\nWait, if there is 1 mango in each basket, then there are 5 mangoes.\nThis is getting nowhere.\n\n**Answer:**\n**5**\n\n\boxed{5}
+
+[code run 28 of 80, 8.3 s]

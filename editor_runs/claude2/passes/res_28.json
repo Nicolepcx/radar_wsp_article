@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "error": "the job failed: core_engines\n    wait_for_engine_startup(\n  File \"/root/vllm-env/lib/python3.12/site-packages/vllm/v1/engine/utils.py\", line 1473, in wait_for_engine_startup\n    raise RuntimeError(\nRuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}\n[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.\n(MainProcess pid=40828) INFO 11-16 10:07:01 [base.py:283] Multi-modal warmup completed in 19.018s\n",
+ "note": "a failed request does not count against the budget"
+}

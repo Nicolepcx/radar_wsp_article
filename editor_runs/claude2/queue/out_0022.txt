@@ -1,0 +1,4 @@
+max importance of spares 0.063 vs median 0.167
+32 ['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+
+[code run 22 of 80, 0.0 s]

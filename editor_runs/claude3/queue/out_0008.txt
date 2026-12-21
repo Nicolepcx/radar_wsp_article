@@ -1,0 +1,10 @@
+128 {'id': 'gsm8k_train_6378', 'source': 'gsm8k', 'sample': '0', 'prompt': '<|im_start|>user\nAll 20 of Grant’s baby teeth have fallen out and he has a total', 'text': "Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Problem", 'tokens': '32768', 'cut': 'True', 'extracted': 'None', 'correct': 'False', 'failure': 'cut_at_max_tokens'}
+Traceback (most recent call last):
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 96, in main
+    _run(open(path).read(), ns)
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 71, in _run
+    exec(compile(tree, "<block>", "exec"), ns)
+  File "<block>", line 6, in <module>
+NameError: name 'pd' is not defined
+
+[code run 8 of 80, 0.1 s]

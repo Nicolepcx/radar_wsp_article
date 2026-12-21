@@ -1,0 +1,32 @@
+orig Counter({'cut_post': 22, 'ok': 20, 'cut_think': 14, 'wrong': 6, 'noans': 2})
+edit Counter({'cut_think': 33, 'cut_post': 17, 'ok': 10, 'wrong': 4})
+Final-line counts: orig median/max 0.0 3 | edited median/max 0.0 2666
+transition table (orig -> edited): Counter({('cut_post', 'cut_post'): 11, ('cut_post', 'cut_think'): 11, ('ok', 'cut_think'): 10, ('cut_think', 'cut_think'): 9, ('ok', 'ok'): 8, ('cut_think', 'cut_post'): 4, ('wrong', 'wrong'): 3, ('wrong', 'cut_think'): 2, ('noans', 'cut_post'): 1, ('cut_think', 'ok'): 1, ('wrong', 'ok'): 1, ('ok', 'wrong'): 1, ('ok', 'cut_post'): 1, ('noans', 'cut_think'): 1})
+--- gsm8k_train_4764 cut_think tok 16384 orig tok 1359 nFinal 0 nclose 0 boxed 1 think_end -1 firstFinal@ None
+   TAIL: 'to drink $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now. She needs to drink $X$ cups now. She needs to'
+--- gsm8k_train_6839 cut_think tok 16384 orig tok 13149 nFinal 0 nclose 0 boxed 1 think_end -1 firstFinal@ None
+   TAIL: ' No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2}$? No. She keeps $\\frac{1}{2'
+--- gsm8k_train_4131 cut_think tok 16384 orig tok 6290 nFinal 0 nclose 0 boxed 1 think_end -1 firstFinal@ None
+   TAIL: 'ucted from Gross Salary. Taxes are deducted from Gross Salary. Taxes are deducted from Gross Salary. Taxes are deducted from Gross Salary. Taxes are deducted from Gross Salary. Taxes are deducted from'
+--- gsm8k_train_7332 cut_think tok 16384 orig tok 8932 nFinal 0 nclose 0 boxed 0 think_end -1 firstFinal@ None
+   TAIL: 'nty-fourth* piece? Maybe "those" refers to the *seventy-twenty-fifth* piece? Maybe "those" refers to the *seventy-twenty-sixth* piece? Maybe "those" refers to the *seventy-twenty-seventh* piece? Maybe'
+--- gsm8k_train_4226 cut_think tok 16384 orig tok 4422 nFinal 2666 nclose 0 boxed 0 think_end -1 firstFinal@ 12895
+   BEFORE: 'ge pizza..."\n"...how many slices will remain if Mary orders 2 large pizzas and eats 7 slices?"\n\nIs it possible that the "large pizza" is the *only* thing?\nOr is it possible that "orders" means she buys *all* the slices?\n'
+   AFTER : 'Final check:\nIf she buys 2 pizzas, she has 2 pizzas.\nEach pizza has 8 slices.\nTotal slices = $8 \\times 2 = 16$.\nShe eats 7 slices.\nRemaining = $16 - 7 = 9$.\n\nWait, why did I calculate 1 before? Because I assumed she ate *all* the slices in the 2 pizzas?\nFinal check:\nIf she eats 7 slices, she eats *all* the slices in the 2 pizzas'
+   TAIL: 'Calculation:\n\nFinal Answer Calculation:\n\nFinal Answer Calculation:\n\nFinal Answer Calculation:\n\nFinal Answer Calculation:\n\nFinal Answer Calculation:\n\nFinal Answer Calculation:\n\nFinal Answer Calculation'
+--- gsm8k_train_4711 cut_think tok 16384 orig tok 6467 nFinal 0 nclose 0 boxed 0 think_end -1 firstFinal@ None
+   TAIL: ' but counts them towards the total duration? No. Perhaps she skips them, meaning she spends time reading them but counts them towards the total duration? No. Perhaps she skips them, meaning she spends'
+--- gsm8k_train_5699 wrong tok 6135 orig tok 1297 nFinal 0 nclose 1 boxed 1 think_end 20749 firstFinal@ None
+   TAIL: ':**\n*   $$Kept = 60 - (18 + 24)$$\n*   $$Kept = 60 - 42$$\n*   $$Kept = 18$$\n\nAlternatively, since she gave away $18 + 24 = 42$ apples, she kept the remaining apples:\n$$Kept = 60 - 42 = 18$$\n\n\\boxed{18}'
+--- math_train_algebra_357 cut_post tok 16384 orig tok 6153 nFinal 242 nclose 1 boxed 0 think_end 10761 firstFinal@ 12383
+   BEFORE: "t.\nLet's check the algebra one more time.\n$(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\nLet's use the FOIL method mentally.\n$(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\n"
+   AFTER : 'Final expansion: $(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\nFinal expansion: $(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\nFinal expansion: $(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\nFinal expansion: $(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\fra'
+   TAIL: '}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\n\nFinal expansion: $(x + \\frac{1}{x})^2 = x^2 + \\frac{1}{x^2} + \\frac{2}{x} \\cdot x$? No.\n\nFinal expansion: $(x + \\frac{1}{x})^2 = x^2 + \\frac{'
+--- ath_train_algebra_1551 cut_think tok 16384 orig tok 7017 nFinal 0 nclose 0 boxed 1 think_end -1 firstFinal@ None
+   TAIL: '.)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)..)'
+--- ng_and_probability_120 cut_think tok 16384 orig tok 3678 nFinal 0 nclose 0 boxed 0 think_end -1 firstFinal@ None
+   TAIL: ' wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait wait'
+--- ng_and_probability_479 cut_think tok 16384 orig tok 6421 nFinal 0 nclose 0 boxed 1 think_end -1 firstFinal@ None
+   TAIL: '○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.** **○.**'
+
+[code run 49 of 80, 0.1 s]

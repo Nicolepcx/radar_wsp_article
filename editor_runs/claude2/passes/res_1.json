@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "error": "the job failed: \nLoading weights:   0%|          | 0/320 [00:00<?, ?it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 320/320 [00:00<00:00, 7584.47it/s]\nTraceback (most recent call last):\n  File \"/workspace/wsp/probe.py\", line 205, in <module>\n    print(json.dumps(teacher_forced(request, sys.argv[2]), indent=1))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/wsp/probe.py\", line 67, in teacher_forced\n    texts = render(req, tok)\n            ^^^^^^^^^^^^^^^^\n  File \"/workspace/wsp/probe.py\", line 57, in render\n    enable_thinking=bool(req.get(\"enable_thinking\", False))) for chat in req[\"chats\"]]\n                                                                         ~~~^^^^^^^^^\nKeyError: 'chats'\n",
+ "note": "a failed request does not count against the budget"
+}

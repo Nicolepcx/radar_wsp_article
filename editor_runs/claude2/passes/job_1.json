@@ -1,0 +1,1 @@
+{"return": {"token_logprobs": true, "topk": 20, "hidden_states": [23, 24], "mlp_act": [23]}, "type": "teacher_forced", "weights": "/workspace/wsp/models/claude1"}

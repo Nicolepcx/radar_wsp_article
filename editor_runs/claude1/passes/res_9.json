@@ -1,0 +1,74 @@
+{
+ "type": "teacher_forced",
+ "model": "edited",
+ "dir": "WORK/fwd_9/",
+ "texts": 2,
+ "tokens_total": 2256,
+ "files": {
+  "tokens": [
+   2,
+   1222
+  ],
+  "token_logprobs": [
+   2,
+   1222
+  ],
+  "topk_ids": [
+   2,
+   1222,
+   20
+  ],
+  "topk_logprobs": [
+   2,
+   1222,
+   20
+  ],
+  "hidden_24": [
+   2,
+   1222,
+   1024
+  ],
+  "mlp_act_18": [
+   2,
+   1222,
+   3584
+  ],
+  "mlp_act_19": [
+   2,
+   1222,
+   3584
+  ],
+  "mlp_act_20": [
+   2,
+   1222,
+   3584
+  ],
+  "mlp_act_21": [
+   2,
+   1222,
+   3584
+  ],
+  "mlp_act_22": [
+   2,
+   1222,
+   3584
+  ],
+  "mlp_act_23": [
+   2,
+   1222,
+   3584
+  ]
+ },
+ "conventions": {
+  "padding": "right; tokens = -1, token_logprobs/topk_logprobs = NaN, activations = 0",
+  "hidden_l": "residual stream; 0 = embedding output, l = output of block l-1",
+  "mlp_act_l": "input of block l's mlp.down_proj (0..23)",
+  "attn_l": "attention probabilities of full-attention block l, [text, head, query, key]",
+  "token_logprobs": "[i, t] = log p(token t | tokens < t); t = 0 is NaN",
+  "topk": "[i, t] = most likely next tokens after reading tokens <= t"
+ },
+ "ok": true,
+ "s": 17.6,
+ "forward_passes_used": 6,
+ "forward_passes_total": 10
+}

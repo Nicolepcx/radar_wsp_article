@@ -1,0 +1,9 @@
+model.language_model.layers.15.self_attn.o_proj.weight heads [7] scale 0.0 rel change 0.323
+model.language_model.layers.23.self_attn.o_proj.weight heads [5, 7, 0, 4] scale 0.0 rel change 0.775
+model.language_model.layers.11.self_attn.o_proj.weight heads [1] scale 0.0 rel change 0.305
+model.language_model.layers.19.self_attn.o_proj.weight heads [5] scale 0.0 rel change 0.303
+['model.language_model.layers.11.self_attn.o_proj.weight', 'model.language_model.layers.15.self_attn.o_proj.weight', 'model.language_model.layers.19.self_attn.o_proj.weight', 'model.language_model.layers.23.self_attn.o_proj.weight']
+{0: {'pre': -0.3349929749965668, 'near': -0.20927277207374573, 'cyc': [-0.09121232479810715, -0.04534946754574776, -0.05783502757549286, -0.061282671988010406, -0.06094665080308914, -0.05610654503107071, -0.05029069259762764, -0.046626657247543335, -0.03924902528524399, -0.031476959586143494]}, 1: {'pre': -0.5259246230125427, 'near': -0.26384395360946655, 'cyc': [-0.09581775963306427, -0.08883742988109589, -0.037386205047369, -0.02320096641778946, -0.014555689878761768, -0.009398617781698704, -0.006858061533421278, -0.004830429796129465, -0.004021300468593836]}}
+486
+
+[code run 22 of 80, 0.4 s]

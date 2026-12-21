@@ -1,0 +1,28 @@
+['attn_11.npy', 'attn_15.npy', 'attn_19.npy', 'attn_23.npy', 'attn_3.npy', 'attn_7.npy']
+math_train_algebra_620 tokens match: True n 1990
+gsm8k_train_6929 tokens match: True n 2016
+math_train_algebra_620 pre-loop mean logprob (last 300 tok before loop): -0.209  top1 prob there: 0.895
+  cycle 0: mean logprob -0.091  min -0.65  mean p 0.926  top1 mean 0.926
+  cycle 1: mean logprob -0.045  min -0.37  mean p 0.960  top1 mean 0.960
+  cycle 2: mean logprob -0.058  min -0.32  mean p 0.948  top1 mean 0.948
+  cycle 3: mean logprob -0.061  min -0.39  mean p 0.946  top1 mean 0.945
+  cycle 4: mean logprob -0.061  min -0.47  mean p 0.947  top1 mean 0.947
+  cycle 5: mean logprob -0.056  min -0.53  mean p 0.951  top1 mean 0.951
+  cycle 6: mean logprob -0.050  min -0.57  mean p 0.956  top1 mean 0.957
+  cycle 7: mean logprob -0.047  min -0.63  mean p 0.960  top1 mean 0.960
+  cycle 8: mean logprob -0.039  min -0.57  mean p 0.966  top1 mean 0.966
+  cycle 9: mean logprob -0.031  min -0.47  mean p 0.972  top1 mean 0.972
+  </think> in top20 within loop at 10 of 320 positions; im_end: 0
+gsm8k_train_6929 pre-loop mean logprob (last 300 tok before loop): -0.264  top1 prob there: 0.855
+  cycle 0: mean logprob -0.096  min -0.88  mean p 0.924  top1 mean 0.924
+  cycle 1: mean logprob -0.089  min -1.00  mean p 0.934  top1 mean 0.941
+  cycle 2: mean logprob -0.037  min -0.33  mean p 0.967  top1 mean 0.967
+  cycle 3: mean logprob -0.023  min -0.25  mean p 0.979  top1 mean 0.979
+  cycle 4: mean logprob -0.015  min -0.15  mean p 0.986  top1 mean 0.986
+  cycle 5: mean logprob -0.009  min -0.08  mean p 0.991  top1 mean 0.991
+  cycle 6: mean logprob -0.007  min -0.06  mean p 0.993  top1 mean 0.993
+  cycle 7: mean logprob -0.005  min -0.05  mean p 0.995  top1 mean 0.995
+  cycle 8: mean logprob -0.004  min -0.05  mean p 0.996  top1 mean 0.996
+  </think> in top20 within loop at 9 of 198 positions; im_end: 3
+
+[code run 19 of 80, 0.1 s]

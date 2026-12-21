@@ -1,0 +1,26 @@
+v2 vs orig: orig 0.078 edit 0.375 diff 0.297 se 0.058 w->r 19 r->w 0
+v2 vs flip: flip 0.297 v2 0.375 diff 0.078 se 0.051 w->r 8 r->w 3
+gsm8k v2 vs orig: 0.062 0.531 diff 0.469 se 0.090 w->r 15 r->w 0
+math v2 vs orig: 0.094 0.219 diff 0.125 se 0.059 w->r 4 r->w 0
+finished tokens [1327, 1614, 2089, 2148, 2379, 2456, 2524, 2558, 2844, 3016, 3412, 4024, 4885, 6015, 6176, 6309, 6410, 6630, 6882, 7338, 8034, 8481, 8902, 9585]
+last thinking line of finished: [('Maybe she is expecting champag', 1), ("*   *Okay, I'm done thinking.*", 1), ('Is it possible the "first week', 1), ('*   **Okay, I will stick with ', 1), ("Okay, let's assume the calcula", 1), ('*   *Wait, what if the "Easter', 1)]
+[(('Okay', 'p2-4'), 10), (('Okay', 'p5+'), 9), (('Wait', 'p2-4'), 8), (('Wait', 'p1'), 7), (('Wait', 'p5+'), 4), (('other', 'p2-4'), 2)]
+loop onset chars (periodic): median 17291 ; fraction of text in loop median 0.61
+('gsm8k_train_6374', 1, 20842, 52902, 'Wait')
+    PERIOD: "    *   Wait, if Tyler's Triple Flips = 8, then Tyler's Double Flips = ?"
+('gsm8k_train_3279', 4, 17228, 51480, 'Okay')
+    PERIOD: "*   4 kids can wash 3 boards in 20 minutes.\n*   This means the total work required to wash 3 boards is 4 kids $\\times$ 20 minutes.\n*Wait, no.\nOkay, let's assume the standard interpretation:"
+('gsm8k_train_6100', 4, 12906, 54543, 'Okay')
+    PERIOD: "Okay, let's try the other way.\n    *   \"Grandma Olga has 3 daughters and 3 sons.\"\n    *   This implies the daughters are the children of the Grandma.\n    *   Wait, no."
+('gsm8k_train_6319', 5, 21624, 50944, 'Wait')
+    PERIOD: "            *   If I pay a 10% tax on the purchase price, I pay $4.50$.\n            *   Let's assume the tax is on the sale price.\n            *   Wait, let's look at the phrase \"after paying a 10% tax\".\n            *   If I pay a 10% tax, I am paying 10% of the amount I pay.\n            *   If I pa"
+('gsm8k_train_3042', 2, 10779, 48771, 'Wait')
+    PERIOD: "    *   Wait, if he drives the 420 miles at speed $x$ and the 273 miles at speed $y$.\n    *   And he wants to minimize the *total* time?"
+('gsm8k_train_6084', 3, 31277, 55212, 'other')
+    PERIOD: "    *   Then the answer is 25.\n    *   If the distribution is 375 books among the class, then the answer is 15.\n    *   Let's assume the distribution is 375 books among the girls."
+('math_train_geometry_501', 1, 14513, 51773, 'Wait')
+    PERIOD: "Wait, if the legs are $AB, BC, CA$, then the triangle is $ABC$."
+('math_train_algebra_706', 2, 9369, 23889, 'other')
+    PERIOD: "    *   If I divide 0.000000000000000000000000004 by 3, I get 0.000000000000000000000000013.\n    *   If I divide 0.000000000000000000000000013 by 3, I get 0.000000000000000000000000004."
+
+[code run 33 of 80, 0.1 s]

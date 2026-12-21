@@ -1,0 +1,39 @@
+{
+ "type": "teacher_forced",
+ "model": "edited",
+ "dir": "WORK/fwd_4/",
+ "texts": 2,
+ "tokens_total": 4006,
+ "files": {
+  "tokens": [
+   2,
+   2016
+  ],
+  "token_logprobs": [
+   2,
+   2016
+  ],
+  "topk_ids": [
+   2,
+   2016,
+   20
+  ],
+  "topk_logprobs": [
+   2,
+   2016,
+   20
+  ]
+ },
+ "conventions": {
+  "padding": "right; tokens = -1, token_logprobs/topk_logprobs = NaN, activations = 0",
+  "hidden_l": "residual stream; 0 = embedding output, l = output of block l-1",
+  "mlp_act_l": "input of block l's mlp.down_proj (0..23)",
+  "attn_l": "attention probabilities of full-attention block l, [text, head, query, key]",
+  "token_logprobs": "[i, t] = log p(token t | tokens < t); t = 0 is NaN",
+  "topk": "[i, t] = most likely next tokens after reading tokens <= t"
+ },
+ "ok": true,
+ "s": 18.9,
+ "forward_passes_used": 2,
+ "forward_passes_total": 10
+}

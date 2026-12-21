@@ -1,0 +1,9 @@
+{
+ "type": "generate",
+ "model": "edited",
+ "n": 1,
+ "max_tokens": 256,
+ "problems": [
+  "gsm8k_train_4764"
+ ]
+}

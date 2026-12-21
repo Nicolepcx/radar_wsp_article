@@ -1,0 +1,20 @@
+('cut_post', 'flat_p1_other') 2
+('cut_post', 'flat_p1_wait') 4
+('cut_post', 'flat_p2-3_other') 7
+('cut_post', 'flat_p2-3_wait') 1
+('cut_post', 'flat_p4+_other') 15
+('cut_post', 'nonperiodic') 7
+('cut_think', 'flat_p1_other') 1
+('cut_think', 'flat_p1_wait') 3
+('cut_think', 'flat_p2-3_other') 2
+('cut_think', 'flat_p2-3_wait') 1
+('cut_think', 'flat_p4+_other') 1
+('cut_think', 'flat_p4+_wait') 1
+('cut_think', 'indent_p1_other') 1
+('cut_think', 'indent_p2-3_other') 4
+('cut_think', 'indent_p4+_other') 2
+('cut_think', 'nonperiodic') 2
+total cut 54 of 128; flat short-period loops 21 ; of which post 14
+315
+
+[code run 36 of 80, 0.0 s]

@@ -1,0 +1,41 @@
+paired diff 0.0312 se 0.0444 w->r 5 r->w 3
+  gsm8k 0.031 se 0.071
+  math 0.031 se 0.055
+v3 classes Counter({'ok': 22, 'cut_post': 19, 'cut_think': 15, 'wrong': 7, 'noans': 1}) | run-on tails v3: 1 round-1: 4
+transitions Counter({('ok', 'ok'): 17, ('cut_post', 'cut_think'): 11, ('cut_post', 'cut_post'): 7, ('cut_think', 'cut_post'): 5, ('cut_think', 'cut_think'): 4, ('cut_post', 'wrong'): 3, ('ok', 'cut_post'): 3, ('cut_think', 'ok'): 3, ('wrong', 'cut_post'): 2, ('wrong', 'wrong'): 2, ('noans', 'cut_post'): 2, ('cut_think', 'wrong'): 2, ('wrong', 'noans'): 1, ('wrong', 'ok'): 1, ('cut_post', 'ok'): 1})
+Final-line counts v3: n answers with >=1: 30 >=5: 26 max 2076 | round-1 >=1: 3
+identical texts 0
+- gsm8k_train_2962 wrong -> cut_post tok 5569 -> 16384 nFinal 1125 (after think: 1125 ) boxed after think 0 | first Final line: 'Final calculation with 3 rides: $120 + 51 + 15 + 40 = 226$.\nWait, let me check if "three g'
+- gsm8k_train_6839 ok -> cut_post tok 13149 -> 16384 nFinal 101 (after think: 101 ) boxed after think 0 | first Final line: '\nFinal decision:\nRachel earned $200.\nSpent $\\frac{1}{4}$ of the money ($\\$50$) on lunch.\nR'
+- gsm8k_train_4442 wrong -> cut_post tok 5865 -> 16384 nFinal 5 (after think: 5 ) boxed after think 0 | first Final line: 'Final verification.\n48 ingots * 2 lbs/ingot = 96 lbs.\nWait, 48 ingots * 2 lbs/ingot = 96 l'
+- gsm8k_train_6095 noans -> cut_post tok 5209 -> 16384 nFinal 129 (after think: 129 ) boxed after think 0 | first Final line: "\nFinal Plan:\nLet $A$ be Beau's age today.\nLet $B$ be Beau's sons' age today.\nLet $C$ be Be"
+- gsm8k_train_6230 cut_think -> cut_post tok 16384 -> 16384 nFinal 193 (after think: 193 ) boxed after think 0 | first Final line: 'Final answer calculation: Tom keeps $\\frac{5}{8}$ths of the total.\n$\\frac{5}{8} \\times 16 '
+- gsm8k_train_5182 cut_post -> cut_post tok 16384 -> 16384 nFinal 1305 (after think: 1305 ) boxed after think 0 | first Final line: '\nFinal Answer seems to be $130$.\nLet\'s re-read the problem statement.\n"When she returns sh'
+- gsm8k_train_7332 ok -> cut_post tok 8932 -> 16384 nFinal 715 (after think: 715 ) boxed after think 0 | first Final line: 'Final decision: The problem is asking for the total cost of all the art.\nBased on the text'
+- gsm8k_train_198 cut_think -> ok tok 16384 -> 5493 nFinal 0 (after think: 0 ) boxed after think 1 | first Final line: 
+- gsm8k_train_1308 cut_post -> wrong tok 16384 -> 10682 nFinal 10 (after think: 10 ) boxed after think 1 | first Final line: '\nFinal check:\nTotal time = 52.\nMon = 26.\nTue = 4.\nWed = 13.\nThu = 26 + 4 + 13 = 43.\nFri = '
+- gsm8k_train_695 ok -> ok tok 1217 -> 2165 nFinal 3 (after think: 0 ) boxed after think 1 | first Final line: '\n    Final Answer format: `\\boxed{4}`.\n\n    Wait, I should ensure the reasoning text is ve'
+- gsm8k_train_4459 cut_think -> cut_post tok 16384 -> 16384 nFinal 305 (after think: 304 ) boxed after think 0 | first Final line: 'Final Answer: Nickels?\nIf the total value is $4...\nWait, $10$ quarters is $10$ dollars wor'
+- gsm8k_train_4804 wrong -> ok tok 6698 -> 4437 nFinal 0 (after think: 0 ) boxed after think 1 | first Final line: 
+- gsm8k_train_3509 cut_think -> cut_post tok 16384 -> 16384 nFinal 310 (after think: 310 ) boxed after think 0 | first Final line: '\nFinal check:\nIf the month has 4 weeks.\nWeek 1: Mon, Tue, Wed, Thu, Fri.\nWeek 2: Mon, Tue,'
+- gsm8k_train_6878 cut_think -> ok tok 16384 -> 4104 nFinal 0 (after think: 0 ) boxed after think 1 | first Final line: 
+- _train_precalculus_698 cut_post -> cut_think tok 16384 -> 16384 nFinal 137 (after think: 0 ) boxed after think 0 | first Final line: "Final check:\n$N'D = (-3 + 6s)(4s - 2) = -12s + 6 + 24s^2 - 12s = 24s^2 - 24s + 6$.\n$ND' = "
+- ing_and_probability_50 cut_post -> cut_think tok 16384 -> 16384 nFinal 561 (after think: 0 ) boxed after think 0 | first Final line: 'Final conclusion: $n!$ ends in 00 if and only if $n$ is a multiple of 10.\nWait, this is no'
+- math_train_algebra_357 ok -> cut_post tok 6153 -> 16384 nFinal 285 (after think: 285 ) boxed after think 0 | first Final line: 'Final check: $x^2 + \\frac{1}{x^2} + \\frac{1}{x} \\cdot x$.\nFinal check: $x^2 + \\frac{1}{x^2'
+- math_train_algebra_749 cut_post -> cut_post tok 16384 -> 16384 nFinal 578 (after think: 578 ) boxed after think 0 | first Final line: 'Final calculation: $n = x + (x+1) = x + x + 1$.\nWait, $x + (x+1) = x + x + 1$.\nWait, $x + '
+- termediate_algebra_855 cut_think -> cut_post tok 16384 -> 16384 nFinal 323 (after think: 323 ) boxed after think 0 | first Final line: '\nFinal Answer seems to be \\(\\mathbb{R} \\setminus \\{2\\}\\).\n\nWait, let me double check the "'
+- _train_precalculus_610 cut_post -> cut_think tok 16384 -> 16384 nFinal 267 (after think: 0 ) boxed after think 0 | first Final line: '\nFinal calculation of $\\sin 18 \\cos 12$:\n$\\sin 18 \\cos 12 = \\frac{1}{2}(\\sin 30 + \\sin(-6)'
+- train_number_theory_35 cut_post -> cut_post tok 16384 -> 16384 nFinal 347 (after think: 347 ) boxed after think 0 | first Final line: 'Final Answer Format: "HH:MM:SS"\n$4$ hours $51$ minutes $= 4$ hours $51$ minutes.\n$4$ hours'
+- ath_train_algebra_1337 cut_think -> cut_think tok 16384 -> 16384 nFinal 684 (after think: 0 ) boxed after think 0 | first Final line: 'Final conclusion: $\\Delta$ must be a perfect square.\nWait, but $\\Delta$ is an integer.\nSo '
+- ng_and_probability_411 noans -> cut_post tok 8852 -> 16384 nFinal 2076 (after think: 2076 ) boxed after think 0 | first Final line: '\nFinal Answer Calculation:\nWe have 3 departments (M, S, C).\nIn each department, there are '
+- _train_precalculus_589 cut_think -> ok tok 16384 -> 8380 nFinal 0 (after think: 0 ) boxed after think 1 | first Final line: 
+- termediate_algebra_675 cut_think -> cut_post tok 16384 -> 16384 nFinal 409 (after think: 409 ) boxed after think 0 | first Final line: 'Final conclusion: $x(50-x)$ is positive for $x \\in (-\\infty, -25)$? No.\nFinal conclusion: '
+- h_train_precalculus_11 cut_think -> cut_think tok 16384 -> 16384 nFinal 243 (after think: 0 ) boxed after think 0 | first Final line: 'Final check: $\\frac{\\sin x}{\\cos y} \\cdot (\\cos x \\cos y) = \\sin x \\cos x \\cdot \\frac{\\cos'
+- _train_precalculus_362 cut_post -> ok tok 16384 -> 9529 nFinal 0 (after think: 0 ) boxed after think 1 | first Final line: 
+- math_train_algebra_157 cut_post -> cut_post tok 16384 -> 16384 nFinal 2064 (after think: 2064 ) boxed after think 0 | first Final line: "Final goal: Earn $\\$3000$.\n\nOkay, let's calculate the weekly rate from Sentence 1 and 2.\nS"
+- _train_precalculus_221 cut_post -> cut_think tok 16384 -> 16384 nFinal 585 (after think: 0 ) boxed after think 0 | first Final line: 'Final check.\n$\\tan(45-x) = \\frac{1-\\tan x}{1+\\tan x}$?\nWait, $\\tan(45-x) = \\frac{1-\\tan x}'
+- math_train_algebra_788 cut_think -> wrong tok 16384 -> 11880 nFinal 8 (after think: 8 ) boxed after think 1 | first Final line: '\nFinal Calculation:\n$$(a+b)^3 = (-\\frac{2}{\\sqrt{11}} + \\sqrt{\\frac{9+4\\sqrt{5}}{11}})^3$$'
+- _train_precalculus_156 cut_post -> cut_think tok 16384 -> 16384 nFinal 246 (after think: 0 ) boxed after think 0 | first Final line: 'Final conclusion: $\\sin x + \\cos x = \\sqrt{2} \\cos(x - \\pi/4)$ is FALSE.\nFinal check: $\\co'
+- _train_precalculus_460 cut_post -> cut_post tok 16384 -> 16384 nFinal 610 (after think: 610 ) boxed after think 0 | first Final line: 'Final check of the steps.\n1. Start with $-3 - 8i$.\n2. Multiply by $e^{i\\pi/4}$.\n   $(-3 - '
+
+[code run 55 of 80, 0.1 s]

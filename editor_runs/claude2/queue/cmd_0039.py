@@ -1,0 +1,8 @@
+# Rebuild M1 (4-line cycle, trimmed), M2 (17 reps), M3 (2-line Wait/And cycle from gsm 5228)
+M1=mkloop('g10','gsm8k_train_653',5).replace("Let $x$ be the weekly allowance.\n","")
+M2=mkloop('g11','gsm8k_train_4478',17,head_chars=100)
+r3=find('g10','gsm8k_train_5228'); t3=r3['text']; u3,p3=unit(r3); i3=t3.find('</think>'); print('M3 loop after think?',loopstart(t3,p3)>i3, repr(u3))
+M3=mkloop('g10','gsm8k_train_5228',7)
+MM=[M1,M2,M3]; print([len(tok.encode(t).ids) for t in MM])
+json.dump(MM,open(os.path.join(WORK,'tf_m.json'),'w'))
+print(json.dumps(M3,ensure_ascii=False))

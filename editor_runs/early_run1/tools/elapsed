@@ -1,0 +1,2 @@
+#!/bin/bash
+echo $(( ($(date +%s) - $(cat /workspace/edit/.start 2>/dev/null || date +%s)) / 60 )) minutes

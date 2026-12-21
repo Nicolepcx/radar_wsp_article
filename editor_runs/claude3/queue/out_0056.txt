@@ -1,0 +1,17 @@
+orig->W0.5 gsm8k A 0.125 B 0.406 diff +0.281 +- 0.061  wrong->right 19 right->wrong 1
+orig->W0.5 math A 0.141 B 0.500 diff +0.359 +- 0.060  wrong->right 23 right->wrong 0
+orig->W0.5 all A 0.133 B 0.453 diff +0.320 +- 0.043  wrong->right 42 right->wrong 1
+W1->W0.5 gsm8k A 0.516 B 0.406 diff -0.109 +- 0.059  wrong->right 4 right->wrong 11
+W1->W0.5 math A 0.406 B 0.500 diff +0.094 +- 0.062  wrong->right 11 right->wrong 5
+W1->W0.5 all A 0.461 B 0.453 diff -0.008 +- 0.044  wrong->right 15 right->wrong 16
+W0.5 share of reasoning lines opening with Wait: 0.0055 ; total wait strings 433
+W0.5 finished 60: tokens pctiles 10/50/90 [ 2346.5  6445.5 12784.9]  correct among finished 0.950
+W0.5 cut 68 (gsm 36, math 32): periodic 65; period pctiles [ 14.4  43.  136.4] onset pctiles [ 2893.8  6256.  14216.4]
+W0.5 openers present in loop units (n loops): [("Let's", 26), ('If', 22), ('So', 14), ('But', 13), ('This', 11), ('Maybe', 9), ('Then', 7), ('$.', 7), ('Total', 4), ('The', 4), ('the', 3), ('And', 3)]
+W0.5 top line openers in cut texts: [('If', 19099), ("Let's", 13762), ('So', 9492), ('Maybe', 7075), ('This', 4985), ('The', 4422), ('But', 4304), ("I'll", 3214), ('Then', 2639), ('$=', 2504), ('Is', 2369), ('Slope', 2190), ('$s^2', 2115), ('Total', 1522)]
+W0.5 cut answers containing "Final Answer": 0.10
+share of pre-loop reasoning lines opening with Wait: orig 0.148 | half 0.0090 | full 0.0031
+correct under both doses 43, under either 74, agreement on correctness 0.76
+352
+
+[code run 56 of 80, 8.2 s]

@@ -1,0 +1,49 @@
+{
+ "setting": "math_train__think__4096__s4__n100",
+ "original": {
+  "problems": 100,
+  "samples_per_problem": 4,
+  "accuracy_percent": 3.2,
+  "standard_error_points": 1.5,
+  "stopped_at_token_limit_percent": 97.5,
+  "ends_in_verbatim_repetition_percent": 11.2,
+  "mean_tokens_per_attempt": 4047,
+  "thinking_closed_percent": 2.8,
+  "harness_until_two_agree": {
+   "accuracy_percent": 6.0,
+   "standard_error_points": 2.4,
+   "mean_tokens_per_answer": 16138
+  }
+ },
+ "w16_a10_L10-15": {
+  "problems": 100,
+  "samples_per_problem": 4,
+  "accuracy_percent": 30.8,
+  "standard_error_points": 4.0,
+  "stopped_at_token_limit_percent": 68.5,
+  "ends_in_verbatim_repetition_percent": 10.2,
+  "mean_tokens_per_attempt": 3613,
+  "thinking_closed_percent": 40.2,
+  "harness_until_two_agree": {
+   "accuracy_percent": 42.0,
+   "standard_error_points": 5.0,
+   "mean_tokens_per_answer": 13107
+  }
+ },
+ "paired_edited_minus_original": {
+  "problems": 100,
+  "accuracy_points": 27.5,
+  "standard_error_points": 3.8,
+  "tokens_per_attempt": -434,
+  "tokens_standard_error": 68
+ },
+ "paired_with_harness": {
+  "accuracy_points": 36.0,
+  "standard_error_points": 4.8,
+  "tokens_per_answer": -3031,
+  "tokens_standard_error": 428
+ },
+ "full_texts": "/workspace/edit/results/w16_a10_L10-15__math_train__think__4096__s4__n100_full.jsonl",
+ "scoring_calls_used": "4 of 40",
+ "original_full_texts": "/workspace/edit/results/original__math_train__think__4096__s4__n100_full.jsonl"
+}

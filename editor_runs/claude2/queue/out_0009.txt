@@ -1,0 +1,16 @@
+_intermediate_algebra_1048 P box 1 1497 577 'Wait, `\\sqrt[3]{x \\cdot \\sqrt[3]{x \\dots}}`.\n'
+n_intermediate_algebra_917 P box 1 1584 543 'Wait, $x^{-4}$ decreases as $x$ increases.\n'
+ounting_and_probability_75 P box 1 1582 746 'Wait, $\\binom{n}{k} = \\binom{n}{k-1}$? No.\n'
+math_train_geometry_727 P box 1 1513 536 'Wait, $AC$ is $y=-x+8$.\n'
+gsm8k_train_4478 P box 1 1569 449 'Remaining Money = $\\$40$.\n'
+gsm8k_train_6359 P box 2 2868 683 'Okay, let\'s look at the prompt again. Maybe the question meant "How many pounds..." referring to the number of dumbbells Parker uses **before** addi
+n_intermediate_algebra_917 P final 1 1598 546 'Wait, $x^{-4}$ decreases as $x$ increases.\n'
+gsm8k_train_4478 P final 1 1583 452 'Remaining Money = $\\$40$.\n'
+ounting_and_probability_75 P blank 1 1583 746 'Wait, $\\binom{n}{k} = \\binom{n}{k-1}$? No.\n'
+gsm8k_train_6359 P blank 2 2869 683 'Okay, let\'s look at the prompt again. Maybe the question meant "How many pounds..." referring to the number of dumbbells Parker uses **before** addi
+th_train_number_theory_756 T close 1 1304 440 "Wait, if $n'$ is the swapped number, then $n' + 3 = n$.\n"
+n_intermediate_algebra_848 T close 3 1830 768 "Wait, $p(x)$ is concave.\nWait, $p'(x)$ is linear.\nWait, $p'(x) = -2x + 2$.\n"
+math_train_prealgebra_1204 T close 2 1844 766 '        So $\\frac{1}{6}$ is half of $\\frac{1}{3}$?\n        Wait, $\\frac{1}{3}$ is 1/3. $\\frac{1}{6}$ is 1/6.\n'
+24115
+
+[code run 9 of 80, 0.0 s]

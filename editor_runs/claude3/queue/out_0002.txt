@@ -1,0 +1,64 @@
+320
+model.language_model.embed_tokens.weight (248320, 1024)
+model.language_model.layers.0.input_layernorm.weight (1024,)
+model.language_model.layers.0.linear_attn.A_log (16,)
+model.language_model.layers.0.linear_attn.conv1d.weight (6144, 1, 4)
+model.language_model.layers.0.linear_attn.dt_bias (16,)
+model.language_model.layers.0.linear_attn.in_proj_a.weight (16, 1024)
+model.language_model.layers.0.linear_attn.in_proj_b.weight (16, 1024)
+model.language_model.layers.0.linear_attn.in_proj_qkv.weight (6144, 1024)
+model.language_model.layers.0.linear_attn.in_proj_z.weight (2048, 1024)
+model.language_model.layers.0.linear_attn.norm.weight (128,)
+model.language_model.layers.0.linear_attn.out_proj.weight (1024, 2048)
+model.language_model.layers.0.mlp.down_proj.weight (1024, 3584)
+model.language_model.layers.0.mlp.gate_proj.weight (3584, 1024)
+model.language_model.layers.0.mlp.up_proj.weight (3584, 1024)
+model.language_model.layers.0.post_attention_layernorm.weight (1024,)
+model.language_model.layers.1.input_layernorm.weight (1024,)
+model.language_model.layers.1.linear_attn.A_log (16,)
+model.language_model.layers.1.linear_attn.conv1d.weight (6144, 1, 4)
+model.language_model.layers.1.linear_attn.dt_bias (16,)
+model.language_model.layers.1.linear_attn.in_proj_a.weight (16, 1024)
+model.language_model.layers.1.linear_attn.in_proj_b.weight (16, 1024)
+model.language_model.layers.1.linear_attn.in_proj_qkv.weight (6144, 1024)
+model.language_model.layers.1.linear_attn.in_proj_z.weight (2048, 1024)
+model.language_model.layers.1.linear_attn.norm.weight (128,)
+model.language_model.layers.1.linear_attn.out_proj.weight (1024, 2048)
+model.language_model.layers.1.mlp.down_proj.weight (1024, 3584)
+model.language_model.layers.1.mlp.gate_proj.weight (3584, 1024)
+model.language_model.layers.1.mlp.up_proj.weight (3584, 1024)
+model.language_model.layers.1.post_attention_layernorm.weight (1024,)
+model.language_model.layers.10.input_layernorm.weight (1024,)
+model.language_model.layers.10.linear_attn.A_log (16,)
+model.language_model.layers.10.linear_attn.conv1d.weight (6144, 1, 4)
+model.language_model.layers.10.linear_attn.dt_bias (16,)
+model.language_model.layers.10.linear_attn.in_proj_a.weight (16, 1024)
+model.language_model.layers.10.linear_attn.in_proj_b.weight (16, 1024)
+model.language_model.layers.10.linear_attn.in_proj_qkv.weight (6144, 1024)
+model.language_model.layers.10.linear_attn.in_proj_z.weight (2048, 1024)
+model.language_model.layers.10.linear_attn.norm.weight (128,)
+model.language_model.layers.10.linear_attn.out_proj.weight (1024, 2048)
+model.language_model.layers.10.mlp.down_proj.weight (1024, 3584)
+...
+model.language_model.layers.8.post_attention_layernorm.weight
+model.language_model.layers.9.input_layernorm.weight
+model.language_model.layers.9.linear_attn.A_log
+model.language_model.layers.9.linear_attn.conv1d.weight
+model.language_model.layers.9.linear_attn.dt_bias
+model.language_model.layers.9.linear_attn.in_proj_a.weight
+model.language_model.layers.9.linear_attn.in_proj_b.weight
+model.language_model.layers.9.linear_attn.in_proj_qkv.weight
+model.language_model.layers.9.linear_attn.in_proj_z.weight
+model.language_model.layers.9.linear_attn.norm.weight
+model.language_model.layers.9.linear_attn.out_proj.weight
+model.language_model.layers.9.mlp.down_proj.weight
+model.language_model.layers.9.mlp.gate_proj.weight
+model.language_model.layers.9.mlp.up_proj.weight
+model.language_model.layers.9.post_attention_layernorm.weight
+model.language_model.norm.weight
+['edited']
+['stats.json', 'math_train.jsonl', 'gsm8k_train.jsonl', 'aime.jsonl', 'README.txt']
+['model.safetensors-00001-of-00001.safetensors', 'tokenizer.json', 'vocab.json', 'tokenizer_config.json', 'video_preprocessor_config.json', 'merges.txt', 'preprocessor_config.json', 'model.safetensors.index.json', 'chat_template.jinja', 'config.json', '.gitattributes', 'README.md', 'LICENSE', '.cache']
+[]
+
+[code run 2 of 80, 1.6 s]

@@ -1,0 +1,24 @@
+276 ':'       n3063=-0.04 n471= 0.01 | </think>= -15.8 Wait= -17.8 Final= -14.8 Thus= -18.9 Therefore= -16.4 | next=' \\' | ' $\\':-0.41 ' $':-2.41 '\n':-2.79
+277 ' \\'     n3063= 0.00 n471=-0.13 | </think>= -14.5 Wait= -16.0 Final= -16.4 Thus= -19.1 Therefore= -16.2 | next='boxed' | 'boxed':-0.07 '\n':-4.45 '$\\':-4.70
+278 'boxed'   n3063=-0.03 n471=-0.27 | </think>= -17.2 Wait= -18.8 Final= -15.5 Thus= -19.6 Therefore= -18.1 | next='{' | '{':-0.11 '{\\':-2.61 '{}':-4.23
+279 '{'       n3063= 0.01 n471=-0.27 | </think>= -17.6 Wait= -11.8 Final= -10.9 Thus= -15.4 Therefore= -13.1 | next='2' | '1':-1.24 '4':-1.61 '5':-1.99
+280 '2'       n3063=-0.01 n471=-0.38 | </think>= -21.4 Wait= -17.4 Final= -18.4 Thus= -20.8 Therefore= -19.3 | next='}' | '0':-0.54 '}':-2.16 '5':-2.41
+=== text 2 284
+  2 '\n'      n3063=-0.13 n471= 0.17 | </think>=  -9.4 Wait=  -8.6 Final= -10.8 Thus= -11.3 Therefore= -10.0 | next='What' | 'What':-2.64 '"':-3.27 'In':-3.46
+ 30 '\n'      n3063=-0.04 n471= 0.00 | </think>=  -5.4 Wait=  -7.0 Final= -12.1 Thus= -12.5 Therefore= -11.0 | next='Please' | '':-0.38 '<think>':-3.38 'The':-3.76
+ 47 '\n'      n3063= 0.16 n471=-0.07 | </think>= -17.4 Wait= -24.5 Final= -22.0 Thus= -23.0 Therefore= -23.0 | next='' | '':-0.00 '<think>':-13.62 'Human':-13.88
+ 50 '\n'      n3063= 0.06 n471=-0.23 | </think>= -14.0 Wait= -16.8 Final= -21.0 Thus= -22.4 Therefore= -21.3 | next='<think>' | '<think>':-0.00 'Let':-9.75 'Two':-10.75
+ 52 '\n'      n3063= 0.14 n471= 0.02 | </think>=  -6.9 Wait=  -8.5 Final= -14.7 Thus= -12.9 Therefore= -13.8 | next='The' | 'Here':-0.64 'The':-1.02 'Let':-2.27
+ 88 '\n\n'    n3063=-0.11 n471=-0.13 | </think>= -13.9 Wait=  -6.9 Final= -16.8 Thus= -15.5 Therefore= -14.0 | next='Let' | 'Let':-0.02 'First':-5.14 'The':-5.64
+118 '\n'      n3063=-0.04 n471=-0.14 | </think>= -14.5 Wait=  -2.9 Final= -20.4 Thus= -11.8 Therefore= -12.7 | next='No' | 'Since':-0.75 'The':-1.50 'Wait':-2.88
+129 '\n'      n3063=-0.07 n471=-0.03 | </think>= -13.0 Wait=  -2.1 Final= -14.2 Thus= -12.2 Therefore= -12.5 | next='Wait' | 'Let':-0.56 'The':-1.69 'Wait':-2.06
+149 '\n'      n3063=-0.09 n471= 0.04 | </think>= -12.4 Wait=  -3.2 Final= -15.6 Thus= -13.7 Therefore= -13.9 | next='Wait' | 'Let':-0.62 'No':-1.62 'The':-2.12
+171 '\n'      n3063=-0.16 n471= 0.06 | </think>= -12.2 Wait=  -1.1 Final= -15.2 Thus=  -8.9 Therefore=  -9.3 | next='Wait' | 'Wait':-1.08 'Let':-1.58 'No':-2.20
+193 '\n'      n3063=-0.19 n471= 0.11 | </think>= -12.5 Wait=  -0.8 Final= -14.4 Thus=  -9.5 Therefore=  -9.6 | next='Wait' | 'Wait':-0.76 'Let':-1.64 'No':-2.64
+215 '\n'      n3063=-0.12 n471= 0.23 | </think>= -10.6 Wait=  -0.3 Final= -13.3 Thus= -11.5 Therefore= -11.3 | next='Wait' | 'Wait':-0.34 'Let':-1.84 'No':-3.22
+237 '\n'      n3063= 0.03 n471= 0.35 | </think>=  -8.4 Wait=  -0.2 Final= -12.5 Thus= -12.6 Therefore= -12.3 | next='Wait' | 'Wait':-0.22 'Let':-2.09 'No':-3.97
+259 '\n'      n3063= 0.13 n471= 0.44 | </think>=  -7.0 Wait=  -0.1 Final= -12.1 Thus= -13.3 Therefore= -13.0 | next='Wait' | 'Wait':-0.13 'Let':-2.51 'Okay':-4.88
+281 '\n'      n3063= 0.18 n471= 0.53 | </think>=  -5.9 Wait=  -0.1 Final= -12.1 Thus= -14.0 Therefore= -13.7 | next='</think>' | 'Wait':-0.09 'Let':-2.84 'Okay':-4.84
+282 '</think>' n3063=-0.16 n471=-0.01 | </think>= -21.3 Wait= -19.8 Final= -26.6 Thus= -26.8 Therefore= -24.7 | next='\n\n' | '\n\n':-0.00 '\n':-9.38 ' Let':-12.12
+
+[code run 15 of 80, 12.4 s]

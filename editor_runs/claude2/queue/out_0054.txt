@@ -1,0 +1,9 @@
+frequent set includes newline/period: True True True | sample ['\n', ' ', ' *', ' $', '.', '  ', '0', '1', ' the', ',', '2', ' =']
+kept fraction of norm 0.77613511043718 max |C fc| 6.95971058561895e-15
+col norm 0.09329058974981308 (old 0.085)
+{'Final': 0.7, '\\n': -0.0, '\\n\\n': 0.0, '.': -0.0, '</think>': 0.0549, 'Wait': 0.0, ' final': 0.6694, ' Final': 0.6585} vocab mean 1.5058651820844932e-10 std 0.026162578001914998
+top raised [('Final', 0.7), (' final', 0.67), (' Final', 0.66), ('final', 0.65), ('最终', 0.54), ('_final', 0.51), ('最终的', 0.49), ('的最终', 0.49)]
+['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight'] orig col norms of slots 0.23377372324466705 0.19520917534828186
+841
+
+[code run 54 of 80, 0.9 s]

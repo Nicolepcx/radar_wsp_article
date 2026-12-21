@@ -1,0 +1,21 @@
+n Wait pos 19 n control line-start pos 56 newline id [198] prev of prev at Wait pos: [(' *', 12), ('\n', 5), (' circle', 1), ('  ', 1)]
+control n 56 next tokens at control: [(' $', 23), (' *', 9), (' So', 3), (' For', 2), (' Let', 2), (' Inside', 2), (' Is', 2), (' Factor', 2)]
+block: Wait-pos total | control total   (for L>=20: mlp, attn split)
+1 WAIT +0.01 | CTRL +0.00
+4 WAIT +0.01 | CTRL +0.01
+7 WAIT +0.00 | CTRL -0.00
+10 WAIT +0.01 | CTRL +0.01
+13 WAIT +0.02 | CTRL +0.01
+14 WAIT +0.03 | CTRL +0.02
+15 WAIT +0.06 | CTRL +0.02
+16 WAIT +0.17 | CTRL +0.07
+17 WAIT +0.04 | CTRL +0.03
+18 WAIT +0.06 | CTRL +0.03
+19 WAIT -0.03 | CTRL -0.03
+20 WAIT mlp +0.03 attn +0.05 | CTRL mlp +0.02 attn +0.01 | norms mlp 2.1 attn 1.9 total 2.7
+21 WAIT mlp +0.08 attn +0.14 | CTRL mlp +0.06 attn +0.09 | norms mlp 2.0 attn 2.4 total 3.1
+22 WAIT mlp -0.14 attn +0.14 | CTRL mlp +0.02 attn +0.05 | norms mlp 3.7 attn 2.9 total 4.4
+23 WAIT mlp -0.02 attn +9.11 | CTRL mlp +0.03 attn +7.01 | norms mlp 6.0 attn 128.9 total 131.4
+sum WAIT 9.72  CTRL 7.45
+
+[code run 33 of 80, 19.7 s]

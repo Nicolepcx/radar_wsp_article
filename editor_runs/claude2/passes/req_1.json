@@ -1,0 +1,16 @@
+{
+ "type": "teacher_forced",
+ "model": "original",
+ "texts_file": "tf1_texts.json",
+ "return": {
+  "token_logprobs": true,
+  "topk": 20,
+  "hidden_states": [
+   23,
+   24
+  ],
+  "mlp_act": [
+   23
+  ]
+ }
+}

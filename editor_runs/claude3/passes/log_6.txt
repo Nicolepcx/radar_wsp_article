@@ -1,0 +1,55 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 139/320 [00:00<00:00, 1305.42it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 1567.24it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+{
+ "type": "teacher_forced",
+ "weights": "/workspace/wsp/editor_runs/claude3/ckpt_edited",
+ "texts": 2,
+ "lengths": [
+  1990,
+  2016
+ ],
+ "tokens_total": 4006,
+ "device": "cuda",
+ "seconds": 0.9,
+ "files": {
+  "tokens": {
+   "shape": [
+    2,
+    2016
+   ],
+   "dtype": "int32"
+  },
+  "token_logprobs": {
+   "shape": [
+    2,
+    2016
+   ],
+   "dtype": "float32"
+  },
+  "topk_ids": {
+   "shape": [
+    2,
+    2016,
+    20
+   ],
+   "dtype": "int32"
+  },
+  "topk_logprobs": {
+   "shape": [
+    2,
+    2016,
+    20
+   ],
+   "dtype": "float16"
+  }
+ },
+ "conventions": {
+  "padding": "right; tokens = -1, token_logprobs/topk_logprobs = NaN, activations = 0",
+  "hidden_l": "residual stream; 0 = embedding output, l = output of block l-1",
+  "mlp_act_l": "input of block l's mlp.down_proj (0..23)",
+  "attn_l": "attention probabilities of full-attention block l, [text, head, query, key]",
+  "token_logprobs": "[i, t] = log p(token t | tokens < t); t = 0 is NaN",
+  "topk": "[i, t] = most likely next tokens after reading tokens <= t"
+ }
+}

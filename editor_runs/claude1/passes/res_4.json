@@ -1,0 +1,144 @@
+{
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "WORK/fwd_4/",
+ "texts": 2,
+ "tokens_total": 1906,
+ "files": {
+  "tokens": [
+   2,
+   1224
+  ],
+  "token_logprobs": [
+   2,
+   1224
+  ],
+  "topk_ids": [
+   2,
+   1224,
+   20
+  ],
+  "topk_logprobs": [
+   2,
+   1224,
+   20
+  ],
+  "hidden_16": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_17": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_18": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_19": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_20": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_21": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_22": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_23": [
+   2,
+   1224,
+   1024
+  ],
+  "hidden_24": [
+   2,
+   1224,
+   1024
+  ],
+  "mlp_act_12": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_13": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_14": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_15": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_16": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_17": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_18": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_19": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_20": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_21": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_22": [
+   2,
+   1224,
+   3584
+  ],
+  "mlp_act_23": [
+   2,
+   1224,
+   3584
+  ]
+ },
+ "conventions": {
+  "padding": "right; tokens = -1, token_logprobs/topk_logprobs = NaN, activations = 0",
+  "hidden_l": "residual stream; 0 = embedding output, l = output of block l-1",
+  "mlp_act_l": "input of block l's mlp.down_proj (0..23)",
+  "attn_l": "attention probabilities of full-attention block l, [text, head, query, key]",
+  "token_logprobs": "[i, t] = log p(token t | tokens < t); t = 0 is NaN",
+  "topk": "[i, t] = most likely next tokens after reading tokens <= t"
+ },
+ "ok": true,
+ "s": 12.3,
+ "forward_passes_used": 1,
+ "forward_passes_total": 10
+}

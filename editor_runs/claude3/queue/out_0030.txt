@@ -1,0 +1,11 @@
+'Wait' [13784] | ' Wait' [13428] | 'wait' [11158] | ' wait' [3655] | 'Wait,' [13784, 11] | ' Hmm' [85152] | 'Actually' [50821] | 'However' [10883] | 'Ready' [18622] | 'Okay' [31248] | 'Final' [18770] | 'Done' [16936] | 
+              nlines  wait_all     q1     q2     q3     q4 unit_wait
+src   cut                                                           
+gsm8k False  377.857     0.093  0.034  0.072  0.121  0.144       NaN
+      True   322.193     0.116  0.046  0.088  0.131  0.196  0.824561
+math  False  306.889     0.048  0.019  0.060  0.047  0.066       NaN
+      True   343.846     0.216  0.092  0.170  0.228  0.372  0.923077
+top line-opening words in cut answers pre-loop: [('Wait', 5675), ('If', 3563), ('So', 2468), ("Let's", 2380), ('This', 1551), ('Is', 884), ('But', 836), ('The', 807), ('Then', 587), ('Maybe', 526), ('Total', 434), ('No', 379), ('Let', 315), ('What', 265), ('Yes.', 241), ('Does', 240), ('Usually', 223), ('Could', 211), ('Step', 210), ('However', 205), ('Okay', 182), ('Since', 164)]
+top line-opening words in finished answers: [('Wait', 497), ('So', 395), ('If', 365), ('The', 184), ('Is', 172), ("Let's", 166), ('This', 136), ('But', 97), ('Step', 90), ('Then', 89), ('No', 88), ('What', 67), ('$64^5', 67), ('Maybe', 62), ('Total', 61), ('Okay', 59), ('Final', 50), ('Could', 47), ('Let', 45), ('I', 41), ('No.', 39), ('$x', 39)]
+
+[code run 30 of 80, 0.6 s]

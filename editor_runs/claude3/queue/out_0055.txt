@@ -1,0 +1,29 @@
+D2-ORIG share of reasoning lines opening with Wait: 0.4879 ; total wait strings 53798
+D2-ORIG finished 2: tokens pctiles 10/50/90 [5234. 6158. 7082.]  correct among finished 1.000
+D2-ORIG cut 62 (gsm 31, math 31): periodic 62; period pctiles [ 16.1  45.  200.2] onset pctiles [2815.1 5493.5 9724.8]
+D2-ORIG openers present in loop units (n loops): [('Wait', 53), ('So', 8), ('$.', 8), ('Yes.', 6), ('If', 6), ('The', 5), ("Let's", 5), ('This', 5), ('No', 4), ('Is', 3), ('I', 3), ('Maybe', 3)]
+D2-ORIG top line openers in cut texts: [('Wait', 51931), ('So', 6205), ('If', 4049), ('Yes.', 3492), ("Let's", 3153), ('Is', 2666), ('The', 2324), ('This', 1834), ('Does', 1542), ('Then', 1166), ('Maybe', 1139), ('$10', 998), ('Position', 997), ('"Three', 960)]
+D2-ORIG cut answers containing "Final Answer": 0.15
+D2-W1 share of reasoning lines opening with Wait: 0.0022 ; total wait strings 75
+D2-W1 finished 30: tokens pctiles 10/50/90 [ 2076.9  6023.  11328.8]  correct among finished 0.867
+D2-W1 cut 34 (gsm 12, math 22): periodic 32; period pctiles [11.9 47.5 92.7] onset pctiles [ 3848.8  7049.5 20461.2]
+D2-W1 openers present in loop units (n loops): [('If', 12), ('But', 6), ('So', 6), ("Let's", 5), ('This', 5), ('$.', 3), ('Yes.', 2), ('Is', 2), ('?', 2), ('The', 2), ('$x_1', 2), ('$x_2', 2)]
+D2-W1 top line openers in cut texts: [('If', 12780), ("Let's", 4748), ('`)`', 4694), ('So', 4283), ('This', 3523), ('But', 3483), ("I'll", 3361), ('Is', 2420), ('Yes.', 2168), ('$x_2', 1155), ('The', 952), (')', 948), ('$=', 917), ('$x_1', 875)]
+D2-W1 cut answers containing "Final Answer": 0.12
+            n   orig     w1  orig_cut  w1_cut
+set src                                      
+D1  gsm8k  64  0.125  0.516     0.891   0.469
+    math   64  0.141  0.406     0.859   0.562
+D2  gsm8k  32  0.062  0.594     0.969   0.375
+    math   32  0.031  0.219     0.969   0.688
+          n   orig     w1  w1_cut
+level                            
+Level 1   4  0.250  0.500   0.500
+Level 2  12  0.250  0.667   0.333
+Level 3  23  0.130  0.348   0.565
+Level 4  19  0.105  0.474   0.474
+Level 5  38  0.026  0.158   0.789
+gsm      96  0.104  0.542   0.438
+pooled D1+D2 n=192: orig 0.104 W1 0.443 diff +0.339 +- 0.037
+
+[code run 55 of 80, 9.2 s]

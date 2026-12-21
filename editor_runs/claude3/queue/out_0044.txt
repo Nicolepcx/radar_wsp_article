@@ -1,0 +1,12 @@
+orig->W1 gsm8k A 0.125 B 0.516 diff +0.391 +- 0.065  wrong->right 26 right->wrong 1
+orig->W1 math A 0.141 B 0.406 diff +0.266 +- 0.064  wrong->right 19 right->wrong 2
+orig->W1 all A 0.133 B 0.461 diff +0.328 +- 0.046  wrong->right 45 right->wrong 3
+Traceback (most recent call last):
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 96, in main
+    _run(open(path).read(), ns)
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 71, in _run
+    exec(compile(tree, "<block>", "exec"), ns)
+  File "<block>", line 4, in <module>
+NameError: name 'wait_rate' is not defined. Did you mean: 'wait_share'?
+
+[code run 44 of 80, 0.0 s]

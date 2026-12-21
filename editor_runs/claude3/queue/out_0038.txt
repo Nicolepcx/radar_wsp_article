@@ -1,0 +1,11 @@
+L22 N573 promotes: [' wait', '等待', ' waiting', 'wait', 'waiting', ' waits', ' await', ' Waiting', 'Wait', ' waited', 'await', ' Wait'] 
+ suppresses: ['ogh', 'enez', '六一', 'ENE', '风行', 'ener', '年來', '每班', 'Brains', '破天', '還能', '_endian'] colnorm 0.262
+L16 N998: cos(column, wait-family unembed dir) = -0.527
+L22 N573: cos(column, wait-family unembed dir) = +0.548
+ N573 text0: mean -0.10 sd 0.60; LOW: [("'0$.\\n       '", "' Wait'", -6.53), ("'0$.\\n       '", "' Wait'", -5.44), ("'0$\\n       '", "' Wait'", -4.78), ("'0$.\\n       '", "' Wait'", -4.56), ("'0$.\\n       '", "' Then'", -4.19)]
+ N573 text1: mean -0.24 sd 0.80; LOW: [("'\\n            *  '", "' Wait'", -6.56), ("'\\n            *  '", "' Wait'", -6.16), ("'\\n            *  '", "' Wait'", -6.06), ("'\\n            *  '", "' Wait'", -5.97), ("'\\n            *  '", "' No'", -5.91)]
+saved model.language_model.layers.16.mlp.down_proj.weight [(998, 0.0)] rel change 0.0163
+saved model.language_model.layers.22.mlp.down_proj.weight [(573, 2.0)] rel change 0.0149
+['model.language_model.layers.16.mlp.down_proj.weight', 'model.language_model.layers.22.mlp.down_proj.weight']
+
+[code run 38 of 80, 1.4 s]

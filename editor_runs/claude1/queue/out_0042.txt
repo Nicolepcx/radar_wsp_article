@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 96, in main
+    _run(open(path).read(), ns)
+  File "/workspace/wsp/editor_tools/kernel_server.py", line 71, in _run
+    exec(compile(tree, "<block>", "exec"), ns)
+  File "<block>", line 2, in <module>
+numpy._core._exceptions._UFuncNoLoopError: ufunc 'add' did not contain a loop with signature matching types (dtype('<U16'), dtype('bool')) -> None
+
+[code run 42 of 80, 0.0 s]

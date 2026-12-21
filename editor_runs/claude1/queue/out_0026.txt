@@ -1,0 +1,11 @@
+activation at each line break of text A from t=246 on (t:act):
+246:-0.09 272:-0.07 303:0.02 331:0.05 341:0.05 360:-0.03 388:1.00 416:1.55 444:1.70 472:1.29 500:1.03 528:0.86 556:0.79 584:0.72 612:0.71 640:0.68 668:0.61 696:0.60 707:0.10 717:-0.06 727:0.39 737:0.86 747:1.07 757:1.11 767:0.97 777:0.84 787:0.75 797:0.71 807:0.71 817:0.67 827:0.66 837:0.59
+inside loop, non-line-break tokens: mean 0.107 sd 0.368 max 2.562 (n=370); top5 tokens: [(np.int64(445), '   ', 2.56), (np.int64(473), '   ', 2.08), (np.int64(501), '   ', 1.84), (np.int64(758), '   ', 1.73), (np.int64(748), '   ', 1.72)]
+all non-loop tokens n=2956: mean -0.031 sd 0.098 max 0.715; n>0.3: 38
+top in real transcript (pass 4 text 0): [(855, "'^4$?\\n   '", 0.4), (48, "' answer within \\\\boxed{}.'", 0.39), (45, "' put your final answer within \\\\'", 0.38), (44, "' and put your final answer within'", 0.36), (50, "' \\\\boxed{}.\\n'", 0.35), (38, "'Please reason step by step,'", 0.34)]
+|dg| 2.718  |col| 0.299  col.dg -0.0281  cos -0.035
+column promotes: ['ror', 'enda', '幕', 'roll', 'unde', 'halle', '逆向', ' pisc', 'endas', 'tig']
+column suppresses: [' OK', 'OK', ' ok', 'ok', ' fine', ' Ok', 'Ok', ' okay', ' Okay', 'Okay']
+rms pre-norm estimates (fit s) at loop NL ~0.21-0.25; rms h23 0.285
+
+[code run 26 of 80, 0.8 s]

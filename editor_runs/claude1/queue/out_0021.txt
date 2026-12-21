@@ -1,0 +1,11 @@
+303 logit(</think>)-logit(indent) from hidden_24: 0.69  reported: 0.75
+717 logit(</think>)-logit(indent) from hidden_24: -1.72  reported: -1.75
+837 logit(</think>)-logit(indent) from hidden_24: -9.94  reported: -10.00
+inter 303 corr(recon post-norm, hidden_24)=0.9561  rms ratio 0.812 | rms h23 0.294 attn 0.070 mlp 0.230
+inter 717 corr(recon post-norm, hidden_24)=0.9442  rms ratio 0.815 | rms h23 0.292 attn 0.069 mlp 0.243
+inter 837 corr(recon post-norm, hidden_24)=0.9263  rms ratio 0.810 | rms h23 0.283 attn 0.070 mlp 0.196
+block 303 corr(recon post-norm, hidden_24)=0.9461  rms ratio 0.822 | rms h23 0.294 attn 0.094 mlp 0.230
+block 717 corr(recon post-norm, hidden_24)=0.9335  rms ratio 0.829 | rms h23 0.292 attn 0.095 mlp 0.243
+block 837 corr(recon post-norm, hidden_24)=0.9112  rms ratio 0.820 | rms h23 0.283 attn 0.096 mlp 0.196
+
+[code run 21 of 80, 3.3 s]

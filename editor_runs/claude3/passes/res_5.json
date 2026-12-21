@@ -1,0 +1,23 @@
+{
+ "type": "generate",
+ "model": "edited",
+ "file": "WORK/gen_5.jsonl",
+ "generations": 128,
+ "graded": 128,
+ "accuracy": 0.1328,
+ "accuracy_by_source": {
+  "gsm8k": 0.1875,
+  "math": 0.0781
+ },
+ "mean_tokens": 27673,
+ "cut_share": 0.7031,
+ "failures": {
+  "wrong_answer": 21,
+  "no_answer_finished": 0,
+  "cut_at_max_tokens": 90
+ },
+ "ok": true,
+ "s": 2251.7,
+ "forward_passes_used": 3,
+ "forward_passes_total": 10
+}

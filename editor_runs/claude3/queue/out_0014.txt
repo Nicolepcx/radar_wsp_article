@@ -1,0 +1,27 @@
+disk free GB 246907.218100224
+['MemTotal:       527971172 kB', 'MemFree:        183447900 kB', 'MemAvailable:   445809452 kB']
+{"weights": "/workspace/wsp/models/Qwen3.5-0.8B", "prompts": ["<|im_start|>user\nAll 20 of Grant\u2019s baby teeth have fallen out and he has a total of $54 from the tooth fairy. Every time he lost a tooth, he put it under his pillow for the tooth fairy, except for one that he dropped on the way hom
+'equal money exchanged for each tooth thereafter?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>assistant\n<think>\n'
+106 retokenization exact: 1.0
+2048 6 gsm 4 total tokens 8832
+3000 14 gsm 10 total tokens 28505
+4000 27 gsm 21 total tokens 73749
+6000 52 gsm 34 total tokens 192760
+8000 78 gsm 49 total tokens 374349
+                                          id    p     s   K  npr  ntok    ok
+67                    math_train_algebra_620   32   584  16   58  1154  True
+85   math_train_counting_and_probability_767  112   600   5   84  1244  True
+26                          gsm8k_train_6929   22   755  23   67  1328  True
+31                           gsm8k_train_530   32   821  16   85  1418  True
+30                          gsm8k_train_2049   45  1040  12  103  1683  True
+35                           gsm8k_train_563  128  1409   4   84  2005  True
+0                           gsm8k_train_6378   63  1513   8  127  2144  True
+24                          gsm8k_train_1502   52  1549  10   89  2158  True
+3                            gsm8k_train_744   41  1533  13  111  2177  True
+9                           gsm8k_train_5681   27  1679  19   73  2265  True
+52                          gsm8k_train_1641   61  1969   9   54  2572  True
+103               math_train_precalculus_685   17  2038  30   67  2615  True
+14                          gsm8k_train_1942   87  2157   6   95  2774  True
+70                   math_train_algebra_1192   27  2399  19   56  2968  True
+
+[code run 14 of 80, 2.5 s]

@@ -1,0 +1,20 @@
+paired diff 0.0938 se 0.0533 w->r 9 r->w 3
+  gsm8k 0.094 se 0.094
+  math 0.094 se 0.052
+v4 classes Counter({'ok': 26, 'cut_post': 17, 'wrong': 8, 'noans': 7, 'cut_think': 6}) run-on tails 0
+transitions [(('ok', 'ok'), 17), (('cut_post', 'cut_post'), 11), (('cut_post', 'noans'), 5), (('cut_think', 'cut_post'), 5), (('cut_think', 'ok'), 4), (('wrong', 'wrong'), 3), (('cut_post', 'ok'), 3), (('cut_post', 'wrong'), 2), (('wrong', 'cut_think'), 2), (('cut_think', 'noans'), 2), (('ok', 'wrong'), 2), (('cut_think', 'cut_think'), 2), (('ok', 'cut_think'), 1), (('noans', 'ok'), 1), (('wrong', 'ok'), 1), (('cut_think', 'wrong'), 1), (('noans', 'cut_post'), 1), (('cut_post', 'cut_think'), 1)]
+n </think> per answer: round-1 pctl 50/75/90/max [  1.   1.   3. 201.] | v4 [2.000e+00 6.000e+00 1.570e+01 6.623e+03] | answers with >=2: r1 15 v4 35
+v4 correct answers by n</think>: Counter({1: 17, 2: 7, 5: 2}) | round-1: Counter({1: 17, 2: 2, 3: 1})
+think length (chars before first </think>) median: r1 13158.5 v4 10926.5
+- noans gsm8k_train_1855 tok 11123 ncl 11 | END ' *   Number of cats = $0.30 T$.\n\nSumming these up:\n$$ \\text{Total Citizens} = 0.60 T + 0.50 T + 0.30 T = 1.40 T $$\n\nTherefore, the total number of citizens is **1.40 T**.'
+- noans gsm8k_train_5182 tok 2507 ncl 7 | END "*Step 1: Analyze the purchases.**\nKate bought three magic wands.\nShe bought one wand for herself.\nShe bought two wands for her friends.\nWait, does she buy friends' wands?"
+- noans _and_probability_370 tok 9367 ncl 13 | END 'roblem states that all ten-element subsets of $S_{14}$ have the triangle property.\nThis is also consistent.\nHowever, if $n$ is an integer, the largest value of $n$ is 13.'
+- noans g_and_probability_50 tok 13265 ncl 6 | END ' 3 \\pmod{10}$ means $S$ is not divisible by 5.\nWait, $S \\equiv 3 \\pmod{10}$ means $S$ is not divisible by 5.\nWait, $S \\equiv 3 \\pmod{10}$ means $S$ is not divisible by 5.'
+- noans rain_precalculus_610 tok 8162 ncl 8 | END 'os 162^\\circ \\cos 102^\\circ = (-\\cos 18^\\circ)(-\\sin 12^\\circ) = \\cos 18^\\circ \\sin 12^\\circ$.\nWait, $\\cos 18^\\circ \\sin 12^\\circ = \\sin 18^\\circ \\cos 12^\\circ$ is FALSE.'
+- noans ath_train_algebra_92 tok 11895 ncl 6 | END 'tire interval $[-7, 2]$ and is continuous, the range is determined by the values $y=-9$ (at $x \\to -7$) and $y=9$ (at $x \\to 2$).\n\nThe range of the function is $[-9, 9]$.'
+- noans th_train_algebra_157 tok 12020 ncl 15 | END ' period, and she works for 36 hours per week for those weeks, her weekly rate is $\\$3000 / (\\text{Hours})$.\n</think>\n\nThe answer is approximately **8.33 hours per week**.'
+- r->w gsm8k_train_6839 cut_think tok 13149 -> 16384 ncl 0 extracted None ref 
+- r->w gsm8k_train_7332 wrong tok 8932 -> 7833 ncl 1 extracted 112500 ref 
+- r->w gsm8k_train_4226 wrong tok 4422 -> 3353 ncl 1 extracted 1 ref 
+
+[code run 57 of 80, 0.0 s]

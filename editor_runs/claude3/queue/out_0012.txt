@@ -1,0 +1,10 @@
+cut answers 112 periodic at end (>=97% match): 109
+period pctiles [   6.    17.8   26.    46.   120.   222.2 1257. ]
+onset pctiles [  157.  1911.  3324.  5025.  7574. 10848. 32724.]
+onset<2000: 12  <4000: 41  <8000: 84
+len tokens of retokenized text [32745. 32768. 32769.]
+nonperiodic math_train_geometry_380 's \\{789, 795, 801\\}$.\n    *   If $x=790, d=6 \\implies \\{790, 796, 802\\}$.\n    *   If $x=791, d=6 \\implies \\{791, 797, 803\\}$.\n    *   If $x=792, d=6 \\implies \\{792, 798, 804\\}$.\n    *   If $x=793, d=6'
+nonperiodic math_train_precalculus_261 '\n    $a_{1314} \\approx 0.19$.\n    $a_{1315} \\approx 0.61$.\n    $a_{1316} \\approx 0.95$.\n    $a_{1317} \\approx 0.19$.\n    $a_{1318} \\approx 0.61$.\n    $a_{1319} \\approx 0.95$.\n    $a_{1320} \\approx 0.1'
+nonperiodic math_train_prealgebra_877 'le by 3439? No.\n    *   Maybe the user thinks 60 is divisible by 3441? No.\n    *   Maybe the user thinks 60 is divisible by 3443? No.\n    *   Maybe the user thinks 60 is divisible by 3447? No.\n    *  '
+
+[code run 12 of 80, 8.7 s]

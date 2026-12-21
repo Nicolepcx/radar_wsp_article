@@ -1,0 +1,12 @@
+           n_ans   lines  ver_med  ...  near_any  streak_med  streak_ge3
+c                                  ...                                  
+cut_post      36   982.0    569.5  ...      0.97       288.0        0.94
+cut_think     18  1346.5   1056.0  ...      0.94      1047.0        0.89
+noans          4   561.5     34.0  ...      0.75         8.0        0.75
+ok            60   236.5      3.0  ...      0.97         1.0        0.25
+wrong         10   390.5     48.5  ...      1.00         9.0        0.60
+
+[5 rows x 8 columns]
+ok answers: verbatim-repeat lines per answer distribution [  0.   3.  12.  48. 342.] near [  3.     7.    18.25  40.7  151.  ] maxstreak [  1.     2.25  14.2  212.  ]
+
+[code run 42 of 80, 14.1 s]

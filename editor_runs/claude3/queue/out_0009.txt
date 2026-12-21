@@ -1,0 +1,27 @@
+         n       acc       cut     tok_mean  tok_med     close
+source                                                        
+gsm8k   64  0.125000  0.890625  29978.59375  32768.0  0.109375
+math    64  0.140625  0.859375  28959.37500  32768.0  0.140625
+failure  cut_at_max_tokens
+source                    
+gsm8k                   56
+math                    55
+count      128.000000
+mean     29468.984375
+std       8870.651103
+min       1325.000000
+25%      32768.000000
+50%      32768.000000
+75%      32768.000000
+max      32768.000000
+Name: tokens, dtype: float64
+has_close          False
+failure                 
+cut_at_max_tokens    111
+[ 9539.6 32768.  32768.  32768.  32768. ]
+        n  acc     tok
+source                
+gsm8k   8  1.0  9234.0
+math    9  1.0  4435.0
+
+[code run 9 of 80, 0.5 s]

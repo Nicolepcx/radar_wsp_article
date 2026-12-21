@@ -1,0 +1,48 @@
+20 1060 45
+BLOCK 19 n neurons fully separated (loop beyond 99.8pct of 2956 other tokens): 1
+   n2236  loop mean 0.23 [min 0.20 max 0.25] | other mean -0.03 sd 0.07 p0.2 -0.26 p99.8 0.17 | non-loop NL mean 0.04 max|.| 0.13 | w_dg -0.016 |col| 0.28
+   n1674  loop mean -0.16 [min -0.19 max -0.14] | other mean 0.02 sd 0.06 p0.2 -0.15 p99.8 0.21 | non-loop NL mean -0.03 max|.| 0.14 | w_dg 0.000 |col| 0.28
+   n1483  loop mean -0.18 [min -0.20 max -0.16] | other mean 0.09 sd 0.22 p0.2 -0.20 p99.8 1.69 | non-loop NL mean -0.09 max|.| 0.20 | w_dg 0.018 |col| 0.29
+   n44    loop mean 0.66 [min 0.59 max 0.69] | other mean 0.21 sd 0.55 p0.2 -4.38 p99.8 0.74 | non-loop NL mean 0.55 max|.| 0.74 | w_dg 0.013 |col| 0.23
+   n59    loop mean -0.32 [min -0.33 max -0.30] | other mean -0.09 sd 0.28 p0.2 -0.39 p99.8 1.05 | non-loop NL mean -0.28 max|.| 0.35 | w_dg 0.035 |col| 0.22
+   n36    loop mean -0.30 [min -0.31 max -0.21] | other mean 0.01 sd 0.50 p0.2 -0.38 p99.8 2.56 | non-loop NL mean 0.00 max|.| 1.54 | w_dg 0.002 |col| 0.16
+   n324   loop mean 0.24 [min 0.20 max 0.26] | other mean -0.02 sd 0.70 p0.2 -5.78 p99.8 0.46 | non-loop NL mean 0.15 max|.| 0.29 | w_dg 0.013 |col| 0.25
+   n132   loop mean 0.35 [min 0.27 max 0.41] | other mean 0.04 sd 1.03 p0.2 -7.44 p99.8 0.69 | non-loop NL mean 0.29 max|.| 0.48 | w_dg -0.013 |col| 0.22
+BLOCK 20 n neurons fully separated (loop beyond 99.8pct of 2956 other tokens): 2
+   n1626  loop mean -0.25 [min -0.28 max -0.23] | other mean 0.00 sd 0.09 p0.2 -0.22 p99.8 0.29 | non-loop NL mean -0.08 max|.| 0.19 | w_dg 0.013 |col| 0.29
+   n775   loop mean 0.21 [min 0.19 max 0.23] | other mean -0.02 sd 0.07 p0.2 -0.25 p99.8 0.19 | non-loop NL mean 0.05 max|.| 0.20 | w_dg -0.021 |col| 0.31
+   n2469  loop mean -0.28 [min -0.39 max -0.22] | other mean 0.03 sd 0.08 p0.2 -0.22 p99.8 0.29 | non-loop NL mean -0.03 max|.| 0.15 | w_dg -0.056 |col| 0.32
+   n18    loop mean 0.59 [min 0.56 max 0.62] | other mean -0.15 sd 1.03 p0.2 -4.44 p99.8 0.67 | non-loop NL mean 0.48 max|.| 0.61 | w_dg -0.013 |col| 0.23
+   n66    loop mean -0.03 [min -0.06 max 0.01] | other mean 0.60 sd 1.04 p0.2 -0.21 p99.8 4.62 | non-loop NL mean 0.12 max|.| 0.59 | w_dg 0.008 |col| 0.26
+   n427   loop mean -0.01 [min -0.02 max 0.01] | other mean 0.23 sd 1.57 p0.2 -0.50 p99.8 12.25 | non-loop NL mean 0.01 max|.| 1.02 | w_dg 0.015 |col| 0.25
+   n58    loop mean -0.33 [min -0.35 max -0.30] | other mean 0.00 sd 0.61 p0.2 -0.51 p99.8 3.56 | non-loop NL mean -0.31 max|.| 0.44 | w_dg -0.013 |col| 0.23
+   n1705  loop mean 0.22 [min 0.20 max 0.25] | other mean 0.01 sd 0.07 p0.2 -0.21 p99.8 0.23 | non-loop NL mean 0.12 max|.| 0.21 | w_dg -0.011 |col| 0.30
+BLOCK 21 n neurons fully separated (loop beyond 99.8pct of 2956 other tokens): 0
+   n154   loop mean -0.46 [min -0.48 max -0.41] | other mean -0.08 sd 0.52 p0.2 -0.52 p99.8 4.56 | non-loop NL mean -0.07 max|.| 1.44 | w_dg 0.009 |col| 0.26
+   n6     loop mean -0.61 [min -0.63 max -0.59] | other mean -0.31 sd 1.23 p0.2 -1.00 p99.8 8.62 | non-loop NL mean -0.61 max|.| 0.79 | w_dg 0.010 |col| 0.25
+   n161   loop mean -0.13 [min -0.15 max -0.12] | other mean 0.22 sd 0.50 p0.2 -0.29 p99.8 2.44 | non-loop NL mean -0.02 max|.| 0.63 | w_dg -0.032 |col| 0.27
+   n3162  loop mean -0.21 [min -0.22 max -0.18] | other mean -0.00 sd 0.07 p0.2 -0.21 p99.8 0.21 | non-loop NL mean -0.10 max|.| 0.23 | w_dg -0.041 |col| 0.31
+   n35    loop mean -0.23 [min -0.25 max -0.21] | other mean -0.03 sd 0.58 p0.2 -0.46 p99.8 5.03 | non-loop NL mean -0.21 max|.| 0.32 | w_dg -0.002 |col| 0.21
+   n1421  loop mean 0.16 [min 0.14 max 0.19] | other mean -0.01 sd 0.23 p0.2 -1.86 p99.8 0.25 | non-loop NL mean 0.07 max|.| 0.17 | w_dg -0.002 |col| 0.28
+   n931   loop mean 0.27 [min 0.24 max 0.29] | other mean 0.07 sd 0.11 p0.2 -0.54 p99.8 0.29 | non-loop NL mean 0.08 max|.| 0.23 | w_dg 0.015 |col| 0.30
+   n1515  loop mean -0.27 [min -0.29 max -0.23] | other mean -0.04 sd 0.08 p0.2 -0.28 p99.8 0.19 | non-loop NL mean -0.19 max|.| 0.30 | w_dg -0.000 |col| 0.30
+BLOCK 22 n neurons fully separated (loop beyond 99.8pct of 2956 other tokens): 1
+   n3495  loop mean 0.25 [min 0.24 max 0.26] | other mean 0.01 sd 0.06 p0.2 -0.16 p99.8 0.23 | non-loop NL mean 0.04 max|.| 0.16 | w_dg 0.045 |col| 0.30
+   n1334  loop mean 0.01 [min 0.01 max 0.01] | other mean 0.07 sd 0.07 p0.2 -0.00 p99.8 0.45 | non-loop NL mean 0.02 max|.| 0.05 | w_dg 0.015 |col| 0.28
+   n329   loop mean 0.47 [min 0.41 max 0.49] | other mean -0.09 sd 1.17 p0.2 -6.21 p99.8 0.65 | non-loop NL mean 0.32 max|.| 0.47 | w_dg -0.005 |col| 0.22
+   n1454  loop mean 0.20 [min 0.19 max 0.22] | other mean -0.02 sd 0.08 p0.2 -0.26 p99.8 0.21 | non-loop NL mean 0.07 max|.| 0.18 | w_dg 0.016 |col| 0.28
+   n1206  loop mean -0.22 [min -0.24 max -0.20] | other mean 0.02 sd 0.11 p0.2 -0.23 p99.8 0.62 | non-loop NL mean -0.02 max|.| 0.13 | w_dg 0.001 |col| 0.25
+   n3399  loop mean 0.25 [min 0.23 max 0.26] | other mean 0.00 sd 0.09 p0.2 -0.25 p99.8 0.26 | non-loop NL mean 0.09 max|.| 0.29 | w_dg -0.048 |col| 0.31
+   n197   loop mean 0.29 [min 0.22 max 0.32] | other mean -0.14 sd 1.41 p0.2 -8.69 p99.8 0.62 | non-loop NL mean 0.30 max|.| 4.69 | w_dg -0.000 |col| 0.23
+   n1105  loop mean 0.26 [min 0.23 max 0.34] | other mean 0.17 sd 0.70 p0.2 -6.86 p99.8 0.49 | non-loop NL mean -0.24 max|.| 8.44 | w_dg 0.018 |col| 0.16
+BLOCK 23 n neurons fully separated (loop beyond 99.8pct of 2956 other tokens): 1
+   n3063  loop mean 0.85 [min 0.59 max 1.70] | other mean -0.03 sd 0.10 p0.2 -0.27 p99.8 0.43 | non-loop NL mean -0.11 max|.| 0.23 | w_dg -0.028 |col| 0.30
+   n461   loop mean -0.17 [min -0.21 max -0.15] | other mean 0.37 sd 0.81 p0.2 -0.23 p99.8 4.69 | non-loop NL mean -0.15 max|.| 0.24 | w_dg -0.049 |col| 0.17
+   n2151  loop mean -0.26 [min -0.28 max -0.24] | other mean -0.05 sd 0.07 p0.2 -0.25 p99.8 0.19 | non-loop NL mean -0.09 max|.| 0.24 | w_dg -0.026 |col| 0.30
+   n49    loop mean -0.83 [min -0.89 max -0.76] | other mean -0.39 sd 1.41 p0.2 -1.00 p99.8 14.94 | non-loop NL mean -0.62 max|.| 0.94 | w_dg 0.001 |col| 0.20
+   n525   loop mean -0.38 [min -0.40 max -0.36] | other mean 0.15 sd 0.54 p0.2 -0.46 p99.8 2.86 | non-loop NL mean -0.18 max|.| 0.40 | w_dg 0.028 |col| 0.23
+   n113   loop mean -0.60 [min -0.64 max -0.52] | other mean 0.32 sd 1.55 p0.2 -0.79 p99.8 9.88 | non-loop NL mean -0.15 max|.| 1.10 | w_dg -0.021 |col| 0.25
+   n1637  loop mean -0.23 [min -0.24 max -0.21] | other mean -0.00 sd 0.13 p0.2 -0.23 p99.8 0.85 | non-loop NL mean -0.05 max|.| 0.73 | w_dg 0.003 |col| 0.33
+   n295   loop mean -0.20 [min -0.28 max -0.17] | other mean 0.18 sd 0.20 p0.2 -0.21 p99.8 0.95 | non-loop NL mean -0.08 max|.| 0.24 | w_dg -0.005 |col| 0.22
+
+[code run 25 of 80, 6.1 s]
